@@ -61,7 +61,7 @@ struct SettingsView: View {
                         if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
                     }
                 } footer: {
-                    Text("Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Tatry → Jazyk. Názvy míst jsou vždy slovenské a polské.")
+                    Text("Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Taternik → Jazyk. Názvy míst jsou vždy slovenské a polské.")
                 }
 
                 Section("Legenda") {

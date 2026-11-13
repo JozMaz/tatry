@@ -91,7 +91,7 @@ struct LoadingView: View {
                 Image(systemName: "mountain.2.fill")
                     .font(.system(size: 64))
                     .foregroundStyle(.white)
-                Text("Tatry")
+                Text(verbatim: "Taternik")
                     .font(.largeTitle.bold())
                     .foregroundStyle(.white)
                 if let error {

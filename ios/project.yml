@@ -53,7 +53,7 @@ targets:
     info:
       path: Tatry/Info.plist
       properties:
-        CFBundleDisplayName: Tatry
+        CFBundleDisplayName: Taternik
         CFBundleDevelopmentRegion: cs
         CFBundleLocalizations: [cs, sk, pl]
         UILaunchScreen:
@@ -61,7 +61,7 @@ targets:
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UISupportedInterfaceOrientations~ipad:
           [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
-        NSLocationWhenInUseUsageDescription: Poloha se zobrazí na mapě, abys viděl, kde v Tatrách jsi.
+        NSLocationWhenInUseUsageDescription: Poloha se ukáže na mapě, ať víš, kde v Tatrách jsi.
         ITSAppUsesNonExemptEncryption: false
         # server for accounts and route sync (Config/Tatry.xcconfig, locally Config/Local.xcconfig)
         TatryAPIURL: $(TATRY_API_URL)

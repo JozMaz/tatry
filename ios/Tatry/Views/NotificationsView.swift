@@ -10,7 +10,7 @@ struct NotificationsView: View {
         Form {
             if store.status == .denied {
                 Section {
-                    Label("Upozornění jsou pro Tatry vypnutá v Nastavení iPhonu.", systemImage: "bell.slash")
+                    Label("Upozornění jsou pro Taternik vypnutá v Nastavení iPhonu.", systemImage: "bell.slash")
                         .foregroundStyle(.secondary)
                     Button("Otevřít Nastavení iPhonu") {
                         if let url = URL(string: UIApplication.openNotificationSettingsURLString) { UIApplication.shared.open(url) }
