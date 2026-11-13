@@ -24,9 +24,7 @@ struct AccountSection: View {
                 Button("Smazat účet", role: .destructive) { askDelete = true }
                     .disabled(working)
             } else {
-                NavigationLink {
-                    SignInView()
-                } label: {
+                NavigationLink(value: SettingsRoute.signIn) {
                     Label("Přihlásit se", systemImage: "person.crop.circle")
                 }
             }
@@ -115,7 +113,6 @@ enum AccountViewsText {
 
 struct SignInView: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.dismiss) private var dismiss
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.webAuthenticationSession) private var webAuth
 
@@ -256,7 +253,6 @@ struct SignInView: View {
         .navigationBarTitleDisplayMode(.inline)
         .disabled(busy)
         .onChange(of: mode) { error = nil }
-        .onChange(of: model.account.account) { _, a in if a != nil { dismiss() } }
         .navigationDestination(item: $code) { req in CodeView(request: req) }
         .navigationDestination(isPresented: $forgot) { ForgotPasswordView(email: email) }
     }
@@ -325,14 +321,18 @@ struct FormActions<Content: View>: View {
                     .font(.subheadline)
                     .foregroundStyle(.red)
                     .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 16)
             } else if let info {
                 Label(info, systemImage: "envelope")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 16)
             }
             content
         }
+        // the buttons span the whole width; a little room at the top and bottom so nothing touches the edges
+        .padding(.vertical, 2)
         .listRowInsets(EdgeInsets())
         .listRowBackground(Color.clear)
     }
@@ -381,10 +381,17 @@ struct CodeView: View {
     @State private var password = ""
     @State private var password2 = ""
     @State private var busy = false
+    /// the code was accepted – the screen closes, nothing may be sent again
+    @State private var done = false
     @State private var error: String?
     @State private var info: String?
     @State private var resendAt = Date.now.addingTimeInterval(60)
     @FocusState private var codeFocused: Bool
+
+    init(request: CodeRequest, error: String? = nil) {
+        self.request = request
+        _error = State(initialValue: error)
+    }
 
     var body: some View {
         Form {
@@ -399,7 +406,7 @@ struct CodeView: View {
                     .onChange(of: code) { _, v in
                         let digits = String(v.filter(\.isASCII).filter(\.isNumber).prefix(6))
                         if digits != v { code = digits }
-                        if digits.count == 6, !request.reset { submit() }
+                        if digits.count == 6, !request.reset, !done { submit() }
                     }
             } footer: {
                 Text("Kód platí 15 minut. Nepřišel? Mrkni i do spamu.")
@@ -433,11 +440,11 @@ struct CodeView: View {
     }
 
     private var canSubmit: Bool {
-        code.count == 6 && (!request.reset || (PasswordRule.missing(in: password).isEmpty && password == password2))
+        !done && code.count == 6 && (!request.reset || (PasswordRule.missing(in: password).isEmpty && password == password2))
     }
 
     private func submit() {
-        guard canSubmit, !busy else { return }
+        guard canSubmit, !busy, !done else { return }
         busy = true
         error = nil
         let c = code, p = password
@@ -448,6 +455,7 @@ struct CodeView: View {
                 } else {
                     try await model.account.verify(email: request.email, code: c)
                 }
+                done = true
             } catch {
                 self.error = AccountText.message(for: error)
             }

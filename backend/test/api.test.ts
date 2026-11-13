@@ -123,6 +123,8 @@ describe("E-mail + password", () => {
     expect((await call("POST", "/v1/auth/verify", { email, code: "000000" === lastCode("jana.novakova@example.com") ? "111111" : "000000" })).status).toBe(400);
     const ok = await call("POST", "/v1/auth/verify", { email, code: lastCode("jana.novakova@example.com") });
     expect(ok.body).toMatchObject({ provider: "email", email: "jana.novakova@example.com", created: true });
+    // the same code once more (a second tap) – not "expired", the address is verified
+    expect((await call("POST", "/v1/auth/verify", { email, code: lastCode("jana.novakova@example.com") })).body).toEqual({ error: "already_verified" });
 
     expect((await call("POST", "/v1/auth/login", { email, password: "horolezec1" })).status).toBe(401);
     expect((await call("POST", "/v1/auth/login", { email: "jana.novakova@example.com", password: "Horolezec1" })).status).toBe(200);

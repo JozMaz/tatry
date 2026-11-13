@@ -6,7 +6,7 @@ import UIKit
 /// screen in light and dark mode and saves a picture of its window to Documents/shots/<name>.png
 /// (copy them to the Mac with `xcrun devicectl device copy from … --domain-type appDataContainer`).
 enum DebugScreen: String, CaseIterable, Identifiable {
-    case settings, settingsAccount, signIn, register, code, resetCode, forgot, offline, avalanche, search
+    case settings, settingsAccount, signIn, register, code, codeError, resetCode, forgot, offline, avalanche, search
     /// the planned route's sheet – shown by the tour after it planned a demo route
     case plan
 
@@ -18,6 +18,8 @@ enum DebugScreen: String, CaseIterable, Identifiable {
         case .signIn: NavigationStack { SignInView() }
         case .register: NavigationStack { SignInView(mode: .register, email: "jana.novakova@example.com", password: "Horolezec", password2: "Horol") }
         case .code: NavigationStack { CodeView(request: CodeRequest(email: "jana.novakova@example.com", reset: false)) }
+        case .codeError: NavigationStack { CodeView(request: CodeRequest(email: "jana.novakova@example.com", reset: false),
+                                                     error: String(localized: "Tenhle e-mail už je ověřený. Přihlas se heslem.")) }
         case .resetCode: NavigationStack { CodeView(request: CodeRequest(email: "jana.novakova@example.com", reset: true)) }
         case .forgot: NavigationStack { ForgotPasswordView(email: "jana.novakova@example.com") }
         case .offline: NavigationStack { OfflineMapsView() }
