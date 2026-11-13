@@ -71,6 +71,8 @@ final class NotificationStore {
         if topics.any && status == .authorized {
             UIApplication.shared.registerForRemoteNotifications()   // the address can change – iOS hands it over again
         }
+        // the app's language changed (Settings → Taternik → Jazyk) – the messages should follow it
+        if topics.any && UserDefaults.standard.string(forKey: "notify.lang") != AppLanguage.code { markPending() }
         if pending { await upload() }
     }
 
@@ -120,6 +122,7 @@ final class NotificationStore {
         guard pending, let token, let url = ServerConfig.apiURL else { return }
         do {
             try await TatryAPI(base: url).registerDevice(token: token, topics: topics, environment: Self.environment)
+            UserDefaults.standard.set(AppLanguage.code, forKey: "notify.lang")
             pending = false
             UserDefaults.standard.set(false, forKey: "notify.pending")
         } catch {
