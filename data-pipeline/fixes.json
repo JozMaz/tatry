@@ -1,0 +1,12 @@
+{
+  "_doc": "Verified manual corrections applied on top of OSM. Every entry MUST cite evidence (source). Never add guesses.",
+  "trail_colors": [
+    {
+      "way": 1418842497,
+      "add_colors": ["red"],
+      "route": "Orla Perć (Zawrat – Kozi Wierch – Krzyżne)",
+      "evidence": "Potvrzeno uživatelem (trasu prošel, celá je značená červeně); cesta v OSM nese name=Orla Perć, ale chybí v relaci červené trasy.",
+      "verified": "2026-11-11"
+    }
+  ]
+}

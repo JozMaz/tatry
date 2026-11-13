@@ -1,0 +1,11 @@
+data-pipeline/cache/
+data-pipeline/.venv/
+.DS_Store
+ios/*.xcodeproj
+ios/build/
+xcuserdata/
+DerivedData/
+__pycache__/
+
+# local settings of the iOS app (server address for development)
+ios/Config/Local.xcconfig
