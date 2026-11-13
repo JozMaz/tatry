@@ -57,6 +57,8 @@ Bez `RESEND_API_KEY` v `.dev.vars` se e-maily neposílají, ale vypíšou do kon
 
 ## Nasazení
 
+Běží na **https://tatry-api.joz-maz-work.workers.dev**, databáze D1 `tatry` je v EU (od 13. 11. 2026). Poprvé se nasazovalo s prázdnými tajnými hodnotami (`wrangler deploy --secrets-file` – nový Worker bez nich nejde nasadit); dokud nejsou doplněné, neposílají se e-maily a smazání účtu nezruší přihlášení u Applu.
+
 1. Účet Cloudflare: `cp .env.example .env` a do `.env` token jen pro tento projekt (dash.cloudflare.com → My Profile → API Tokens → šablona „Edit Cloudflare Workers“ + oprávnění Account · D1 · Edit) a ID účtu. Skripty `npm run deploy` / `npm run cf -- …` ho použijí přednostně před `CLOUDFLARE_API_TOKEN` ze shellu (`scripts/wrangler.sh`). Bez `.env` jde i `npx wrangler login`, pokud v shellu žádný token není.
 2. Tajné hodnoty (každou zvlášť, wrangler se na hodnotu zeptá):
    - `npm run cf -- secret put RESEND_API_KEY` – resend.com → API Keys.
