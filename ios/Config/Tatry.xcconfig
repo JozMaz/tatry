@@ -1,7 +1,7 @@
 // Server of the app (accounts, backup and sync of routes) – backend/ in this repository.
 // The URL of the deployed Worker; empty = accounts are off in the app.
 // ("/$()/" because "//" starts a comment in .xcconfig files)
-TATRY_API_URL = https:/$()/tatry-api.joz-maz-work.workers.dev
+TATRY_API_URL = https:/$()/api.taternik.app
 
 // Google Cloud → APIs & Services → Credentials → OAuth client ID (type iOS, bundle id app.tatry.Tatry),
 // e.g. 1234567890-abcdefg.apps.googleusercontent.com
