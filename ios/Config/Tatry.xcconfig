@@ -5,7 +5,7 @@ TATRY_API_URL = https:/$()/tatry-api.joz-maz-work.workers.dev
 
 // Google Cloud → APIs & Services → Credentials → OAuth client ID (type iOS, bundle id app.tatry.Tatry),
 // e.g. 1234567890-abcdefg.apps.googleusercontent.com
-TATRY_GOOGLE_CLIENT_ID =
+TATRY_GOOGLE_CLIENT_ID = 1011085631177-jjgina1l7ot9cfi30gk65nv3rrsar5mn.apps.googleusercontent.com
 
 // Local overrides (not committed), e.g. the dev server on your Mac – see Local.xcconfig.example
 #include? "Local.xcconfig"
