@@ -1,12 +1,16 @@
 import SwiftUI
 
+/// screens pushed by value – signing in has to be closed as a whole once the account exists
+enum SettingsRoute: Hashable { case signIn }
+
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
+    @State private var path: [SettingsRoute] = []
 
     var body: some View {
         @Bindable var model = model
-        NavigationStack {
+        NavigationStack(path: $path) {
             Form {
                 AccountSection()
 
@@ -16,6 +20,20 @@ struct SettingsView: View {
                     }
                     .pickerStyle(.inline)
                     .labelsHidden()
+                }
+
+                Section {
+                    NavigationLink {
+                        NotificationsView()
+                    } label: {
+                        LabeledContent {
+                            Text(NotificationStore.shared.topics.any ? "Zapnuto (\(NotificationStore.shared.topics.count))" : "Vypnuto")
+                        } label: {
+                            Label("Upozornění", systemImage: "bell")
+                        }
+                    }
+                } footer: {
+                    Text("Laviny a zimní uzávěry chodníků. Ve výchozím stavu vypnuté.")
                 }
 
                 Section {
@@ -97,6 +115,9 @@ struct SettingsView: View {
                         .font(.footnote)
                 }
             }
+            .navigationDestination(for: SettingsRoute.self) { _ in SignInView() }
+            // signed in (Apple, Google, the code from the e-mail, a new password) → back to Settings from any step
+            .onChange(of: model.account.account) { _, a in if a != nil { path = [] } }
             .navigationTitle("Nastavení")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

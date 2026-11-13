@@ -152,8 +152,13 @@ export async function register(request: Request, env: Env, deps: Deps): Promise<
 export async function verifyEmail(request: Request, env: Env, deps: Deps): Promise<SignInResult> {
   const body = await readJSON(request, 4_000);
   const email = parseEmail(body.email);
-  const user = await env.DB.prepare("SELECT id FROM users WHERE email = ?").bind(email).first<{ id: string }>();
+  const user = await env.DB.prepare("SELECT id, email_verified FROM users WHERE email = ?").bind(email).first<{ id: string; email_verified: number }>();
   if (!user) throw new HttpError(400, "invalid_code");
+  if (user.email_verified === 1) {
+    // e.g. the code was already used (a second tap, another device) – "expired" would be misleading
+    const pending = await env.DB.prepare("SELECT 1 AS x FROM email_codes WHERE user_id = ? AND purpose = 'verify'").bind(user.id).first("x");
+    if (!pending) throw new HttpError(409, "already_verified");
+  }
   await checkCode(user.id, "verify", body.code, env, deps);
   await env.DB.prepare("UPDATE users SET email_verified = 1 WHERE id = ?").bind(user.id).run();
   return { ...(await openSession(user.id, env, deps)), provider: "email", email, created: true };

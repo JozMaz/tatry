@@ -138,6 +138,11 @@ nonisolated struct TatryAPI: Sendable {
         return try await send("POST", "v1/routes/sync", Body(cursor: cursor, changes: changes), token: token)
     }
 
+    /// a request answered with no content (204 / 202)
+    func sendNoContent<B: Encodable>(_ method: String, _ path: String, _ body: B, token: String? = nil) async throws {
+        let _: Empty = try await send(method, path, body, token: token)
+    }
+
     private func send<B: Encodable, T: Decodable>(_ method: String, _ path: String, _ body: B?, token: String? = nil) async throws -> T {
         var req = URLRequest(url: base.appending(path: path))
         req.httpMethod = method
@@ -558,6 +563,7 @@ enum AccountText {
             case "invalid_email": return String(localized: "Zkontroluj e-mailovou adresu.")
             case "invalid_code": return String(localized: "Kód nesedí. Zkontroluj ho v e-mailu.")
             case "code_expired": return String(localized: "Platnost kódu vypršela. Nech si poslat nový.")
+            case "already_verified": return String(localized: "Tenhle e-mail už je ověřený. Přihlas se heslem.")
             case "too_many_attempts": return String(localized: "Příliš mnoho pokusů. Nech si poslat nový kód.")
             case "too_many_requests": return String(localized: "Příliš mnoho pokusů. Zkus to za chvíli znovu.")
             case "invalid_token": return String(localized: "Přihlášení se nepodařilo ověřit. Zkus to znovu.")
