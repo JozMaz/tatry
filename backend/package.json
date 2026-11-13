@@ -1,0 +1,28 @@
+{
+  "name": "tatry-api",
+  "version": "1.0.0",
+  "description": "Tatry app backend: accounts and route sync (Cloudflare Workers + D1)",
+  "scripts": {
+    "dev": "wrangler dev --ip 0.0.0.0",
+    "dev:remote": "sh scripts/wrangler.sh dev --remote",
+    "test": "vitest run",
+    "check": "tsc -p . && tsc -p test",
+    "types": "wrangler types --strict-vars=false",
+    "db:migrate:local": "wrangler d1 migrations apply DB --local",
+    "db:migrate:remote": "sh scripts/wrangler.sh d1 migrations apply DB --remote",
+    "deploy": "sh scripts/wrangler.sh d1 migrations apply DB --remote && sh scripts/wrangler.sh deploy",
+    "cf": "sh scripts/wrangler.sh"
+  },
+  "type": "module",
+  "dependencies": {
+    "jose": "^6.2.17"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.8.1",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0",
+    "wrangler": "^4.161.0"
+  },
+  "private": true
+}
