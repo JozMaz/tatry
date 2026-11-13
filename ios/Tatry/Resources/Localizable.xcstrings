@@ -1322,6 +1322,22 @@
         }
       }
     },
+    "Chodníky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szlaki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chodníky"
+          }
+        }
+      }
+    },
     "Co se stalo": {
       "localizations": {
         "pl": {
@@ -2013,6 +2029,38 @@
         }
       }
     },
+    "Když HZS nebo TOPR zvýší či sníží stupeň nebezpečí.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdy HZS lub TOPR podniesie albo obniży stopień zagrożenia."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keď HZS alebo TOPR zvýši či zníži stupeň nebezpečenstva."
+          }
+        }
+      }
+    },
+    "Když vyjde předpověď na další den (v sezóně obvykle večer).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdy ukaże się prognoza na kolejny dzień (w sezonie zwykle wieczorem)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keď vyjde predpoveď na ďalší deň (v sezóne zvyčajne večer)."
+          }
+        }
+      }
+    },
     "Klouzavý sníh": {
       "localizations": {
         "pl": {
@@ -2233,6 +2281,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lavíny"
+          }
+        }
+      }
+    },
+    "Laviny a zimní uzávěry chodníků. Ve výchozím stavu vypnuté.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lawiny i zimowe zamknięcia szlaków. Domyślnie wyłączone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavíny a zimné uzávery chodníkov. Predvolene vypnuté."
           }
         }
       }
@@ -2915,6 +2979,22 @@
         }
       }
     },
+    "Nová lavinová předpověď": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowa prognoza lawinowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nová lavínová predpoveď"
+          }
+        }
+      }
+    },
     "Nová trasa": {
       "localizations": {
         "pl": {
@@ -3215,6 +3295,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ortofoto ZBGIS (Slovensko) a GUGiK (Poľsko), len územie Tatier. Základná stačí na prehľad, podrobná ukáže aj jednotlivé balvany a stopy v sutine."
+          }
+        }
+      }
+    },
+    "Otevřít Nastavení iPhonu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia iPhone’a"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvoriť Nastavenia iPhonu"
           }
         }
       }
@@ -3711,6 +3807,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Poslať kód znova (%lld s)"
+          }
+        }
+      }
+    },
+    "Poslat zkušební upozornění": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślij powiadomienie testowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslať skúšobné upozornenie"
           }
         }
       }
@@ -4322,6 +4434,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server pre účty zatiaľ nie je nastavený."
+          }
+        }
+      }
+    },
+    "Server zatím upozornění neposílá.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serwer jeszcze nie wysyła powiadomień."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server zatiaľ upozornenia neposiela."
           }
         }
       }
@@ -4969,6 +5097,22 @@
         }
       }
     },
+    "Tenhle e-mail už je ověřený. Přihlas se heslem.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ten e-mail jest już potwierdzony. Zaloguj się hasłem."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tento e-mail je už overený. Prihlás sa heslom."
+          }
+        }
+      }
+    },
     "Terén": {
       "localizations": {
         "pl": {
@@ -5353,6 +5497,54 @@
         }
       }
     },
+    "Upozornění chodí jen přes den, od 7 do 22 hodin. Účet k nim nepotřebuješ – server zná jen adresu tohoto iPhonu pro upozornění a to, co máš zapnuté.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powiadomienia przychodzą tylko w dzień, od 7 do 22. Nie potrzebujesz do nich konta – serwer zna tylko adres tego iPhone’a do powiadomień i to, co masz włączone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upozornenia chodia len cez deň, od 7 do 22 hodín. Účet na ne nepotrebuješ – server pozná len adresu tohto iPhonu pre upozornenia a to, čo máš zapnuté."
+          }
+        }
+      }
+    },
+    "Upozornění jsou pro Tatry vypnutá v Nastavení iPhonu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powiadomienia dla Tatr są wyłączone w Ustawieniach iPhone’a."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upozornenia sú pre Tatry vypnuté v Nastaveniach iPhonu."
+          }
+        }
+      }
+    },
+    "Upozornění se nepodařilo doručit. Zkus to za chvíli znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się dostarczyć powiadomienia. Spróbuj za chwilę ponownie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upozornenie sa nepodarilo doručiť. Skús to o chvíľu znova."
+          }
+        }
+      }
+    },
     "Uzavřeno (TPN) bez udání důvodu": {
       "localizations": {
         "pl": {
@@ -5525,6 +5717,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verzia dát"
+          }
+        }
+      }
+    },
+    "Večer předtím, než uzávěra začne, a ráno, když skončí.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wieczorem przed rozpoczęciem zamknięcia i rano, gdy się skończy."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Večer predtým, ako uzávera začne, a ráno, keď skončí."
           }
         }
       }
@@ -5749,6 +5957,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vyhliadky"
+          }
+        }
+      }
+    },
+    "Vypnuto": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyłączone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vypnuté"
           }
         }
       }
@@ -5996,6 +6220,22 @@
         }
       }
     },
+    "Zapnuto (%lld)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Włączone (%lld)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapnuté (%lld)"
+          }
+        }
+      }
+    },
     "Zapomenuté heslo": {
       "localizations": {
         "pl": {
@@ -6204,6 +6444,22 @@
         }
       }
     },
+    "Zimní uzávěry chodníků": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimowe zamknięcia szlaków"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimné uzávery chodníkov"
+          }
+        }
+      }
+    },
     "Zjišťuji polohu…": {
       "localizations": {
         "pl": {
@@ -6232,6 +6488,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Skontroluj e-mailovú adresu."
+          }
+        }
+      }
+    },
+    "Změna lavinového stupně": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmiana stopnia zagrożenia lawinowego"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmena lavínového stupňa"
           }
         }
       }
@@ -6568,6 +6840,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "dĺžka"
+          }
+        }
+      }
+    },
+    "iPhone se nepodařilo přihlásit k upozorněním. Zkus to později znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się zarejestrować iPhone’a do powiadomień. Spróbuj później."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone sa nepodarilo prihlásiť k upozorneniam. Skús to neskôr znova."
           }
         }
       }

@@ -72,3 +72,14 @@ struct AccountTests {
         #expect(byName["Svinica"]?.needsUpload == false)
     }
 }
+
+struct NotificationTopicsTests {
+    @Test func choicesAreSentInTheServersShape() throws {
+        let t = NotificationTopics(avalancheLevel: true, avalancheBulletin: false, closures: true)
+        let obj = try #require(JSONSerialization.jsonObject(with: JSONEncoder().encode(t)) as? [String: Bool])
+        // backend/src/notify.ts reads exactly these keys
+        #expect(obj == ["avalancheLevel": true, "avalancheBulletin": false, "closures": true])
+        #expect(t.any && t.count == 2)
+        #expect(!NotificationTopics().any)
+    }
+}

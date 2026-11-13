@@ -22,17 +22,22 @@
   ],
   // public/ (e-mail images: app icon, Tatras skyline) served as static files
   "assets": { "directory": "./public" },
+  // notifications: avalanche bulletins and trail closures are checked every 15 minutes
+  "triggers": { "crons": ["*/15 * * * *"] },
   "vars": {
     // Apple: the iOS app's bundle id (+ later the Services ID for Android / web sign-in), comma separated
     "APPLE_CLIENT_IDS": "app.tatry.Tatry",
     "APPLE_TEAM_ID": "N55SYW5XMC",
     // Google: OAuth client ids (iOS, Android, web), comma separated – filled in once they exist
-    "GOOGLE_CLIENT_IDS": "",
+    "GOOGLE_CLIENT_IDS": "1011085631177-jjgina1l7ot9cfi30gk65nv3rrsar5mn.apps.googleusercontent.com",
     // sender of the e-mails – an address on a domain verified in Resend
-    "MAIL_FROM": "Tatry <onboarding@resend.dev>",
+    "MAIL_FROM": "Tatry <ucet@taternik.app>",
     // "1" only in .dev.vars: without a Resend key the e-mails are printed to the console instead
-    "MAIL_DEV_LOG": "0"
+    "MAIL_DEV_LOG": "0",
+    // push notifications go to this app (bundle id)
+    "APNS_TOPIC": "app.tatry.Tatry"
   },
   // `npx wrangler secret put <NAME>` – Sign in with Apple key (Apple Developer → Keys) and the Resend API key
-  "secrets": { "required": ["APPLE_KEY_ID", "APPLE_PRIVATE_KEY", "RESEND_API_KEY"] }
+  // APNS_*: the Apple Push Notifications key (Apple Developer → Keys), separate from the Sign in with Apple one
+  "secrets": { "required": ["APPLE_KEY_ID", "APPLE_PRIVATE_KEY", "RESEND_API_KEY", "APNS_KEY_ID", "APNS_PRIVATE_KEY"] }
 }

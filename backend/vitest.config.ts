@@ -18,6 +18,7 @@ export default defineConfig({
             RESEND_API_KEY: "test-resend-key",
             MAIL_FROM: "Tatry <test@example.com>",
             MAIL_DEV_LOG: "0",
+            APNS_KEY_ID: "APNSKEY123",
           },
         },
       };

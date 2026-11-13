@@ -18,6 +18,8 @@ Cloudflare Workers + databáze D1 (v EU), e-maily přes Resend. Appka funguje i 
 | `POST /v1/auth/logout` | ukončí přihlášení tohoto zařízení |
 | `GET /v1/me` | účet: e-mail, způsoby přihlášení, počet tras |
 | `DELETE /v1/account` | smaže účet i všechny trasy (a zruší přihlášení u Applu, jak Apple vyžaduje) |
+| `PUT /v1/devices` | notifikace: `{ token, platform, environment, lang, topics: { avalancheLevel, avalancheBulletin, closures } }`; vše vypnuté = zařízení se zapomene. Bez účtu. |
+| `POST /v1/devices/test` | zkušební notifikace na dané zařízení |
 | `POST /v1/routes/sync` | `{ cursor, changes: [{ id, updatedAt, deleted?, data? }] }` → `{ cursor, more, routes }` |
 
 Přihlášení = náhodný token (`Authorization: Bearer …`); v databázi je jen jeho SHA-256. Odpovědi s chybou: `{ "error": "kód" }`.
@@ -36,6 +38,19 @@ Přihlášení = náhodný token (`Authorization: Bearer …`); v databázi je j
 ```
 
 **Co server ukládá:** e-mail (u Apple jen pokud ho uživatel sdílí, často anonymní `@privaterelay.appleid.com`), hash hesla, ID od Apple / Google, Apple refresh token (jen kvůli zrušení přihlášení při smazání účtu), trasy. Žádná jména ani polohy mimo uložené trasy.
+
+## Notifikace
+
+Uživatel si je zapíná v appce (Nastavení → Upozornění, výchozí stav vypnuto, povolení iOS se žádá až u prvního zapnutí). Server zná jen push adresu zařízení, jazyk a zvolená témata (`devices`), žádný účet.
+
+Každých 15 minut (cron) `src/notify.ts`:
+- **lavinový stupeň:** stáhne předpovědi HZS a TOPR (dnes a zítra, stejné soubory jako appka). Když se změní nejvyšší platný stupeň, pošle zprávu;
+- **nová předpověď:** když vyjde novější publikace. Na stejný den pošle „Aktualizovaná“;
+- **zimní uzávěry:** kalendář `src/closures.json` z dat appky (`data-pipeline/export_closures.py`, krok `closures` v `update_all.py`). Zpráva přijde večer před začátkem (od 18 h) a ráno po konci (od 8 h), každá jen jednou.
+
+Od 22 do 7 h se nic neposílá, změny z noci přijdou ráno. První běh si stav jen zapamatuje. Co už bylo oznámeno, je v `notify_state`. Zařízení, které Apple odmítne (410 / BadDeviceToken), se smaže.
+
+Odesílá se přes APNs (`src/push.ts`): token je ES256 JWT podepsaný klíčem `APNS_KEY_ID` / `APNS_PRIVATE_KEY` (Apple Developer → Keys → APNs, zvlášť od klíče pro Sign in with Apple), topic `APNS_TOPIC`. Vývojové buildy používají sandbox, buildy z App Store produkci. APNs chce HTTP/2, nasazený Worker ho má přes proxy Cloudflare, `wrangler dev` ne. Lokálně se proto notifikace neodešlou, testy používají falešný APNs.
 
 ## Lokálně
 

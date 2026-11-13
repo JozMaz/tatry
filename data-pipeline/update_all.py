@@ -1,7 +1,7 @@
 """Run the whole data pipeline in order (fresh data from every source + all checks).
 
 Usage: .venv/bin/python -I -u update_all.py [--from STEP]
-Steps: osm dem names photos official bdot lidar check demgrid build idmap places terrain slope glyphs clip satfetch satbal
+Steps: osm dem names photos official bdot lidar check demgrid build closures idmap places terrain slope glyphs clip satfetch satbal
 Log goes to stdout; a step marked critical stops the run when it fails.
 """
 import os
@@ -25,6 +25,7 @@ STEPS = [
     ("check", ["check_dem.py"], True),
     ("demgrid", ["dem_grid.py"], True),        # LIDAR elevation grid for trail profiles / ascents
     ("build", ["build.py"], True),
+    ("closures", ["export_closures.py"], False),   # closure calendar for the server's notifications
     ("idmap", ["idmap.py", os.path.join(HERE, "cache", "segments.prev.geojson")], False),
     ("places", ["check_places.py"], False),
     ("terrain", ["terrain_detail.py"], True),

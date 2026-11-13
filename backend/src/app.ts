@@ -2,6 +2,7 @@
 // Endpoints are listed in backend/README.md.
 
 import * as auth from "./auth";
+import { registerDevice, sendTest } from "./notify";
 import { syncRoutes } from "./routes";
 import { clientIP, HttpError, json, limit, liveDeps, logError, type Deps } from "./util";
 
@@ -44,6 +45,14 @@ export async function handle(request: Request, env: Env, ctx: ExecutionContext, 
         await auth.deleteAccount(s.userId, env, deps);
         return new Response(null, { status: 204 });
       }
+      case "PUT /v1/devices":
+        await limit(env.API_LIMITER, clientIP(request));
+        await registerDevice(request, env, deps);
+        return new Response(null, { status: 204 });
+      case "POST /v1/devices/test":
+        await limit(env.AUTH_LIMITER, clientIP(request));
+        await sendTest(request, env, deps);
+        return new Response(null, { status: 204 });
       case "POST /v1/routes/sync": {
         const s = await auth.session(request, env, ctx, deps);
         await limit(env.API_LIMITER, s.userId);
