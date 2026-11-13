@@ -4,14 +4,17 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-11-13",
   "compatibility_flags": ["nodejs_compat"],
+  // https://tatry-api.joz-maz-work.workers.dev – no preview URLs of other versions
+  "workers_dev": true,
+  "preview_urls": false,
   "observability": {
     "enabled": true,
     "logs": { "enabled": true, "head_sampling_rate": 1 },
     "traces": { "enabled": true, "head_sampling_rate": 0.05 }
   },
-  // Created automatically on the first deploy, data stays in the EU.
+  // created by the first deploy (2026-11-13), data stays in the EU
   "d1_databases": [
-    { "binding": "DB", "database_name": "tatry", "jurisdiction": "eu", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "tatry", "database_id": "03458bd1-d0a7-4cd0-a177-5e3d7ed00043", "jurisdiction": "eu", "migrations_dir": "migrations" }
   ],
   "ratelimits": [
     { "name": "AUTH_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } },
