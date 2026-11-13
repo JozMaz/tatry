@@ -8,5 +8,9 @@ RESEND_API_KEY=
 APPLE_KEY_ID=
 APPLE_PRIVATE_KEY=
 
+# Apple Push Notifications key (only notifications to a real phone need it; `wrangler dev` cannot reach APNs anyway)
+APNS_KEY_ID=
+APNS_PRIVATE_KEY=
+
 # Google OAuth client ids (iOS, Android), comma separated
 GOOGLE_CLIENT_IDS=

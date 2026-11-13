@@ -3,6 +3,7 @@ import SwiftData
 
 @main
 struct TatryApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     let container: ModelContainer
     @State private var model: AppModel
 
@@ -68,6 +69,7 @@ struct RootView: View {
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
                 Task { await model.avalanche.refresh(ifOlderThan: 600) }
+                Task { await NotificationStore.shared.refresh() }   // still allowed? current push address?
                 model.account.scheduleSync()        // routes edited on another device
             }
         }

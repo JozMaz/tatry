@@ -107,6 +107,13 @@ struct MapScreen: View {
         }
         .sheet(isPresented: $showSearch) { SearchView() }
         .sheet(isPresented: $showSettings) { SettingsView() }
+        // a tapped notification: avalanche ones open the bulletin, closure ones the map
+        .onChange(of: NotificationStore.shared.opened, initial: true) { _, kind in
+            guard let kind else { return }
+            NotificationStore.shared.opened = nil
+            model.selectedTab = .map
+            if kind == "avalanche" { showAvalanche = true }
+        }
         .sheet(isPresented: $showAvalanche) {
             NavigationStack { AvalancheView(onClose: { showAvalanche = false }) }
         }

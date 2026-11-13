@@ -101,6 +101,10 @@ Jak to funguje:
 - Odhlášení se zeptá, jestli trasy nechat v iPhonu. Smazání účtu smaže účet i trasy na serveru, v iPhonu zůstanou.
 - Nastavení → Účet: přihlášení, stav zálohy, odhlášení, smazání účtu (Apple to vyžaduje).
 
+## Notifikace
+
+V Nastavení → Upozornění jsou tři přepínače, výchozí stav je vypnuto: změna lavinového stupně, nová lavinová předpověď a zimní uzávěry chodníků. O povolení iOS se appka zeptá až u prvního zapnutí. Účet k notifikacím není potřeba. Appka pošle serveru push adresu a volby (`Data/Notifications.swift`). Ťuknutí na lavinovou notifikaci otevře předpověď. Server: `backend/README.md` → Notifikace.
+
 ## Další kroky
 
 - Import GPX (Strava, hodinky) s automatickým vybarvením prošlých úseků.

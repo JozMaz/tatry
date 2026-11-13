@@ -48,6 +48,8 @@ targets:
       path: Tatry/Tatry.entitlements
       properties:
         com.apple.developer.applesignin: [Default]
+        # push notifications (Xcode sets "production" itself when exporting for the App Store)
+        aps-environment: development
     info:
       path: Tatry/Info.plist
       properties:
