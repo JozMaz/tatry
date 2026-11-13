@@ -1,0 +1,154 @@
+{
+  "version": 8,
+  "name": "Tatry",
+  "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+  "sources": {
+    "omt": {
+      "type": "vector",
+      "url": "https://tiles.openfreemap.org/planet",
+      "attribution": "<a href=\"https://openfreemap.org\">OpenFreeMap</a> <a href=\"https://www.openmaptiles.org/\">© OpenMapTiles</a> <a href=\"https://www.openstreetmap.org/copyright\">© OpenStreetMap</a>"
+    },
+    "dem": {
+      "type": "raster-dem",
+      "tiles": ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"],
+      "encoding": "terrarium",
+      "tileSize": 256,
+      "maxzoom": 12,
+      "attribution": "<a href=\"https://registry.opendata.aws/terrain-tiles/\">Terrain Tiles (Mapzen, AWS)</a>"
+    },
+    "satellite-pl": {
+      "type": "raster",
+      "tiles": ["https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Raster&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg&TRANSPARENT=FALSE"],
+      "tileSize": 256,
+      "bounds": [18.5, 49.15, 21.5, 51.0],
+      "maxzoom": 19,
+      "attribution": "<a href=\"https://www.geoportal.gov.pl\">Ortofotomapa © GUGiK</a>"
+    },
+    "satellite-sk": {
+      "type": "raster",
+      "tiles": ["https://zbgis.skgeodesy.sk/zbgis/rest/services/Ortofoto/MapServer/tile/{z}/{y}/{x}?blankTile=false"],
+      "tileSize": 256,
+      "bounds": [18.5, 47.7, 21.5, 49.62],
+      "maxzoom": 19,
+      "attribution": "<a href=\"https://www.geoportal.sk\">Ortofotomozaika SR © GKÚ Bratislava, NLC (CC BY 4.0)</a>"
+    }
+  },
+  "layers": [
+    { "id": "background", "type": "background", "paint": { "background-color": "#F4F2EC" } },
+
+    { "id": "satellite-pl", "type": "raster", "source": "satellite-pl", "layout": { "visibility": "none" },
+      "paint": { "raster-saturation": -0.1 } },
+    { "id": "satellite-sk", "type": "raster", "source": "satellite-sk", "layout": { "visibility": "none" },
+      "paint": { "raster-saturation": -0.1, "raster-fade-duration": 0 } },
+
+    { "id": "base-landuse-residential", "type": "fill", "source": "omt", "source-layer": "landuse", "minzoom": 10,
+      "filter": ["match", ["get", "class"], ["residential", "suburb", "neighbourhood", "commercial", "retail", "industrial", "hospital", "school"], true, false],
+      "paint": { "fill-color": "#ECE6DC" } },
+
+    { "id": "base-landcover-farmland", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["==", ["get", "class"], "farmland"],
+      "paint": { "fill-color": "#F4F0DC" } },
+
+    { "id": "base-landcover-meadow", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["all", ["==", ["get", "class"], "grass"], ["!=", ["get", "subclass"], "scrub"]],
+      "paint": { "fill-color": "#E5ECD6" } },
+
+    { "id": "base-landcover-wetland", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["==", ["get", "class"], "wetland"],
+      "paint": { "fill-color": "#DCEBDD" } },
+
+    { "id": "base-landcover-scree", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["all", ["==", ["get", "class"], "rock"], ["!=", ["get", "subclass"], "bare_rock"]],
+      "paint": { "fill-color": "#E7E6E2" } },
+
+    { "id": "base-landcover-rock", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["all", ["==", ["get", "class"], "rock"], ["==", ["get", "subclass"], "bare_rock"]],
+      "paint": { "fill-color": "#DEDDDA" } },
+
+    { "id": "base-landcover-ice", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["==", ["get", "class"], "ice"],
+      "paint": { "fill-color": "#F3F8FC" } },
+
+    { "id": "base-landcover-scrub", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["all", ["==", ["get", "class"], "grass"], ["==", ["get", "subclass"], "scrub"]],
+      "paint": { "fill-color": "#C6DCBD" } },
+
+    { "id": "base-landcover-wood", "type": "fill", "source": "omt", "source-layer": "landcover",
+      "filter": ["==", ["get", "class"], "wood"],
+      "paint": { "fill-color": "#BCD8AA", "fill-outline-color": "#ABCB98" } },
+
+    { "id": "base-hillshade", "type": "hillshade", "source": "dem",
+      "paint": {
+        "hillshade-exaggeration": ["interpolate", ["linear"], ["zoom"], 9, 0.75, 12, 0.68, 14, 0.55, 16, 0.45],
+        "hillshade-shadow-color": "#4A4F5E",
+        "hillshade-highlight-color": "#FFFFFF",
+        "hillshade-accent-color": "#767B8A",
+        "hillshade-illumination-direction": 315
+      } },
+
+    { "id": "base-waterway", "type": "line", "source": "omt", "source-layer": "waterway", "minzoom": 11,
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": "#6FBDCA",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 11, ["match", ["get", "class"], "river", 1.1, 0.5], 16, ["match", ["get", "class"], "river", 3.6, 1.8]]
+      } },
+
+    { "id": "base-water", "type": "fill", "source": "omt", "source-layer": "water",
+      "paint": { "fill-color": "#6FBDCA" } },
+
+    { "id": "base-park-outline", "type": "line", "source": "omt", "source-layer": "park",
+      "filter": ["==", ["get", "class"], "national_park"],
+      "paint": { "line-color": "#5E9E52", "line-opacity": 0.45, "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1.2, 14, 3], "line-dasharray": [3, 2] } },
+
+    { "id": "base-border-halo", "type": "line", "source": "omt", "source-layer": "boundary",
+      "filter": ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1]],
+      "paint": { "line-color": "#C9A8D6", "line-opacity": 0.35, "line-width": ["interpolate", ["linear"], ["zoom"], 9, 3, 15, 7] } },
+    { "id": "base-border", "type": "line", "source": "omt", "source-layer": "boundary",
+      "filter": ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1]],
+      "paint": { "line-color": "#8E5BA6", "line-opacity": 0.6, "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1, 15, 1.8], "line-dasharray": [5, 2, 1, 2] } },
+
+    { "id": "base-aerialway", "type": "line", "source": "omt", "source-layer": "transportation", "minzoom": 11,
+      "filter": ["==", ["get", "class"], "aerialway"],
+      "paint": { "line-color": "#4D4D4D", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.6, 16, 1.4] } },
+
+    { "id": "base-rail", "type": "line", "source": "omt", "source-layer": "transportation", "minzoom": 10,
+      "filter": ["==", ["get", "class"], "rail"],
+      "paint": { "line-color": "#8A847C", "line-width": ["interpolate", ["linear"], ["zoom"], 10, 1, 16, 2.5] } },
+    { "id": "base-rail-dash", "type": "line", "source": "omt", "source-layer": "transportation", "minzoom": 12,
+      "filter": ["==", ["get", "class"], "rail"],
+      "paint": { "line-color": "#FFFFFF", "line-width": ["interpolate", ["linear"], ["zoom"], 12, 0.6, 16, 1.5], "line-dasharray": [3, 3] } },
+
+    { "id": "base-road-casing", "type": "line", "source": "omt", "source-layer": "transportation", "minzoom": 9,
+      "filter": ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary", "tertiary", "minor", "service"], true, false],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": ["match", ["get", "class"], ["motorway", "trunk", "primary"], "#D69B3A", "secondary", "#D3B260", "#CBC3B6"],
+        "line-width": ["interpolate", ["exponential", 1.5], ["zoom"],
+          9, ["match", ["get", "class"], ["motorway", "trunk", "primary"], 2.2, "secondary", 1.6, 0.6],
+          16, ["match", ["get", "class"], ["motorway", "trunk", "primary"], 12, "secondary", 10, "service", 4, 7]]
+      } },
+    { "id": "base-road", "type": "line", "source": "omt", "source-layer": "transportation", "minzoom": 9,
+      "filter": ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary", "tertiary", "minor", "service"], true, false],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": ["match", ["get", "class"], ["motorway", "trunk", "primary"], "#FFCF7A", "secondary", "#FFE9A6", "#FFFFFF"],
+        "line-width": ["interpolate", ["exponential", 1.5], ["zoom"],
+          9, ["match", ["get", "class"], ["motorway", "trunk", "primary"], 1.4, "secondary", 1.0, 0.0],
+          16, ["match", ["get", "class"], ["motorway", "trunk", "primary"], 10, "secondary", 8, "service", 2.6, 5.5]]
+      } },
+
+    { "id": "base-building", "type": "fill", "source": "omt", "source-layer": "building", "minzoom": 14,
+      "paint": { "fill-color": "#DCD3C6", "fill-outline-color": "#C5BBAD" } },
+
+    { "id": "label-place", "type": "symbol", "source": "omt", "source-layer": "place", "minzoom": 9,
+      "filter": ["match", ["get", "class"], ["city", "town", "village", "suburb", "hamlet"], true, false],
+      "layout": {
+        "text-field": ["coalesce", ["get", "name"], ["get", "name:latin"]],
+        "text-font": ["match", ["get", "class"], ["city", "town", "village"], ["literal", ["NotoSans-Bold"]], ["literal", ["NotoSans-Regular"]]],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 9, ["match", ["get", "class"], ["city", "town"], 12, "village", 10.5, 9.5], 15, ["match", ["get", "class"], ["city", "town"], 17, "village", 14.5, 12.5]],
+        "text-max-width": 8,
+        "symbol-sort-key": ["match", ["get", "class"], ["city", "town"], 0, "village", 1, 2]
+      },
+      "paint": { "text-color": "#4A4640", "text-halo-color": "rgba(255,255,255,0.9)", "text-halo-width": 1.6 } }
+  ]
+}

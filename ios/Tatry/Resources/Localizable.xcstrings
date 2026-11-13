@@ -1,0 +1,7536 @@
+{
+  "sourceLanguage": "cs",
+  "strings": {
+    " (z toho %@ horolezecký nebo zaniklý terén)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (w tym %@ terenu taternickiego lub opuszczonych ścieżek)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (z toho %@ horolezecký alebo zaniknutý terén)"
+          }
+        }
+      }
+    },
+    "%@   %@": {
+      "shouldTranslate": false
+    },
+    "%@ %@": {
+      "shouldTranslate": false
+    },
+    "%@ km": {
+      "shouldTranslate": false
+    },
+    "%@ mimo značené chodníky.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ poza szlakami znakowanymi."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ mimo značených chodníkov."
+          }
+        }
+      }
+    },
+    "%@ trasy vede mimo značené chodníky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ trasy prowadzi poza szlakami znakowanymi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ trasy vedie mimo značených chodníkov"
+          }
+        }
+      }
+    },
+    "%@ vede mimo cestičky (rovné čáry mezi body). Délka a převýšení jsou podle terénního modelu, skutečná cesta bývá delší a pomalejší.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ prowadzi poza ścieżkami (proste linie między punktami). Długość i przewyższenie wg modelu terenu – w rzeczywistości droga bywa dłuższa i wolniejsza."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ vedie mimo chodníkov (rovné čiary medzi bodmi). Dĺžka a prevýšenie sú podľa modelu terénu, skutočná cesta býva dlhšia a pomalšia."
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "shouldTranslate": false
+    },
+    "%@ · %@ %@": {
+      "shouldTranslate": false
+    },
+    "%@ · ↑ %lld m · ↓ %lld m · %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · ↑ %lld m · ↓ %lld m · %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · ↑ %lld m · ↓ %lld m · %@"
+          }
+        }
+      }
+    },
+    "%@ · ↑%lld ↓%lld m": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · ↑%lld ↓%lld m"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · ↑%lld ↓%lld m"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld bodů": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld body"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld bod"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld bodů"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punkty"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punktów"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punkt"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punktu"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld body"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld bod"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld bodov"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld chat": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chaty"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chata"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chat"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld schroniska"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld schronisk"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld schronisko"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld schroniska"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chaty"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chata"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chát"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld m": {
+      "shouldTranslate": false
+    },
+    "%lld m od nejbližší cestičky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld m od najbliższej ścieżki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld m od najbližšieho chodníka"
+          }
+        }
+      }
+    },
+    "%lld ples": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld plesa"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld pleso"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ples"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld stawy"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld stawów"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld staw"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld stawu"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld plesá"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld pleso"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld plies"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld sedel": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sedla"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sedlo"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sedel"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld przełęcze"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld przełęczy"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld przełęcz"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld przełęczy"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sedlá"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sedlo"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sediel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld vodopádů": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopády"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopád"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopádů"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld wodospady"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld wodospadów"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld wodospad"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld wodospadu"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopády"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopád"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vodopádov"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld vrcholů": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrcholy"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrchol"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrcholů"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld szczyty"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld szczytów"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld szczyt"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld szczytu"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrcholy"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrchol"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vrcholov"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld vyhlídek": {
+      "localizations": {
+        "cs": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhlídky"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhlídka"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhlídek"
+                }
+              }
+            }
+          }
+        },
+        "pl": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punkty widokowe"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punktów widokowych"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punkt widokowy"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld punktu widokowego"
+                }
+              }
+            }
+          }
+        },
+        "sk": {
+          "variations": {
+            "plural": {
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhliadky"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhliadka"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vyhliadok"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld–%lld m": {
+      "shouldTranslate": false
+    },
+    ". V TANAPu i TPN je pohyb mimo značené chodníky zakázán – výjimky má jen doprovod horského vůdce a horolezci.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ". W TPN i TANAP poruszanie się poza szlakami jest zabronione – wyjątek stanowią wyjścia z przewodnikiem i taternicy."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ". V TANAP-e aj TPN je pohyb mimo značených chodníkov zakázaný – výnimky majú len sprievod horského vodcu a horolezci."
+          }
+        }
+      }
+    },
+    "0": {
+      "shouldTranslate": false
+    },
+    "Aktualizovat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizuj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizovať"
+          }
+        }
+      }
+    },
+    "Aktuálně uzavřeno správou parku": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obecnie zamknięte przez dyrekcję parku"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuálne uzavreté správou parku"
+          }
+        }
+      }
+    },
+    "Aplikace záchranářů": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacje ratowników"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikácie záchranárov"
+          }
+        }
+      }
+    },
+    "Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Tatry → Jazyk. Názvy míst jsou vždy slovenské a polské.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja jest po czesku, słowacku i polsku. Język pochodzi z ustawień iPhone’a; tylko dla tej aplikacji zmienisz go w Ustawienia → Tatry → Język. Nazwy miejsc są zawsze słowackie i polskie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikácia je po česky, slovensky a poľsky. Jazyk sa berie z jazykov iPhonu; len pre túto aplikáciu ho zmeníš v Nastaveniach → Tatry → Jazyk. Názvy miest sú vždy slovenské a poľské."
+          }
+        }
+      }
+    },
+    "Aspoň 8 znaků": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Co najmniej 8 znaków"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aspoň 8 znakov"
+          }
+        }
+      }
+    },
+    "Bez cestičky v okolí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak ścieżki w pobliżu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez chodníka v okolí"
+          }
+        }
+      }
+    },
+    "Bez cestičky v okolí – horolezecký terén": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak ścieżki w pobliżu – teren taternicki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez chodníka v okolí – horolezecký terén"
+          }
+        }
+      }
+    },
+    "Bez internetu pak tahle část mapy nebude vidět.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez internetu ta część mapy nie będzie wtedy widoczna."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez internetu potom táto časť mapy nebude vidieť."
+          }
+        }
+      }
+    },
+    "Bez internetu – lesy, voda a obce se nenačtou. Stáhni si mapu v Nastavení → Offline mapy.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak internetu – lasy, woda i miejscowości się nie wczytają. Pobierz mapę w Ustawieniach → Mapy offline."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez internetu – lesy, voda a obce sa nenačítajú. Stiahni si mapu v Nastaveniach → Offline mapy."
+          }
+        }
+      }
+    },
+    "Bez internetu – satelit není stažený (Nastavení → Offline mapy).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak internetu – satelita nie jest pobrana (Ustawienia → Mapy offline)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez internetu – satelit nie je stiahnutý (Nastavenia → Offline mapy)."
+          }
+        }
+      }
+    },
+    "Bez neznačených cest vede trasa po značených chodnících; neznačenou cestu použije jen u bodu, který na ní leží.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez ścieżek nieznakowanych trasa prowadzi szlakami; ścieżkę nieznakowaną wykorzysta tylko przy punkcie, który na niej leży."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez neznačených ciest vedie trasa po značených chodníkoch; neznačenú cestu použije len pri bode, ktorý na nej leží."
+          }
+        }
+      }
+    },
+    "Bez připojení a bez uložené předpovědi.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak połączenia i zapisanego komunikatu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez pripojenia a bez uloženej predpovede."
+          }
+        }
+      }
+    },
+    "Bez připojení k internetu. Zkus to, až budeš mít signál.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak połączenia z internetem. Spróbuj, gdy będziesz mieć zasięg."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez pripojenia na internet. Skús to, keď budeš mať signál."
+          }
+        }
+      }
+    },
+    "Bez připojení – stahování čeká": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak połączenia – pobieranie czeka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez pripojenia – sťahovanie čaká"
+          }
+        }
+      }
+    },
+    "Bez připojení – uložená předpověď z %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak połączenia – zapisany komunikat z %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez pripojenia – uložená predpoveď z %@"
+          }
+        }
+      }
+    },
+    "Bez viditelné stopy – jen terén": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez widocznej ścieżki – tylko teren"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez viditeľnej stopy – len terén"
+          }
+        }
+      }
+    },
+    "Bez výrazného problému": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak wyraźnego problemu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez výrazného problému"
+          }
+        }
+      }
+    },
+    "Bod": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod"
+          }
+        }
+      }
+    },
+    "Bod %lld neleží u žádné cestičky.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt %lld nie leży przy żadnej ścieżce."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod %lld neleží pri žiadnom chodníku."
+          }
+        }
+      }
+    },
+    "Bod %lld přidán%@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodano punkt %lld%@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod %lld pridaný%@"
+          }
+        }
+      }
+    },
+    "Bod %lld vložen mezi body%@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wstawiono punkt %lld%@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod %lld vložený medzi body%@"
+          }
+        }
+      }
+    },
+    "Bod %lld: zpět sem": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt %lld: powrót tutaj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod %lld: späť sem"
+          }
+        }
+      }
+    },
+    "Bod mimo cestičky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt poza ścieżkami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod mimo chodníkov"
+          }
+        }
+      }
+    },
+    "Bod mimo cesty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt poza ścieżkami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod mimo ciest"
+          }
+        }
+      }
+    },
+    "Bod na %@ značce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt na szlaku: %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod na %@ značke"
+          }
+        }
+      }
+    },
+    "Bod na cestičce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt na ścieżce"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bod na chodníku"
+          }
+        }
+      }
+    },
+    "Body": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkty"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body"
+          }
+        }
+      }
+    },
+    "Body %@ a %@ nejde propojit po cestičkách.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punktów %@ i %@ nie da się połączyć ścieżkami."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body %@ a %@ sa nedajú spojiť po chodníkoch."
+          }
+        }
+      }
+    },
+    "Body %lld a %lld se nepodařilo propojit po cestičkách.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się połączyć punktów %lld i %lld ścieżkami."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body %lld a %lld sa nepodarilo spojiť po chodníkoch."
+          }
+        }
+      }
+    },
+    "Celkem": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Razem"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spolu"
+          }
+        }
+      }
+    },
+    "Celá předpověď na %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pełny komunikat na %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celá predpoveď na %@"
+          }
+        }
+      }
+    },
+    "Celá trasa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cała trasa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celá trasa"
+          }
+        }
+      }
+    },
+    "Chata": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schronisko"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chata"
+          }
+        }
+      }
+    },
+    "Chaty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schroniska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaty"
+          }
+        }
+      }
+    },
+    "Chaty – Polsko": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schroniska – Polska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaty – Poľsko"
+          }
+        }
+      }
+    },
+    "Chaty – Slovensko": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schroniska – Słowacja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaty – Slovensko"
+          }
+        }
+      }
+    },
+    "Chaty – nejbližší první": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schroniska – najbliższe najpierw"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaty – najbližšie prvé"
+          }
+        }
+      }
+    },
+    "Co se stalo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Co się stało"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čo sa stalo"
+          }
+        }
+      }
+    },
+    "Co říct dispečerovi": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Co powiedzieć dyspozytorowi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čo povedať dispečerovi"
+          }
+        }
+      }
+    },
+    "Další možnosti bodu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Więcej opcji punktu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ďalšie možnosti bodu"
+          }
+        }
+      }
+    },
+    "Další předpověď": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Następny komunikat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ďalšia predpoveď"
+          }
+        }
+      }
+    },
+    "Data": {
+      "shouldTranslate": false
+    },
+    "Data se nepodařilo načíst: %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wczytać danych: %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dáta sa nepodarilo načítať: %@"
+          }
+        }
+      }
+    },
+    "Do 1,5 km sem nevede žádná cestička – bod spojím rovnou čarou (přidej body podél cesty).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W promieniu 1,5 km nie prowadzi tu żadna ścieżka – połączę punkt prostą linią (dodaj punkty wzdłuż drogi)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do 1,5 km sem nevedie žiadny chodník – bod spojím rovnou čiarou (pridaj body pozdĺž cesty)."
+          }
+        }
+      }
+    },
+    "Dokončit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokończ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokončiť"
+          }
+        }
+      }
+    },
+    "Dolina": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolina"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dolina"
+          }
+        }
+      }
+    },
+    "Doliny": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doliny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doliny"
+          }
+        }
+      }
+    },
+    "Doplněno z polské státní mapy BDOT10k (v OpenStreetMap chybí)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzupełnione z państwowej bazy BDOT10k (brak w OpenStreetMap)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doplnené z poľskej štátnej mapy BDOT10k (v OpenStreetMap chýba)"
+          }
+        }
+      }
+    },
+    "Doplněno ze slovenské státní mapy ZBGIS (v OpenStreetMap chybí)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzupełnione ze słowackiej mapy państwowej ZBGIS (brak w OpenStreetMap)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doplnené zo slovenskej štátnej mapy ZBGIS (v OpenStreetMap chýba)"
+          }
+        }
+      }
+    },
+    "Doporučení": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zalecenia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odporúčania"
+          }
+        }
+      }
+    },
+    "Dva prsty: přiblížit · Tažení: posunout · Tažení po výškách vpravo: roztáhnout výšku · Podržet: odečíst výšku a sklon · Dvojí ťuknutí: celá trasa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dwa palce: przybliż · Przeciągnij: przesuń · Przeciągnij po wysokościach z prawej: rozciągnij w pionie · Przytrzymaj: odczyt wysokości i nachylenia · Dwukrotne stuknięcie: cała trasa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dva prsty: priblížiť · Ťahanie: posunúť · Ťahanie po výškach vpravo: roztiahnuť výšku · Podržať: odčítať výšku a sklon · Dvojité ťuknutie: celá trasa"
+          }
+        }
+      }
+    },
+    "E-mail": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail"
+          }
+        }
+      }
+    },
+    "E-mail se nepodařilo odeslat. Zkus to za chvíli.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wysłać e-maila. Spróbuj za chwilę."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail sa nepodarilo odoslať. Skús to o chvíľu."
+          }
+        }
+      }
+    },
+    "E-mailem": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przez e-mail"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mailom"
+          }
+        }
+      }
+    },
+    "Fotka chaty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdjęcie schroniska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotka chaty"
+          }
+        }
+      }
+    },
+    "Fotku se nepodařilo načíst": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wczytać zdjęcia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotku sa nepodarilo načítať"
+          }
+        }
+      }
+    },
+    "Foto: %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fot. %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto: %@"
+          }
+        }
+      }
+    },
+    "GPX načteno (%lld bodů) – uprav a ulož": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wczytano GPX (%lld punktów) – popraw i zapisz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPX načítané (%lld bodov) – uprav a ulož"
+          }
+        }
+      }
+    },
+    "Heslo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasło"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heslo"
+          }
+        }
+      }
+    },
+    "Heslo musí mít aspoň 8 znaků, jedno velké písmeno a jednu číslici.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasło musi mieć co najmniej 8 znaków, jedną wielką literę i jedną cyfrę."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heslo musí mať aspoň 8 znakov, jedno veľké písmeno a jednu číslicu."
+          }
+        }
+      }
+    },
+    "Heslo znovu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powtórz hasło"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heslo znova"
+          }
+        }
+      }
+    },
+    "Hledat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szukaj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hľadať"
+          }
+        }
+      }
+    },
+    "Hledat vrchol, sedlo, pleso…": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szukaj szczytu, przełęczy, stawu…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hľadať vrchol, sedlo, pleso…"
+          }
+        }
+      }
+    },
+    "Horolezecké přístupy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dojścia taternickie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecké prístupy"
+          }
+        }
+      }
+    },
+    "Horolezecké výstupy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drogi wspinaczkowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecké výstupy"
+          }
+        }
+      }
+    },
+    "Horolezecký / zakázaný terén": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teren taternicki / zakaz wstępu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecký / zakázaný terén"
+          }
+        }
+      }
+    },
+    "Horolezecký přístup / zákaz vstupu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dojście taternickie / zakaz wstępu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecký prístup / zákaz vstupu"
+          }
+        }
+      }
+    },
+    "Horolezecký výstup": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga wspinaczkowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecký výstup"
+          }
+        }
+      }
+    },
+    "Horolezecký výstup%@. Vyžaduje lezecké dovednosti, jištění a v TANAPu/TPN horolezecké oprávnění.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga wspinaczkowa%@. Wymaga umiejętności wspinaczkowych, asekuracji, a w TPN/TANAP uprawnień taternickich."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecký výstup%@. Vyžaduje lezecké schopnosti, istenie a v TANAP-e/TPN horolezecké oprávnenie."
+          }
+        }
+      }
+    },
+    "Horská služba": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ratownictwo górskie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horská záchranná služba"
+          }
+        }
+      }
+    },
+    "Hřeben": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grań"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hrebeň"
+          }
+        }
+      }
+    },
+    "Hřebeny": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Granie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hrebene"
+          }
+        }
+      }
+    },
+    "Importovat GPX": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importuj GPX"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importovať GPX"
+          }
+        }
+      }
+    },
+    "Jazyk aplikace": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Język aplikacji"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jazyk aplikácie"
+          }
+        }
+      }
+    },
+    "Jedním ťuknutím, bez hesla. Apple ani Google nám nepředají nic kromě e-mailu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jednym dotknięciem, bez hasła. Apple ani Google nie przekazują nam niczego poza e-mailem."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jedným ťuknutím, bez hesla. Apple ani Google nám neodovzdajú nič okrem e-mailu."
+          }
+        }
+      }
+    },
+    "Jen tam": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tylko w jedną stronę"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Len tam"
+          }
+        }
+      }
+    },
+    "Jen tečka (bez čísla)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tylko kropka (bez numeru)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Len bodka (bez čísla)"
+          }
+        }
+      }
+    },
+    "Jeskyně": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaskinia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaskyňa"
+          }
+        }
+      }
+    },
+    "Jsi mimo Tatry – asi %@. Šipka na okraji ukazuje směr.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jesteś poza Tatrami – ok. %@. Strzałka na brzegu wskazuje kierunek."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si mimo Tatier – asi %@. Šípka na okraji ukazuje smer."
+          }
+        }
+      }
+    },
+    "Kam přidat %@?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdzie dodać %@?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kam pridať %@?"
+          }
+        }
+      }
+    },
+    "Kde jste": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdzie jesteście"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kde ste"
+          }
+        }
+      }
+    },
+    "Klouzavý sníh": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lawiny z ześlizgu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kĺzavý sneh"
+          }
+        }
+      }
+    },
+    "Kontakt": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt"
+          }
+        }
+      }
+    },
+    "Kopírovat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiuj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopírovať"
+          }
+        }
+      }
+    },
+    "Kód": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kód"
+          }
+        }
+      }
+    },
+    "Kód nesedí. Zkontroluj ho v e-mailu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod się nie zgadza. Sprawdź go w e-mailu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kód nesedí. Skontroluj ho v e-maile."
+          }
+        }
+      }
+    },
+    "Kód platí 15 minut. Nepřišel? Mrkni i do spamu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod jest ważny 15 minut. Nie dotarł? Zajrzyj też do spamu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kód platí 15 minút. Neprišiel? Pozri sa aj do spamu."
+          }
+        }
+      }
+    },
+    "Lanovka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kolej linowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanovka"
+          }
+        }
+      }
+    },
+    "Lanovky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koleje linowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanovky"
+          }
+        }
+      }
+    },
+    "Lavinová aktivita": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktywność lawinowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínová aktivita"
+          }
+        }
+      }
+    },
+    "Lavinové nebezpečí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie lawinowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínové nebezpečenstvo"
+          }
+        }
+      }
+    },
+    "Lavinové nebezpečí, stupeň %lld": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie lawinowe, stopień %lld"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínové nebezpečenstvo, stupeň %lld"
+          }
+        }
+      }
+    },
+    "Lavinové problémy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemy lawinowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínové problémy"
+          }
+        }
+      }
+    },
+    "Lavinové předpovědi": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komunikaty lawinowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínové predpovede"
+          }
+        }
+      }
+    },
+    "Laviny": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lawiny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavíny"
+          }
+        }
+      }
+    },
+    "Legenda": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legenda"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legenda"
+          }
+        }
+      }
+    },
+    "Lesní / svážná cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga leśna / zrywkowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesná / zvážnica"
+          }
+        }
+      }
+    },
+    "Lesní a svážná cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga leśna i zrywkowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesná cesta a zvážnica"
+          }
+        }
+      }
+    },
+    "Lesní a svážné cesty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drogi leśne i zrywkowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesné cesty a zvážnice"
+          }
+        }
+      }
+    },
+    "Lesy, louky, voda, obce, silnice a přehledový reliéf. Cestičky, vrcholy, vrstevnice a podrobný reliéf Tater jsou v appce vždy, i bez stažení.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lasy, łąki, woda, miejscowości, drogi i poglądowa rzeźba terenu. Szlaki, szczyty, poziomice i szczegółowa rzeźba Tatr są w aplikacji zawsze, także bez pobierania."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesy, lúky, voda, obce, cesty a prehľadový reliéf. Chodníky, vrcholy, vrstevnice a podrobný reliéf Tatier sú v aplikácii vždy, aj bez stiahnutia."
+          }
+        }
+      }
+    },
+    "Leží přímo na cestičce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leży bezpośrednio na ścieżce"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leží priamo na chodníku"
+          }
+        }
+      }
+    },
+    "Louka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poľana"
+          }
+        }
+      }
+    },
+    "Louky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polany"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poľany"
+          }
+        }
+      }
+    },
+    "Mapa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa"
+          }
+        }
+      }
+    },
+    "Mapa Tater": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa Tatr"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa Tatier"
+          }
+        }
+      }
+    },
+    "Mapa i satelit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa i satelita"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa aj satelit"
+          }
+        }
+      }
+    },
+    "Mimo značené chodníky. V TANAPu i TPN je sem vstup povolen jen s horským vůdcem nebo členům horolezeckých organizací (a jen v povolené sezóně).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poza szlakami. W TPN i TANAP wstęp tylko z przewodnikiem tatrzańskim lub dla członków organizacji taternickich (i tylko w dozwolonym sezonie)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mimo značených chodníkov. V TANAP-e aj TPN je sem vstup povolený len s horským vodcom alebo členom horolezeckých organizácií (a len v povolenej sezóne)."
+          }
+        }
+      }
+    },
+    "Min": {
+      "shouldTranslate": false
+    },
+    "Moje poloha": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moja pozycja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moja poloha"
+          }
+        }
+      }
+    },
+    "Mokrý sníh": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mokry śnieg"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mokrý sneh"
+          }
+        }
+      }
+    },
+    "Málo chozená cestička (stopa sotva patrná)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rzadko uczęszczana ścieżka (ledwo widoczna)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Málo chodený chodník (stopa sotva viditeľná)"
+          }
+        }
+      }
+    },
+    "N": {
+      "shouldTranslate": false
+    },
+    "Na e-mail ti přijde kód, kterým adresu ověříš.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na e-mail przyjdzie kod, którym potwierdzisz adres."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na e-mail ti príde kód, ktorým adresu overíš."
+          }
+        }
+      }
+    },
+    "Na mapě": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na mapie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na mape"
+          }
+        }
+      }
+    },
+    "Na mapě podrž prst na cestičce nebo ťukni na vrchol, sedlo či chatu a přidávej body. Appka mezi nimi najde nejlepší cestu po značených chodnících.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przytrzymaj palec na ścieżce albo stuknij szczyt, przełęcz lub schronisko i dodawaj punkty. Aplikacja znajdzie między nimi najlepszą drogę szlakami."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na mape podrž prst na chodníku alebo ťukni na vrchol, sedlo či chatu a pridávaj body. Aplikácia medzi nimi nájde najlepšiu cestu po značených chodníkoch."
+          }
+        }
+      }
+    },
+    "Na trase jsou úseky zajištěné řetězy.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na trasie są odcinki ubezpieczone łańcuchami."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na trase sú úseky zaistené reťazami."
+          }
+        }
+      }
+    },
+    "Na účtu trasy zůstanou a po přihlášení se vrátí.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy zostaną na koncie i wrócą po zalogowaniu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na účte trasy zostanú a po prihlásení sa vrátia."
+          }
+        }
+      }
+    },
+    "Nainstaluj si je předem – po stisku tlačítka pošlou záchranářům tvou polohu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zainstaluj je wcześniej – po naciśnięciu przycisku wyślą ratownikom twoją pozycję."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nainštaluj si ich vopred – po stlačení tlačidla pošlú záchranárom tvoju polohu."
+          }
+        }
+      }
+    },
+    "Naplánovaná trasa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaplanowana trasa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naplánovaná trasa"
+          }
+        }
+      }
+    },
+    "Naplánovat trasu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaplanuj trasę"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naplánovať trasu"
+          }
+        }
+      }
+    },
+    "Naposledy %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnio %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naposledy %@"
+          }
+        }
+      }
+    },
+    "Nastavení": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavenia"
+          }
+        }
+      }
+    },
+    "Nastavit heslo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustaw hasło"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastaviť heslo"
+          }
+        }
+      }
+    },
+    "Natočit mapu na sever": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obróć mapę na północ"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Natočiť mapu na sever"
+          }
+        }
+      }
+    },
+    "Navátý sníh": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Śnieg przewiany"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naviaty sneh"
+          }
+        }
+      }
+    },
+    "Načteno %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobrano %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Načítané %@"
+          }
+        }
+      }
+    },
+    "Nebezpečí (kamení, laviny)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie (spadające kamienie, lawiny)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebezpečenstvo (kamene, lavíny)"
+          }
+        }
+      }
+    },
+    "Nebezpečí klesne": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie spadnie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebezpečenstvo klesne"
+          }
+        }
+      }
+    },
+    "Nebezpečí poroste": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie wzrośnie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebezpečenstvo stúpne"
+          }
+        }
+      }
+    },
+    "Nebezpečí zůstane stejné": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zagrożenie bez zmian"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebezpečenstvo zostane rovnaké"
+          }
+        }
+      }
+    },
+    "Nedokončeno · %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niedokończone · %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nedokončené · %@"
+          }
+        }
+      }
+    },
+    "Nejsi na Wi-Fi. Stáhne se asi %@.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie jesteś w sieci Wi-Fi. Zostanie pobrane ok. %@."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie si na Wi-Fi. Stiahne sa asi %@."
+          }
+        }
+      }
+    },
+    "Neoficiální, vyšlapaná stezka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nieoficjalna, wydeptana ścieżka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neoficiálny, vychodený chodník"
+          }
+        }
+      }
+    },
+    "Nestaženo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie pobrano"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nestiahnuté"
+          }
+        }
+      }
+    },
+    "Neznačená cestička": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka nieznakowana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neznačený chodník"
+          }
+        }
+      }
+    },
+    "Neznačená cestička. V národním parku je pohyb mimo značené chodníky zpravidla zakázán.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka nieznakowana. W parku narodowym poruszanie się poza szlakami jest z reguły zabronione."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neznačený chodník. V národnom parku je pohyb mimo značených chodníkov spravidla zakázaný."
+          }
+        }
+      }
+    },
+    "Neznačené chodníky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżki nieznakowane"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neznačené chodníky"
+          }
+        }
+      }
+    },
+    "Neznačený chodník": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka nieznakowana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neznačený chodník"
+          }
+        }
+      }
+    },
+    "Normální cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga normalna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normálna cesta"
+          }
+        }
+      }
+    },
+    "Nová trasa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowa trasa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nová trasa"
+          }
+        }
+      }
+    },
+    "Nové heslo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowe hasło"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nové heslo"
+          }
+        }
+      }
+    },
+    "Nový kód je na cestě.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowy kod jest w drodze."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nový kód je na ceste."
+          }
+        }
+      }
+    },
+    "Nový sníh": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Świeży śnieg"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nový sneh"
+          }
+        }
+      }
+    },
+    "Nový účet": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowe konto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nový účet"
+          }
+        }
+      }
+    },
+    "Něco se nepovedlo (%@). Zkus to znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coś poszło nie tak (%@). Spróbuj ponownie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niečo sa nepodarilo (%@). Skús to znova."
+          }
+        }
+      }
+    },
+    "Něco se nepovedlo. Zkus to znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coś poszło nie tak. Spróbuj ponownie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niečo sa nepodarilo. Skús to znova."
+          }
+        }
+      }
+    },
+    "Obrátit směr": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odwróć kierunek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otočiť smer"
+          }
+        }
+      }
+    },
+    "Obtížnost": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trudność"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtiažnosť"
+          }
+        }
+      }
+    },
+    "Obtížnost %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trudność %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtiažnosť %@"
+          }
+        }
+      }
+    },
+    "Obě hesla jsou stejná": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oba hasła są takie same"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obe heslá sú rovnaké"
+          }
+        }
+      }
+    },
+    "Odebrat bod": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń punkt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odobrať bod"
+          }
+        }
+      }
+    },
+    "Odhlásit a smazat trasy z iPhonu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyloguj i usuń trasy z iPhone’a"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhlásiť a zmazať trasy z iPhonu"
+          }
+        }
+      }
+    },
+    "Odhlásit se": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyloguj się"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhlásiť sa"
+          }
+        }
+      }
+    },
+    "Odhlásit se?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wylogować się?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhlásiť sa?"
+          }
+        }
+      }
+    },
+    "Odhlásit, trasy nechat v iPhonu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyloguj, zostaw trasy w iPhonie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odhlásiť, trasy nechať v iPhone"
+          }
+        }
+      }
+    },
+    "Odpojit od cesty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odłącz od ścieżki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odpojiť od cesty"
+          }
+        }
+      }
+    },
+    "Offline mapy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapy offline"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline mapy"
+          }
+        }
+      }
+    },
+    "Ortofoto ZBGIS (Slovensko) a GUGiK (Polsko), jen území Tater. Základní stačí na přehled, podrobná ukáže i jednotlivé balvany a stopy v suti.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ortofotomapa ZBGIS (Słowacja) i GUGiK (Polska), tylko obszar Tatr. Podstawowa wystarczy do orientacji, szczegółowa pokaże nawet pojedyncze głazy i ścieżki w piargach."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ortofoto ZBGIS (Slovensko) a GUGiK (Poľsko), len územie Tatier. Základná stačí na prehľad, podrobná ukáže aj jednotlivé balvany a stopy v sutine."
+          }
+        }
+      }
+    },
+    "Otevřít profil přes celou obrazovku": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz profil na pełnym ekranie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvoriť profil na celú obrazovku"
+          }
+        }
+      }
+    },
+    "Ověřeno na webech HZS, TOPR a TPN (%@).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdzone na stronach HZS, TOPR i TPN (%@)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overené na weboch HZS, TOPR a TPN (%@)."
+          }
+        }
+      }
+    },
+    "Ověřeno na webu chaty (%@).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdzone na stronie schroniska (%@)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overené na webe chaty (%@)."
+          }
+        }
+      }
+    },
+    "Ověření e-mailu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potwierdzenie e-maila"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overenie e-mailu"
+          }
+        }
+      }
+    },
+    "Ověřit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potwierdź"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overiť"
+          }
+        }
+      }
+    },
+    "Očíslovat bod": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponumeruj punkt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Očíslovať bod"
+          }
+        }
+      }
+    },
+    "Platnost kódu vypršela. Nech si poslat nový.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod wygasł. Poproś o nowy."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Platnosť kódu vypršala. Nechaj si poslať nový."
+          }
+        }
+      }
+    },
+    "Platí do %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ważny do %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Platí do %@"
+          }
+        }
+      }
+    },
+    "Platí na %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ważny na %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Platí na %@"
+          }
+        }
+      }
+    },
+    "Ples": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stawów"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plies"
+          }
+        }
+      }
+    },
+    "Plesa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stawy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plesá"
+          }
+        }
+      }
+    },
+    "Pleso": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staw"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pleso"
+          }
+        }
+      }
+    },
+    "Po cestách": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżkami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po cestách"
+          }
+        }
+      }
+    },
+    "Podklad": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podkład"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podklad"
+          }
+        }
+      }
+    },
+    "Podkladová mapa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa podkładowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podkladová mapa"
+          }
+        }
+      }
+    },
+    "Podrobnost": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegółowość"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrobnosť"
+          }
+        }
+      }
+    },
+    "Podrobnost: podrobná": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegółowość: szczegółowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrobnosť: podrobná"
+          }
+        }
+      }
+    },
+    "Podrobnost: základní": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegółowość: podstawowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrobnosť: základná"
+          }
+        }
+      }
+    },
+    "Podrobnosti": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegóły"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrobnosti"
+          }
+        }
+      }
+    },
+    "Podrobná": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegółowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrobná"
+          }
+        }
+      }
+    },
+    "Podrž prst na mapě nebo ťukni na vrchol, sedlo či chatu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przytrzymaj palec na mapie albo stuknij szczyt, przełęcz lub schronisko."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podrž prst na mape alebo ťukni na vrchol, sedlo či chatu."
+          }
+        }
+      }
+    },
+    "Pokračovat přes Google": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontynuuj przez Google"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokračovať cez Google"
+          }
+        }
+      }
+    },
+    "Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Tatry.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalizacja jest wyłączona. Włącz ją w Ustawienia → Prywatność → Usługi lokalizacji → Tatry."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poloha nie je povolená. Zapni ju v Nastaveniach → Súkromie → Polohové služby → Tatry."
+          }
+        }
+      }
+    },
+    "Polsko": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poľsko"
+          }
+        }
+      }
+    },
+    "Polská strana · TOPR": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strona polska · TOPR"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poľská strana · TOPR"
+          }
+        }
+      }
+    },
+    "Pomoc": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomoc"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomoc"
+          }
+        }
+      }
+    },
+    "Poslali jsme kód na **%@**. Zadej ho sem:": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wysłaliśmy kod na **%@**. Wpisz go tutaj:"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslali sme kód na **%@**. Zadaj ho sem:"
+          }
+        }
+      }
+    },
+    "Poslat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślij"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslať"
+          }
+        }
+      }
+    },
+    "Poslat kód": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślij kod"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslať kód"
+          }
+        }
+      }
+    },
+    "Poslat kód znovu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślij kod ponownie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslať kód znova"
+          }
+        }
+      }
+    },
+    "Poslat kód znovu (%lld s)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślij kod ponownie (%lld s)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poslať kód znova (%lld s)"
+          }
+        }
+      }
+    },
+    "Potok": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potok"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potok"
+          }
+        }
+      }
+    },
+    "Potoky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potoki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potoky"
+          }
+        }
+      }
+    },
+    "Používat i neznačené cesty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Używaj też ścieżek nieznakowanych"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používať aj neznačené cesty"
+          }
+        }
+      }
+    },
+    "Počasí na místě": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pogoda na miejscu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Počasie na mieste"
+          }
+        }
+      }
+    },
+    "Pořadí změníš podržením bodu a přetažením. Smažeš ho tažením doleva, ťuknutím ho uvidíš na mapě.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kolejność zmienisz, przytrzymując i przeciągając punkt. Usuniesz go przesunięciem w lewo, stuknięciem pokażesz na mapie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poradie zmeníš podržaním bodu a potiahnutím. Zmažeš ho potiahnutím doľava, ťuknutím ho uvidíš na mape."
+          }
+        }
+      }
+    },
+    "Pošleme ti kód, se kterým si nastavíš nové heslo. Funguje i pro účet založený přes Apple nebo Google – pak se půjde přihlásit i heslem.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyślemy ci kod, którym ustawisz nowe hasło. Działa też dla konta założonego przez Apple lub Google – wtedy zalogujesz się również hasłem."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pošleme ti kód, s ktorým si nastavíš nové heslo. Funguje aj pre účet založený cez Apple alebo Google – potom sa bude dať prihlásiť aj heslom."
+          }
+        }
+      }
+    },
+    "Pramen": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Źródło"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prameň"
+          }
+        }
+      }
+    },
+    "Prameny": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Źródła"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pramene"
+          }
+        }
+      }
+    },
+    "Pravidla v parcích": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zasady w parkach"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pravidlá v parkoch"
+          }
+        }
+      }
+    },
+    "Procházet": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeglądaj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prechádzať"
+          }
+        }
+      }
+    },
+    "Profil": {
+      "shouldTranslate": false
+    },
+    "Právě platí zimní uzávěra %@: %@%@.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obowiązuje zimowe zamknięcie %@: %@%@."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Práve platí zimná uzávera %@: %@%@."
+          }
+        }
+      }
+    },
+    "Psi sem nesmí (podle TANAP)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakaz wprowadzania psów (wg TANAP)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Psy sem nesmú (podľa TANAP)"
+          }
+        }
+      }
+    },
+    "Předpověď teď není vydaná – mimo sezónu nebo ještě nevyšla.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komunikat nie jest teraz wydany – poza sezonem albo jeszcze się nie ukazał."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predpoveď teraz nie je vydaná – mimo sezóny alebo ešte nevyšla."
+          }
+        }
+      }
+    },
+    "Převěje": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nawisy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snehové previsy"
+          }
+        }
+      }
+    },
+    "Přichytit na cestu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przyczep do ścieżki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prichytiť na cestu"
+          }
+        }
+      }
+    },
+    "Přidat do trasy jako bod %lld": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodaj do trasy jako punkt %lld"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pridať do trasy ako bod %lld"
+          }
+        }
+      }
+    },
+    "Přidat na konec jako bod %lld": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodaj na końcu jako punkt %lld"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pridať na koniec ako bod %lld"
+          }
+        }
+      }
+    },
+    "Přidej další bod – cesta se najde sama.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodaj kolejny punkt – droga znajdzie się sama."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pridaj ďalší bod – cesta sa nájde sama."
+          }
+        }
+      }
+    },
+    "Přihlásit se": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaloguj się"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásiť sa"
+          }
+        }
+      }
+    },
+    "Přihlášení e-mailem": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logowanie e-mailem"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásenie e-mailom"
+          }
+        }
+      }
+    },
+    "Přihlášení přes Apple": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logowanie przez Apple"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásenie cez Apple"
+          }
+        }
+      }
+    },
+    "Přihlášení přes Google": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logowanie przez Google"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásenie cez Google"
+          }
+        }
+      }
+    },
+    "Přihlášení se nepodařilo ověřit. Zkus to znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się zweryfikować logowania. Spróbuj ponownie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásenie sa nepodarilo overiť. Skús to znova."
+          }
+        }
+      }
+    },
+    "Přihlášení vypršelo. Přihlas se znovu – trasy v iPhonu zůstaly.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesja wygasła. Zaloguj się ponownie – trasy w iPhonie zostały."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prihlásenie vypršalo. Prihlás sa znova – trasy v iPhone zostali."
+          }
+        }
+      }
+    },
+    "Příliš mnoho pokusů. Nech si poslat nový kód.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbyt wiele prób. Poproś o nowy kod."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Príliš veľa pokusov. Nechaj si poslať nový kód."
+          }
+        }
+      }
+    },
+    "Příliš mnoho pokusů. Zkus to za chvíli znovu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbyt wiele prób. Spróbuj ponownie za chwilę."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Príliš veľa pokusov. Skús to o chvíľu znova."
+          }
+        }
+      }
+    },
+    "Přímo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na wprost"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priamo"
+          }
+        }
+      }
+    },
+    "Příznivá situace": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korzystna sytuacja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priaznivá situácia"
+          }
+        }
+      }
+    },
+    "Reliéf: <a href=\"https://www.geoportal.sk\">© ÚGKK SR (DMR 5.0)</a>, <a href=\"https://www.geoportal.gov.pl\">© GUGiK (NMT)</a>": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rzeźba terenu: <a href=\"https://www.geoportal.sk\">© ÚGKK SR (DMR 5.0)</a>, <a href=\"https://www.geoportal.gov.pl\">© GUGiK (NMT)</a>"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reliéf: <a href=\"https://www.geoportal.sk\">© ÚGKK SR (DMR 5.0)</a>, <a href=\"https://www.geoportal.gov.pl\">© GUGiK (NMT)</a>"
+          }
+        }
+      }
+    },
+    "Rozcestí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozdroże"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rázcestie"
+          }
+        }
+      }
+    },
+    "Satelit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satelita"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satelit"
+          }
+        }
+      }
+    },
+    "Satelitní snímky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdjęcia satelitarne"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satelitné snímky"
+          }
+        }
+      }
+    },
+    "Sedel": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przełęczy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sediel"
+          }
+        }
+      }
+    },
+    "Sedla": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przełęcze"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sedlá"
+          }
+        }
+      }
+    },
+    "Sedlo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przełęcz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sedlo"
+          }
+        }
+      }
+    },
+    "Sem zpět (přidat na konec)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powrót tutaj (dodaj na końcu)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Späť sem (pridať na koniec)"
+          }
+        }
+      }
+    },
+    "Sem zpět – přidat tento bod na konec": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powrót tutaj – dodaj ten punkt na końcu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Späť sem – pridať tento bod na koniec"
+          }
+        }
+      }
+    },
+    "Server pro účty zatím není nastavený.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serwer kont nie jest jeszcze skonfigurowany."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server pre účty zatiaľ nie je nastavený."
+          }
+        }
+      }
+    },
+    "Silnice": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cesta"
+          }
+        }
+      }
+    },
+    "Silnice / místní cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga / droga lokalna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cesta / miestna komunikácia"
+          }
+        }
+      }
+    },
+    "Sklon": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachylenie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sklon"
+          }
+        }
+      }
+    },
+    "Sklon svahů": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachylenie stoków"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sklon svahov"
+          }
+        }
+      }
+    },
+    "Skála": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skała"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skala"
+          }
+        }
+      }
+    },
+    "Skály": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skały"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skaly"
+          }
+        }
+      }
+    },
+    "Slabé vrstvy ve starém sněhu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trwałe słabe warstwy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slabé vrstvy v starom snehu"
+          }
+        }
+      }
+    },
+    "Slovensko": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Słowacja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slovensko"
+          }
+        }
+      }
+    },
+    "Slovenská strana · HZS": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strona słowacka · HZS"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slovenská strana · HZS"
+          }
+        }
+      }
+    },
+    "Smazat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať"
+          }
+        }
+      }
+    },
+    "Smazat body před": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń punkty przed"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať body pred"
+          }
+        }
+      }
+    },
+    "Smazat body za": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń punkty za"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať body za"
+          }
+        }
+      }
+    },
+    "Smazat staženou mapu?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usunąć pobraną mapę?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať stiahnutú mapu?"
+          }
+        }
+      }
+    },
+    "Smazat účet": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń konto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať účet"
+          }
+        }
+      }
+    },
+    "Smazat účet?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usunąć konto?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmazať účet?"
+          }
+        }
+      }
+    },
+    "Smaže se účet a všechny trasy uložené na serveru. Nejde to vrátit. Trasy v tomto iPhonu zůstanou.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto i wszystkie trasy zapisane na serwerze zostaną usunięte. Nie da się tego cofnąć. Trasy w tym iPhonie zostaną."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmaže sa účet a všetky trasy uložené na serveri. Nedá sa to vrátiť. Trasy v tomto iPhone zostanú."
+          }
+        }
+      }
+    },
+    "Sněhová pokrývka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokrywa śnieżna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snehová pokrývka"
+          }
+        }
+      }
+    },
+    "Soubor GPX se nepodařilo přečíst.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się odczytać pliku GPX."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Súbor GPX sa nepodarilo prečítať."
+          }
+        }
+      }
+    },
+    "Souřadnice nadiktuj dispečerovi nebo je pošli zprávou.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podyktuj współrzędne dyspozytorowi albo wyślij je wiadomością."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Súradnice nadiktuj dispečerovi alebo ich pošli správou."
+          }
+        }
+      }
+    },
+    "Stahovat přes mobilní data?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierać przez dane komórkowe?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sťahovať cez mobilné dáta?"
+          }
+        }
+      }
+    },
+    "Staženo %@ · %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobrano %@ · %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiahnuté %@ · %@"
+          }
+        }
+      }
+    },
+    "Stažené mapy zůstanou v iPhonu, dokud je nesmažeš. Stahuje se jen s otevřenou appkou – displej mezitím nezhasne. Přerušené stahování příště naváže.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobrane mapy zostaną w iPhonie, dopóki ich nie usuniesz. Pobieranie działa tylko przy otwartej aplikacji – ekran w tym czasie nie zgaśnie. Przerwane pobieranie następnym razem będzie kontynuowane."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiahnuté mapy zostanú v iPhone, kým ich nezmažeš. Sťahuje sa len s otvorenou aplikáciou – displej medzitým nezhasne. Prerušené sťahovanie nabudúce nadviaže."
+          }
+        }
+      }
+    },
+    "Stopa téměř nepatrná": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka prawie niewidoczna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa takmer neviditeľná"
+          }
+        }
+      }
+    },
+    "Stopa špatně viditelná": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka słabo widoczna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa zle viditeľná"
+          }
+        }
+      }
+    },
+    "Stupeň platí pro celou oblast, ne pro konkrétní svah. Vydávají ho TOPR a Stredisko lavínovej prevencie HZS, appka ho jen přebírá – před túrou si přečti celou předpověď.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopień dotyczy całego obszaru, nie konkretnego stoku. Wydają go TOPR i Stredisko lavínovej prevencie HZS, aplikacja tylko go przekazuje – przed wyjściem przeczytaj cały komunikat."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stupeň platí pre celú oblasť, nie pre konkrétny svah. Vydávajú ho TOPR a Stredisko lavínovej prevencie HZS, aplikácia ho len preberá – pred túrou si prečítaj celú predpoveď."
+          }
+        }
+      }
+    },
+    "Stupně nebezpečí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopnie zagrożenia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stupne nebezpečenstva"
+          }
+        }
+      }
+    },
+    "Stáhni si mapu a satelit do iPhonu, ať fungují i bez signálu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz mapę i satelitę do iPhone’a, żeby działały bez zasięgu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiahni si mapu a satelit do iPhonu, nech fungujú aj bez signálu."
+          }
+        }
+      }
+    },
+    "Stáhnout": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiahnuť"
+          }
+        }
+      }
+    },
+    "Svah": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbocze"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svah"
+          }
+        }
+      }
+    },
+    "Svahy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zbocza"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svahy"
+          }
+        }
+      }
+    },
+    "T1 – turistika": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T1 – turystyka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T1 – turistika"
+          }
+        }
+      }
+    },
+    "T2 – horská turistika": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T2 – turystyka górska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T2 – horská turistika"
+          }
+        }
+      }
+    },
+    "T3 – náročná horská turistika": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T3 – wymagająca turystyka górska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T3 – náročná horská turistika"
+          }
+        }
+      }
+    },
+    "T4 – vysokohorská turistika": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T4 – turystyka wysokogórska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T4 – vysokohorská turistika"
+          }
+        }
+      }
+    },
+    "T5 – náročná vysokohorská": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T5 – wymagająca wysokogórska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T5 – náročná vysokohorská"
+          }
+        }
+      }
+    },
+    "T6 – obtížná vysokohorská": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T6 – trudna wysokogórska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T6 – obtiažna vysokohorská"
+          }
+        }
+      }
+    },
+    "TOPR (lawiny.topr.pl) a Stredisko lavínovej prevencie HZS (avalanches.sk), formát EAWS": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOPR (lawiny.topr.pl) i Stredisko lavínovej prevencie HZS (avalanches.sk), format EAWS"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOPR (lawiny.topr.pl) a Stredisko lavínovej prevencie HZS (avalanches.sk), formát EAWS"
+          }
+        }
+      }
+    },
+    "Tam i zpět stejnou cestou": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tam i z powrotem tą samą drogą"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tam aj späť rovnakou cestou"
+          }
+        }
+      }
+    },
+    "Taternický přístup k jeskyni (podle TPN) – jen pro jeskyňáře a horolezce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dojście taternickie do jaskini (wg TPN) – tylko dla grotołazów i taterników"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prístup k jaskyni (podľa TPN) – len pre jaskyniarov a horolezcov"
+          }
+        }
+      }
+    },
+    "Tatry": {
+      "shouldTranslate": false
+    },
+    "Telefony ověřeny na webech chat (%@). Otevírací doba se mění – před cestou si ji ověř.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefony sprawdzone na stronach schronisk (%@). Godziny otwarcia się zmieniają – sprawdź przed wyjściem."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefóny overené na weboch chát (%@). Otváracie hodiny sa menia – pred cestou si ich over."
+          }
+        }
+      }
+    },
+    "Terén": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teren"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terén"
+          }
+        }
+      }
+    },
+    "Text je v originále – polsky.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekst w oryginale – po polsku."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text je v origináli – po poľsky."
+          }
+        }
+      }
+    },
+    "Text je v originále – slovensky.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekst w oryginale – po słowacku."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text je v origináli – po slovensky."
+          }
+        }
+      }
+    },
+    "Teď není vydaná žádná předpověď": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obecnie brak komunikatu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teraz nie je vydaná žiadna predpoveď"
+          }
+        }
+      }
+    },
+    "Tohle přihlášení zatím není nastavené.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ten sposób logowania nie jest jeszcze skonfigurowany."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toto prihlásenie zatiaľ nie je nastavené."
+          }
+        }
+      }
+    },
+    "Trasa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa"
+          }
+        }
+      }
+    },
+    "Trasa mimo značené chodníky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa poza szlakami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa mimo značených chodníkov"
+          }
+        }
+      }
+    },
+    "Trasa není uložená": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa nie jest zapisana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa nie je uložená"
+          }
+        }
+      }
+    },
+    "Trasa uložena": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa zapisana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa uložená"
+          }
+        }
+      }
+    },
+    "Trasa vede velmi náročným terénem (T5–T6) – lezení, expozice.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa prowadzi bardzo trudnym terenem (T5–T6) – wspinaczka, ekspozycja."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasa vedie veľmi náročným terénom (T5–T6) – lezenie, expozícia."
+          }
+        }
+      }
+    },
+    "Trasy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy"
+          }
+        }
+      }
+    },
+    "Trasy jsou jen v tomto iPhonu. Přihlas se v Nastavení na mapě, ať o ně nepřijdeš a máš je i na dalším telefonu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy są tylko w tym iPhonie. Zaloguj się w Ustawieniach na mapie, aby ich nie stracić i mieć je też na innym telefonie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy sú len v tomto iPhone. Prihlás sa v Nastaveniach na mape – trasy sa zálohujú a budeš ich mať aj na ďalšom telefóne."
+          }
+        }
+      }
+    },
+    "Trasy jsou zálohované": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopia tras jest zapisana"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy sú zálohované"
+          }
+        }
+      }
+    },
+    "Trasy se nepodařilo zálohovat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się zapisać kopii tras"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasy sa nepodarilo zálohovať"
+          }
+        }
+      }
+    },
+    "Turistická mapa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mapa turystyczna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turistická mapa"
+          }
+        }
+      }
+    },
+    "Tvoje poloha, %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoja pozycja, %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tvoja poloha, %@"
+          }
+        }
+      }
+    },
+    "Tvoje trasy v bezpečí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje trasy bezpieczne"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tvoje trasy v bezpečí"
+          }
+        }
+      }
+    },
+    "Tísňová volání": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numery alarmowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiesňové volania"
+          }
+        }
+      }
+    },
+    "Ukázat celou trasu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż całą trasę"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázať celú trasu"
+          }
+        }
+      }
+    },
+    "Uložené trasy se pak zálohují a uvidíš je i na dalším telefonu. Bez přihlášení zůstávají jen v tomto iPhonu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisane trasy będą miały kopię na serwerze i zobaczysz je też na innym telefonie. Bez logowania zostają tylko w tym iPhonie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložené trasy sa potom zálohujú a uvidíš ich aj na ďalšom telefóne. Bez prihlásenia zostávajú len v tomto iPhone."
+          }
+        }
+      }
+    },
+    "Uložené trasy se zálohují na server a uvidíš je i na dalším telefonu. Mapa a vše ostatní funguje i bez účtu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopia zapisanych tras trafia na serwer i zobaczysz je też na innym telefonie. Mapa i cała reszta działają też bez konta."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložené trasy sa zálohujú na server a uvidíš ich aj na ďalšom telefóne. Mapa a všetko ostatné funguje aj bez účtu."
+          }
+        }
+      }
+    },
+    "Uložit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložiť"
+          }
+        }
+      }
+    },
+    "Uložit trasu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisz trasę"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložiť trasu"
+          }
+        }
+      }
+    },
+    "Upozornění": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostrzeżenia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upozornenia"
+          }
+        }
+      }
+    },
+    "Uzavřeno (TPN) bez udání důvodu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknięte (TPN) bez podania przyczyny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzavreté (TPN) bez udania dôvodu"
+          }
+        }
+      }
+    },
+    "Uzavřeno (TPN): %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknięte (TPN): %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzavreté (TPN): %@"
+          }
+        }
+      }
+    },
+    "Uzavřeno při sněhové pokrývce.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknięte przy pokrywie śnieżnej."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzavreté pri snehovej pokrývke."
+          }
+        }
+      }
+    },
+    "V TANAPu i TPN se smí chodit jen po značených chodnících. Neznačené a horolezecké cestičky jsou v appce kvůli úplnosti – vstup jen s horským vůdcem nebo jako člen horolezecké organizace. Vysokohorské chodníky jsou v zimě uzavřené (většinou 1. 11. – 31. 5., u každého úseku je přesné období v detailu; na mapě se uzávěra ukazuje ikonkou s vločkou, jen když právě platí).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W TPN i TANAP można chodzić tylko szlakami. Ścieżki nieznakowane i taternickie są w aplikacji dla kompletności – wstęp tylko z przewodnikiem lub jako członek organizacji taternickiej. Szlaki wysokogórskie są zimą zamknięte (zwykle 1.11–31.5, dokładny okres jest w szczegółach odcinka; na mapie zamknięcie pokazuje ikonka płatka śniegu, tylko gdy obowiązuje)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V TANAP-e aj TPN sa smie chodiť len po značených chodníkoch. Neznačené a horolezecké chodníky sú v aplikácii kvôli úplnosti – vstup len s horským vodcom alebo ako člen horolezeckej organizácie. Vysokohorské chodníky sú v zime uzavreté (väčšinou 1. 11. – 31. 5., pri každom úseku je presné obdobie v detaile; na mape sa uzávera ukazuje ikonkou s vločkou, len keď práve platí)."
+          }
+        }
+      }
+    },
+    "V okolí 300 m není žádná cestička.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W promieniu 300 m nie ma żadnej ścieżki."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V okolí 300 m nie je žiadny chodník."
+          }
+        }
+      }
+    },
+    "V zimním období uzavřeno (TPN).": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknięte w okresie zimowym (TPN)."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V zimnom období uzavreté (TPN)."
+          }
+        }
+      }
+    },
+    "Vaše číslo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wasz numer"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše číslo"
+          }
+        }
+      }
+    },
+    "Velké písmeno": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wielka litera"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veľké písmeno"
+          }
+        }
+      }
+    },
+    "Velmi náročné (T5–T6, lezení) – jen pro zkušené": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bardzo trudne (T5–T6, wspinaczka) – tylko dla doświadczonych"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veľmi náročné (T5–T6, lezenie) – len pre skúsených"
+          }
+        }
+      }
+    },
+    "Velmi náročný terén (%@): exponované lezení, často bez stopy. Jen pro zkušené, v parku jen s horským vůdcem.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bardzo trudny teren (%@): eksponowana wspinaczka, często bez ścieżki. Tylko dla doświadczonych, w parku tylko z przewodnikiem."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veľmi náročný terén (%@): exponované lezenie, často bez stopy. Len pre skúsených, v parku len s horským vodcom."
+          }
+        }
+      }
+    },
+    "Verze dat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wersja danych"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzia dát"
+          }
+        }
+      }
+    },
+    "Vlastní styl · reliéf a vrstevnice z LIDARu: © ÚGKK SR (DMR 5.0), © GUGiK (NMT) · les a voda © OpenMapTiles / OpenFreeMap, © OpenStreetMap · přehledový reliéf Terrain Tiles (Mapzen) · satelit: ortofoto © GKÚ Bratislava, NLC (CC BY 4.0), © GUGiK": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Własny styl · rzeźba i poziomice z LIDAR: © ÚGKK SR (DMR 5.0), © GUGiK (NMT) · las i woda © OpenMapTiles / OpenFreeMap, © OpenStreetMap · rzeźba poglądowa Terrain Tiles (Mapzen) · satelita: ortofotomapa © GKÚ Bratislava, NLC (CC BY 4.0), © GUGiK"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vlastný štýl · reliéf a vrstevnice z LIDARu: © ÚGKK SR (DMR 5.0), © GUGiK (NMT) · les a voda © OpenMapTiles / OpenFreeMap, © OpenStreetMap · prehľadový reliéf Terrain Tiles (Mapzen) · satelit: ortofoto © GKÚ Bratislava, NLC (CC BY 4.0), © GUGiK"
+          }
+        }
+      }
+    },
+    "Vložit mezi %@ a %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wstaw między %@ a %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vložiť medzi %@ a %@"
+          }
+        }
+      }
+    },
+    "Vodopád": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wodospad"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vodopád"
+          }
+        }
+      }
+    },
+    "Vodopády": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wodospady"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vodopády"
+          }
+        }
+      }
+    },
+    "Volat": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadzwoń"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volať"
+          }
+        }
+      }
+    },
+    "Vrchol": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczyt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrchol"
+          }
+        }
+      }
+    },
+    "Vrchol, sedlo, pleso, chata…": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczyt, przełęcz, staw, schronisko…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrchol, sedlo, pleso, chata…"
+          }
+        }
+      }
+    },
+    "Vrcholy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczyty"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrcholy"
+          }
+        }
+      }
+    },
+    "Vrcholů": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczytów"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrcholov"
+          }
+        }
+      }
+    },
+    "Vrstevnice po 10 m (silnější po 50 a 100 m)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poziomice co 10 m (grubsze co 50 i 100 m)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrstevnice po 10 m (hrubšie po 50 a 100 m)"
+          }
+        }
+      }
+    },
+    "Vstup zakázán / jen s vůdcem": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakaz wstępu / tylko z przewodnikiem"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vstup zakázaný / len s vodcom"
+          }
+        }
+      }
+    },
+    "Vydáno %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wydany %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vydané %@"
+          }
+        }
+      }
+    },
+    "Vyhlídka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt widokowy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyhliadka"
+          }
+        }
+      }
+    },
+    "Vyhlídky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkty widokowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyhliadky"
+          }
+        }
+      }
+    },
+    "Vytvořit účet": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utwórz konto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vytvoriť účet"
+          }
+        }
+      }
+    },
+    "Vzdálenost": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odległość"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vzdialenosť"
+          }
+        }
+      }
+    },
+    "Vývoj": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vývoj"
+          }
+        }
+      }
+    },
+    "Výška": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wysokość"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výška"
+          }
+        }
+      }
+    },
+    "Výškový profil": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profil wysokości"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výškový profil"
+          }
+        }
+      }
+    },
+    "Web": {
+      "shouldTranslate": false
+    },
+    "Wikipedie": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wikipedia"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wikipédia"
+          }
+        }
+      }
+    },
+    "Zabráno v iPhonu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zajęte w iPhonie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zabrané v iPhone"
+          }
+        }
+      }
+    },
+    "Zahodit změny": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odrzuć zmiany"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zahodiť zmeny"
+          }
+        }
+      }
+    },
+    "Zajištěno řetězy nebo lany": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ubezpieczone łańcuchami lub linami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaistené reťazami alebo lanami"
+          }
+        }
+      }
+    },
+    "Zajištěná cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ścieżka ubezpieczona (via ferrata)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaistená cesta (ferrata)"
+          }
+        }
+      }
+    },
+    "Zajištění – řetězy, lana": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ubezpieczenia – łańcuchy, liny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaistenie – reťaze, laná"
+          }
+        }
+      }
+    },
+    "Zajištění: %@ (podle TPN)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ubezpieczenia: %@ (wg TPN)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaistenie: %@ (podľa TPN)"
+          }
+        }
+      }
+    },
+    "Zaniklé / staré chodníky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dawne / opuszczone ścieżki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaniknuté / staré chodníky"
+          }
+        }
+      }
+    },
+    "Zaniklý / starý chodník": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dawna / opuszczona ścieżka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaniknutý / starý chodník"
+          }
+        }
+      }
+    },
+    "Zaniklý nebo starý, dnes neudržovaný chodník – v terénu může být sotva patrný.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dawna, dziś nieutrzymywana ścieżka – w terenie może być ledwo widoczna."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaniknutý alebo starý, dnes neudržiavaný chodník – v teréne môže byť sotva viditeľný."
+          }
+        }
+      }
+    },
+    "Zapomenuté heslo": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie pamiętam hasła"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zabudnuté heslo"
+          }
+        }
+      }
+    },
+    "Zapomenuté heslo?": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie pamiętasz hasła?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zabudnuté heslo?"
+          }
+        }
+      }
+    },
+    "Zastavit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatrzymaj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zastaviť"
+          }
+        }
+      }
+    },
+    "Zastávka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przystanek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zastávka"
+          }
+        }
+      }
+    },
+    "Zastávky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przystanki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zastávky"
+          }
+        }
+      }
+    },
+    "Zatím žádné trasy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak tras"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatiaľ žiadne trasy"
+          }
+        }
+      }
+    },
+    "Zavřít": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zavrieť"
+          }
+        }
+      }
+    },
+    "Zavřít plánování": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij planowanie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zavrieť plánovanie"
+          }
+        }
+      }
+    },
+    "Zdroj: Wikipedie (CC BY-SA)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Źródło: Wikipedia (CC BY-SA)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdroj: Wikipédia (CC BY-SA)"
+          }
+        }
+      }
+    },
+    "Zdroje a licence": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Źródła i licencje"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdroje a licencie"
+          }
+        }
+      }
+    },
+    "Zimní uzávěra %@ – právě platí, chodník je uzavřený.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimowe zamknięcie %@ – obowiązuje, szlak jest zamknięty."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimná uzávera %@ – práve platí, chodník je uzavretý."
+          }
+        }
+      }
+    },
+    "Zimní uzávěra %@.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimowe zamknięcie %@."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimná uzávera %@."
+          }
+        }
+      }
+    },
+    "Zimní uzávěra (jen když platí)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimowe zamknięcie (gdy obowiązuje)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zimná uzávera (len keď platí)"
+          }
+        }
+      }
+    },
+    "Zjišťuji polohu…": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustalam pozycję…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zisťujem polohu…"
+          }
+        }
+      }
+    },
+    "Zkontroluj e-mailovou adresu.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź adres e-mail."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skontroluj e-mailovú adresu."
+          }
+        }
+      }
+    },
+    "Změnit v Nastavení iPhonu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmień w Ustawieniach iPhone’a"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmeniť v Nastaveniach iPhonu"
+          }
+        }
+      }
+    },
+    "Značeno kamennými mužíky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oznakowane kopczykami"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Značené kamennými mužíkmi"
+          }
+        }
+      }
+    },
+    "Značený chodník": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szlak znakowany"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Značený chodník"
+          }
+        }
+      }
+    },
+    "Značený chodník (barva značky)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szlak znakowany (kolor szlaku)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Značený chodník (farba značky)"
+          }
+        }
+      }
+    },
+    "Zobrazit cestičky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż ścieżki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť chodníky"
+          }
+        }
+      }
+    },
+    "Zobrazit fotku": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż zdjęcie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť fotku"
+          }
+        }
+      }
+    },
+    "Zpět": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cofnij"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Späť"
+          }
+        }
+      }
+    },
+    "Zrušit": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrušiť"
+          }
+        }
+      }
+    },
+    "Základní": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Základná"
+          }
+        }
+      }
+    },
+    "Zálohovat teď": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisz kopię teraz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zálohovať teraz"
+          }
+        }
+      }
+    },
+    "Zálohováno na účet %@. Stažením dolů načteš změny z dalších zařízení.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopia na koncie %@. Pociągnij w dół, aby pobrać zmiany z innych urządzeń."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zálohované na účet %@. Potiahnutím nadol načítaš zmeny z ďalších zariadení."
+          }
+        }
+      }
+    },
+    "Zálohuji trasy…": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisuję kopię tras…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zálohujem trasy…"
+          }
+        }
+      }
+    },
+    "a nechte telefon zapnutý a dostupný": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "i nie wyłączajcie telefonu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a nechajte telefón zapnutý a dostupný"
+          }
+        }
+      }
+    },
+    "asi %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ok. %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "asi %@"
+          }
+        }
+      }
+    },
+    "bez hodnocení": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brak oceny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bez hodnotenia"
+          }
+        }
+      }
+    },
+    "bez sněhu": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brak śniegu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bez snehu"
+          }
+        }
+      }
+    },
+    "chata": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "schronisko"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chata"
+          }
+        }
+      }
+    },
+    "chatárka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gospodyni schroniska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chatárka"
+          }
+        }
+      }
+    },
+    "chůze": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "marsz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chôdza"
+          }
+        }
+      }
+    },
+    "dopoledne": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "przed południem"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dopoludnia"
+          }
+        }
+      }
+    },
+    "délka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "długość"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dĺžka"
+          }
+        }
+      }
+    },
+    "jen v nezbytných případech": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tylko w koniecznych sprawach"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "len v nevyhnutných prípadoch"
+          }
+        }
+      }
+    },
+    "k dalšímu bodu nevede cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "do następnego punktu nie prowadzi droga"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "k ďalšiemu bodu nevedie cesta"
+          }
+        }
+      }
+    },
+    "klesání": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zejście"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klesanie"
+          }
+        }
+      }
+    },
+    "klesání ↓": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zejście ↓"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klesanie ↓"
+          }
+        }
+      }
+    },
+    "km": {
+      "shouldTranslate": false
+    },
+    "kolik je zraněných a jak vážně": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ilu jest rannych i jak poważnie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "koľko je zranených a ako vážne"
+          }
+        }
+      }
+    },
+    "kramle": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "klamry"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kramle"
+          }
+        }
+      }
+    },
+    "lavinové nebezpečí": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zagrożenie lawinowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lavínové nebezpečenstvo"
+          }
+        }
+      }
+    },
+    "m": {
+      "shouldTranslate": false
+    },
+    "m (odhad)": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "m (szac.)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "m (odhad)"
+          }
+        }
+      }
+    },
+    "m n. m.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "m n.p.m."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "m n. m."
+          }
+        }
+      }
+    },
+    "mimo cesty, rovnou čarou": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "poza ścieżkami, prostą linią"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mimo ciest, rovnou čiarou"
+          }
+        }
+      }
+    },
+    "min": {
+      "shouldTranslate": false
+    },
+    "mobil": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "komórka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mobil"
+          }
+        }
+      }
+    },
+    "modrá": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "niebieski"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "modrá"
+          }
+        }
+      }
+    },
+    "mírné": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "umiarkowany"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mierne"
+          }
+        }
+      }
+    },
+    "nad %lld m": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "powyżej %lld m"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nad %lld m"
+          }
+        }
+      }
+    },
+    "nad hranicí lesa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "powyżej górnej granicy lasu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nad hranicou lesa"
+          }
+        }
+      }
+    },
+    "návrat na cestu je tečka – přetáhni ji, kam chceš": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "powrót na ścieżkę to kropka – przeciągnij ją, gdzie chcesz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "návrat na cestu je bodka – potiahni ju, kam chceš"
+          }
+        }
+      }
+    },
+    "nízké": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "niski"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nízke"
+          }
+        }
+      }
+    },
+    "odbočka z cesty je tečka – přetáhni ji, kam chceš": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zejście ze ścieżki to kropka – przeciągnij ją, gdzie chcesz"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "odbočka z cesty je bodka – potiahni ju, kam chceš"
+          }
+        }
+      }
+    },
+    "odpoledne": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "po południu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "popoludní"
+          }
+        }
+      }
+    },
+    "padající kamení": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spadające kamienie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "padajúce kamene"
+          }
+        }
+      }
+    },
+    "pevná linka": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "telefon stacjonarny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pevná linka"
+          }
+        }
+      }
+    },
+    "pod %lld m": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "poniżej %lld m"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pod %lld m"
+          }
+        }
+      }
+    },
+    "pod hranicí lesa": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "poniżej górnej granicy lasu"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pod hranicou lesa"
+          }
+        }
+      }
+    },
+    "podle provozovatele": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wg operatora"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "podľa prevádzkovateľa"
+          }
+        }
+      }
+    },
+    "podle webu chaty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wg strony schroniska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "podľa webu chaty"
+          }
+        }
+      }
+    },
+    "provoz chaty": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "obsługa schroniska"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "prevádzka chaty"
+          }
+        }
+      }
+    },
+    "recepce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "recepcja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "recepcia"
+          }
+        }
+      }
+    },
+    "restaurace": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "restauracja"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "reštaurácia"
+          }
+        }
+      }
+    },
+    "rezervace": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rezerwacje"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rezervácie"
+          }
+        }
+      }
+    },
+    "rezervace ubytování": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rezerwacja noclegów"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rezervácia ubytovania"
+          }
+        }
+      }
+    },
+    "souřadnice nahoře, nejbližší chata, sedlo nebo vrchol": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "współrzędne powyżej, najbliższe schronisko, przełęcz lub szczyt"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "súradnice hore, najbližšia chata, sedlo alebo vrchol"
+          }
+        }
+      }
+    },
+    "stoupání": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "podejście"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stúpanie"
+          }
+        }
+      }
+    },
+    "stoupání ↑": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "podejście ↑"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "stúpanie ↑"
+          }
+        }
+      }
+    },
+    "ubytování": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "noclegi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ubytovanie"
+          }
+        }
+      }
+    },
+    "ve všech výškách": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "na wszystkich wysokościach"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vo všetkých výškach"
+          }
+        }
+      }
+    },
+    "velikost laviny %lld": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wielkość lawin %lld"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "veľkosť lavín %lld"
+          }
+        }
+      }
+    },
+    "velmi vysoké": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bardzo wysoki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "veľmi vysoké"
+          }
+        }
+      }
+    },
+    "vysoké": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wysoki"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vysoké"
+          }
+        }
+      }
+    },
+    "vítr, mlha, viditelnost – kvůli vrtulníku": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wiatr, mgła, widoczność – ze względu na śmigłowiec"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vietor, hmla, viditeľnosť – kvôli vrtuľníku"
+          }
+        }
+      }
+    },
+    "výška": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wysokość"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "výška"
+          }
+        }
+      }
+    },
+    "výška m": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wysokość m"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "výška m"
+          }
+        }
+      }
+    },
+    "zelená": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zielony"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zelená"
+          }
+        }
+      }
+    },
+    "značné": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "znaczny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zvýšené"
+          }
+        }
+      }
+    },
+    "± %lld m": {
+      "shouldTranslate": false
+    },
+    "Úsek": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odcinek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Úsek"
+          }
+        }
+      }
+    },
+    "Úsek %@ → %@": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odcinek %@ → %@"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Úsek %@ → %@"
+          }
+        }
+      }
+    },
+    "Úseků cestiček": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odcinków ścieżek"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Úsekov chodníkov"
+          }
+        }
+      }
+    },
+    "Účet": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Účet"
+          }
+        }
+      }
+    },
+    "Účet s tímto e-mailem už existuje. Přihlas se, nebo si nastav nové heslo přes „Zapomenuté heslo“.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto z tym adresem e-mail już istnieje. Zaloguj się albo ustaw nowe hasło przez „Nie pamiętasz hasła?”."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Účet s týmto e-mailom už existuje. Prihlás sa, alebo si nastav nové heslo cez „Zabudnuté heslo“."
+          }
+        }
+      }
+    },
+    "Čas chůze bez přestávek podle normy DIN 33466 (4 km/h, 300 m/h nahoru, 500 m/h dolů). V náročném terénu počítej s víc.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas marszu bez przerw wg normy DIN 33466 (4 km/h, 300 m/h w górę, 500 m/h w dół). W trudnym terenie licz więcej."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čas chôdze bez prestávok podľa normy DIN 33466 (4 km/h, 300 m/h hore, 500 m/h dole). V náročnom teréne počítaj s viac."
+          }
+        }
+      }
+    },
+    "Číslice": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cyfra"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Číslica"
+          }
+        }
+      }
+    },
+    "černá": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "czarny"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "čierna"
+          }
+        }
+      }
+    },
+    "červená": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "czerwony"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "červená"
+          }
+        }
+      }
+    },
+    "řetězy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "łańcuchy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "reťaze"
+          }
+        }
+      }
+    },
+    "Špatný e-mail nebo heslo.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nieprawidłowy e-mail lub hasło."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesprávny e-mail alebo heslo."
+          }
+        }
+      }
+    },
+    "Živě z předpovědí TOPR a HZS.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na żywo z komunikatów TOPR i HZS."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naživo z predpovedí TOPR a HZS."
+          }
+        }
+      }
+    },
+    "Žlab": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żleb"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žľab"
+          }
+        }
+      }
+    },
+    "Žlaby": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żleby"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žľaby"
+          }
+        }
+      }
+    },
+    "žebřík": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "drabinka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rebrík"
+          }
+        }
+      }
+    },
+    "žlutá": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "żółty"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "žltá"
+          }
+        }
+      }
+    },
+    "↑%lld ↓%lld m": {
+      "shouldTranslate": false
+    }
+  },
+  "version": "1.0"
+}

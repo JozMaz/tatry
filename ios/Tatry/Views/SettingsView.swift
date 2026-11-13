@@ -1,0 +1,131 @@
+import SwiftUI
+
+struct SettingsView: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        @Bindable var model = model
+        NavigationStack {
+            Form {
+                AccountSection()
+
+                Section("Podkladová mapa") {
+                    Picker("Podklad", selection: $model.baseMap) {
+                        ForEach(BaseMap.allCases) { b in Text(b.title).tag(b) }
+                    }
+                    .pickerStyle(.inline)
+                    .labelsHidden()
+                }
+
+                Section {
+                    NavigationLink {
+                        OfflineMapsView()
+                    } label: {
+                        LabeledContent {
+                            OfflineStatusText()
+                        } label: {
+                            Label("Offline mapy", systemImage: "arrow.down.circle")
+                        }
+                    }
+                } footer: {
+                    Text("Stáhni si mapu a satelit do iPhonu, ať fungují i bez signálu.")
+                }
+
+                Section {
+                    HStack {
+                        Text("Jazyk aplikace")
+                        Spacer()
+                        Text(verbatim: ["sk": "Slovenčina", "pl": "Polski"][AppLanguage.code] ?? "Čeština")
+                            .foregroundStyle(.secondary)
+                    }
+                    Button("Změnit v Nastavení iPhonu") {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    }
+                } footer: {
+                    Text("Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Tatry → Jazyk. Názvy míst jsou vždy slovenské a polské.")
+                }
+
+                Section("Legenda") {
+                    LegendRow(color: Theme.trail("red"), dash: nil, title: String(localized: "Značený chodník (barva značky)"))
+                    LegendRow(color: Color(hex: 0x7A4E2D), dash: [5, 3], title: String(localized: "Neznačená cestička"))
+                    LegendRow(color: Color(hex: 0xA0529A), dash: [2, 3], title: String(localized: "Horolezecký přístup / zákaz vstupu"))
+                    LegendRow(color: Color(hex: 0x8B8985), dash: nil, title: String(localized: "Vrstevnice po 10 m (silnější po 50 a 100 m)"), thin: true)
+                    LegendRow(color: .gray, dash: [6, 4], title: String(localized: "Lesní a svážná cesta"))
+                    LegendRow(color: Color(hex: 0x7A4E2D), dash: [1.5, 5], title: String(localized: "Málo chozená cestička (stopa sotva patrná)"))
+                    LegendRow(color: Color(hex: 0x8C7A66), dash: [1, 4], title: String(localized: "Zaniklý / starý chodník"))
+                    LegendRow(color: Color(hex: 0xB03A2E), dash: [6, 3, 1, 3], title: String(localized: "Horolezecký výstup"))
+                    ForEach(TrailAid.allCases, id: \.self) { aid in
+                        HStack(spacing: 14) {
+                            Image(uiImage: aid.image).frame(width: 44)
+                            Text(aid.title).font(.subheadline)
+                        }
+                    }
+                    LegendRow(color: Theme.routeFill, dash: nil, title: String(localized: "Naplánovaná trasa"), wide: true)
+                    LegendRow(color: Theme.routeFill, dash: [3, 2.2], title: String(localized: "Trasa mimo značené chodníky"), wide: true)
+                }
+
+                if let meta = model.data?.meta {
+                    Section("Data") {
+                        LabeledContent("Verze dat", value: meta.version)
+                        LabeledContent("Úseků cestiček", value: "\(meta.segments)")
+                        LabeledContent("Celkem", value: (meta.km * 1000).distanceText)
+                        LabeledContent("Vrcholů", value: "\(meta.pois["peak"] ?? 0)")
+                        LabeledContent("Sedel", value: "\(meta.pois["saddle"] ?? 0)")
+                        LabeledContent("Ples", value: "\(meta.pois["lake"] ?? 0)")
+                    }
+                    Section("Zdroje a licence") {
+                        ForEach(meta.sources, id: \.self) { s in
+                            VStack(alignment: .leading) {
+                                Text(s.name)
+                                Text("\(s.attribution) · \(s.license)").font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                        VStack(alignment: .leading) {
+                            Text("Lavinové předpovědi")
+                            Text("TOPR (lawiny.topr.pl) a Stredisko lavínovej prevencie HZS (avalanches.sk), formát EAWS").font(.caption).foregroundStyle(.secondary)
+                        }
+                        VStack(alignment: .leading) {
+                            Text("Podkladová mapa")
+                            Text("Vlastní styl · reliéf a vrstevnice z LIDARu: © ÚGKK SR (DMR 5.0), © GUGiK (NMT) · les a voda © OpenMapTiles / OpenFreeMap, © OpenStreetMap · přehledový reliéf Terrain Tiles (Mapzen) · satelit: ortofoto © GKÚ Bratislava, NLC (CC BY 4.0), © GUGiK").font(.caption).foregroundStyle(.secondary)
+                        }
+                    }
+                }
+
+                Section("Pravidla v parcích") {
+                    Text("V TANAPu i TPN se smí chodit jen po značených chodnících. Neznačené a horolezecké cestičky jsou v appce kvůli úplnosti – vstup jen s horským vůdcem nebo jako člen horolezecké organizace. Vysokohorské chodníky jsou v zimě uzavřené (většinou 1. 11. – 31. 5., u každého úseku je přesné období v detailu; na mapě se uzávěra ukazuje ikonkou s vločkou, jen když právě platí).")
+                        .font(.footnote)
+                }
+            }
+            .navigationTitle("Nastavení")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button(role: .close) { dismiss() }
+                }
+            }
+        }
+    }
+}
+
+struct LegendRow: View {
+    let color: Color
+    let dash: [CGFloat]?
+    let title: String
+    var wide = false
+    var thin = false
+
+    var body: some View {
+        HStack(spacing: 14) {
+            Canvas { ctx, size in
+                var p = Path()
+                p.move(to: CGPoint(x: 2, y: size.height / 2))
+                p.addLine(to: CGPoint(x: size.width - 2, y: size.height / 2))
+                ctx.stroke(p, with: .color(wide ? color.opacity(0.6) : color),
+                           style: StrokeStyle(lineWidth: wide ? 8 : (thin ? 1.2 : 3), lineCap: .round, dash: dash ?? []))
+            }
+            .frame(width: 44, height: 14)
+            Text(title).font(.subheadline)
+        }
+    }
+}
