@@ -4,7 +4,9 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-11-13",
   "compatibility_flags": ["nodejs_compat"],
-  // https://tatry-api.joz-maz-work.workers.dev – no preview URLs of other versions
+  // https://api.taternik.app (Cloudflare creates the DNS record and certificate);
+  // tatry-api.joz-maz-work.workers.dev stays on for app builds from before the move
+  "routes": [{ "pattern": "api.taternik.app", "custom_domain": true }],
   "workers_dev": true,
   "preview_urls": false,
   "observability": {
@@ -31,7 +33,7 @@
     // Google: OAuth client ids (iOS, Android, web), comma separated – filled in once they exist
     "GOOGLE_CLIENT_IDS": "1011085631177-jjgina1l7ot9cfi30gk65nv3rrsar5mn.apps.googleusercontent.com",
     // sender of the e-mails – an address on a domain verified in Resend
-    "MAIL_FROM": "Tatry <ucet@taternik.app>",
+    "MAIL_FROM": "Taternik <ucet@taternik.app>",
     // "1" only in .dev.vars: without a Resend key the e-mails are printed to the console instead
     "MAIL_DEV_LOG": "0",
     // push notifications go to this app (bundle id)
