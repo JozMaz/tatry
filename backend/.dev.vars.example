@@ -1,0 +1,12 @@
+# Local settings for `npm run dev` – copy to .dev.vars (never committed) and fill in what you need.
+# Without RESEND_API_KEY the e-mails (with the codes) are printed to the console instead of sent.
+MAIL_DEV_LOG=1
+RESEND_API_KEY=
+# MAIL_FROM="Tatry <ucet@tvoje-domena.cz>"
+
+# Sign in with Apple key (needed only for the token exchange / revoke when deleting an account)
+APPLE_KEY_ID=
+APPLE_PRIVATE_KEY=
+
+# Google OAuth client ids (iOS, Android), comma separated
+GOOGLE_CLIENT_IDS=

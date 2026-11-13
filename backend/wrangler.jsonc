@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tatry-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.05 }
+  },
+  // Created automatically on the first deploy, data stays in the EU.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "tatry", "jurisdiction": "eu", "migrations_dir": "migrations" }
+  ],
+  "ratelimits": [
+    { "name": "AUTH_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } },
+    { "name": "API_LIMITER", "namespace_id": "1002", "simple": { "limit": 30, "period": 10 } }
+  ],
+  // public/ (e-mail images: app icon, Tatras skyline) served as static files
+  "assets": { "directory": "./public" },
+  "vars": {
+    // Apple: the iOS app's bundle id (+ later the Services ID for Android / web sign-in), comma separated
+    "APPLE_CLIENT_IDS": "app.tatry.Tatry",
+    "APPLE_TEAM_ID": "N55SYW5XMC",
+    // Google: OAuth client ids (iOS, Android, web), comma separated – filled in once they exist
+    "GOOGLE_CLIENT_IDS": "",
+    // sender of the e-mails – an address on a domain verified in Resend
+    "MAIL_FROM": "Tatry <onboarding@resend.dev>",
+    // "1" only in .dev.vars: without a Resend key the e-mails are printed to the console instead
+    "MAIL_DEV_LOG": "0"
+  },
+  // `npx wrangler secret put <NAME>` – Sign in with Apple key (Apple Developer → Keys) and the Resend API key
+  "secrets": { "required": ["APPLE_KEY_ID", "APPLE_PRIVATE_KEY", "RESEND_API_KEY"] }
+}
