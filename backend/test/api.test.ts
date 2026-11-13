@@ -10,7 +10,7 @@ import { sha256hex, type Deps } from "../src/util";
 // Apple and Google are replaced by local key pairs, Resend by a list of "sent" e-mails
 let appleKey: CryptoKey, googleKey: CryptoKey;
 let deps: Deps;
-const sent: { to: string[]; subject: string; text: string; html: string }[] = [];
+const sent: { to: string[]; subject: string; text: string; html: string; attachments: { path: string; content_id: string }[] }[] = [];
 let clock = Date.UTC(2026, 10, 13, 9, 0, 0);
 
 beforeAll(async () => {
@@ -115,8 +115,12 @@ describe("E-mail + password", () => {
     expect((await call("POST", "/v1/auth/register", { email, password: "Horolezec1", lang: "sk" })).status).toBe(202);
     const mail = sent.at(-1)!;
     expect(mail.to).toEqual(["jana.novakova@example.com"]);
-    expect(mail.subject).toMatch(/^Tatry – overovací kód \d{3} \d{3}$/);
-    expect(mail.html).toContain("https://api.test/mail/skyline.png");
+    expect(mail.subject).toBe("Taternik – overovací kód"); // the code only inside the message
+    expect(mail.html).toContain("cid:taternik-skyline");
+    expect(mail.attachments.map((a) => [a.path, a.content_id])).toEqual([
+      ["https://api.test/mail/icon.png", "taternik-icon"],
+      ["https://api.test/mail/skyline.png", "taternik-skyline"],
+    ]);
 
     const before = await call("POST", "/v1/auth/login", { email, password: "Horolezec1" });
     expect(before).toEqual({ status: 403, body: { error: "email_not_verified" } });
@@ -158,7 +162,7 @@ describe("E-mail + password", () => {
     const oldSession = await registered(email);
     clock += 61_000;
     expect((await call("POST", "/v1/auth/password/forgot", { email, lang: "pl" })).status).toBe(202);
-    expect(sent.at(-1)!.subject).toMatch(/^Tatry – kod do zmiany hasła/);
+    expect(sent.at(-1)!.subject).toBe("Taternik – kod do zmiany hasła");
     expect((await call("POST", "/v1/auth/password/reset", { email, code: lastCode(email), password: "slabe" })).body).toEqual({ error: "weak_password" });
     const reset = await call("POST", "/v1/auth/password/reset", { email, code: lastCode(email), password: "NoveHeslo7" });
     expect(reset.status).toBe(200);
@@ -274,12 +278,20 @@ describe("account", () => {
 });
 
 describe("e-mail template", () => {
-  it("is in the app's language and shows the code", () => {
+  it("is in the app's language and shows the code only inside", () => {
     const m = codeMail("x@example.com", "verify", "042913", "cs", "https://api.example");
-    expect(m.subject).toBe("Tatry – ověřovací kód 042 913");
-    expect(m.text).toContain("042 913");
+    expect(m.subject).toBe("Taternik – ověřovací kód");
     expect(m.html).toContain('lang="cs"');
-    expect(m.html).toContain("https://api.example/mail/icon.png");
     expect(m.html).toContain("Ověř svůj e-mail");
+    expect(m.html).toContain("042 913");
+    expect(m.html).toContain('src="cid:taternik-icon"');
+    expect(m.attachments[0]).toMatchObject({ path: "https://api.example/mail/icon.png", content_id: "taternik-icon", content_type: "image/png" });
+    // what a phone shows in the notification: the subject and the start of the message – no code there
+    const preview = m.html.match(/<div style="display:none[^>]*>([\s\S]*?)<\/div>/)![1]!.replace(/&[#\w]+;/g, ""); // without the invisible filler
+    expect(preview).toContain("Dokonči registraci v appce Taternik.");
+    expect(preview).not.toMatch(/\d{3}/);
+    const firstLines = m.text.split("\n").slice(0, 5).join("\n");
+    expect(firstLines).not.toContain("042");
+    expect(m.text).toContain("Tvůj kód:\n\n    042 913");
   });
 });

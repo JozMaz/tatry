@@ -1,5 +1,8 @@
-// E-mails of the app (sent through Resend): the verification code after registration and the code
-// for a new password. One template in the app's colours with the High Tatras skyline in the header.
+// E-mails of the app Taternik (sent through Resend): the verification code after registration and the
+// code for a new password. One template in the app's colours with the High Tatras skyline in the header.
+// The code is only inside the message – not in the subject nor in the preview a phone shows in the
+// notification. The images travel with the e-mail (inline, cid:), so they show even where remote
+// images are blocked.
 
 import { HttpError, logError, type Deps, type Lang } from "./util";
 
@@ -10,6 +13,8 @@ interface Mail {
   subject: string;
   html: string;
   text: string;
+  /** inline images: Resend fetches `path` and attaches it under `content_id` (referenced as cid:…) */
+  attachments: { path: string; filename: string; content_id: string; content_type: string }[];
 }
 
 export async function sendMail(mail: Mail, env: Env, deps: Deps): Promise<void> {
@@ -24,7 +29,7 @@ export async function sendMail(mail: Mail, env: Env, deps: Deps): Promise<void> 
   const res = await deps.fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env.MAIL_FROM, to: [mail.to], subject: mail.subject, html: mail.html, text: mail.text }),
+    body: JSON.stringify({ from: env.MAIL_FROM, to: [mail.to], subject: mail.subject, html: mail.html, text: mail.text, attachments: mail.attachments }),
   });
   if (!res.ok) {
     logError("resend failed", `HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
@@ -32,34 +37,37 @@ export async function sendMail(mail: Mail, env: Env, deps: Deps): Promise<void> 
   }
 }
 
-const copy: Record<Lang, Record<CodeKind, { subject: string; title: string; lead: string }> & { valid: string; ignore: string; tagline: string; preheader: string }> = {
+const copy: Record<Lang, Record<CodeKind, { subject: string; title: string; lead: string; preheader: string }> & { valid: string; ignore: string; tagline: string; yourCode: string }> = {
   cs: {
-    verify: { subject: "Tatry – ověřovací kód", title: "Ověř svůj e-mail", lead: "Pro dokončení registrace zadej v appce Tatry tento kód:" },
-    reset: { subject: "Tatry – kód pro nové heslo", title: "Nové heslo", lead: "Pro nastavení nového hesla zadej v appce Tatry tento kód:" },
+    verify: { subject: "Taternik – ověřovací kód", title: "Ověř svůj e-mail", lead: "Pro dokončení registrace zadej v appce Taternik tento kód:", preheader: "Dokonči registraci v appce Taternik. Kód najdeš uvnitř e-mailu." },
+    reset: { subject: "Taternik – kód pro nové heslo", title: "Nové heslo", lead: "Pro nastavení nového hesla zadej v appce Taternik tento kód:", preheader: "Nastav si nové heslo v appce Taternik. Kód najdeš uvnitř e-mailu." },
     valid: "Kód platí 15 minut.",
     ignore: "Nečekáš tento e-mail? Pak ho ignoruj – bez kódu se k účtu nikdo nedostane.",
-    tagline: "Tatry · mapa, trasy a bezpečnost na horách",
-    preheader: "Tvůj kód je {code}. Platí 15 minut.",
+    tagline: "Taternik · mapa, trasy a bezpečnost v Tatrách",
+    yourCode: "Tvůj kód",
   },
   sk: {
-    verify: { subject: "Tatry – overovací kód", title: "Over svoj e-mail", lead: "Na dokončenie registrácie zadaj v aplikácii Tatry tento kód:" },
-    reset: { subject: "Tatry – kód pre nové heslo", title: "Nové heslo", lead: "Na nastavenie nového hesla zadaj v aplikácii Tatry tento kód:" },
+    verify: { subject: "Taternik – overovací kód", title: "Over svoj e-mail", lead: "Na dokončenie registrácie zadaj v aplikácii Taternik tento kód:", preheader: "Dokonči registráciu v aplikácii Taternik. Kód nájdeš v e-maile." },
+    reset: { subject: "Taternik – kód pre nové heslo", title: "Nové heslo", lead: "Na nastavenie nového hesla zadaj v aplikácii Taternik tento kód:", preheader: "Nastav si nové heslo v aplikácii Taternik. Kód nájdeš v e-maile." },
     valid: "Kód platí 15 minút.",
     ignore: "Nečakáš tento e-mail? Tak ho ignoruj – bez kódu sa k účtu nikto nedostane.",
-    tagline: "Tatry · mapa, trasy a bezpečnosť na horách",
-    preheader: "Tvoj kód je {code}. Platí 15 minút.",
+    tagline: "Taternik · mapa, trasy a bezpečnosť v Tatrách",
+    yourCode: "Tvoj kód",
   },
   pl: {
-    verify: { subject: "Tatry – kod weryfikacyjny", title: "Potwierdź swój e-mail", lead: "Aby dokończyć rejestrację, wpisz w aplikacji Tatry ten kod:" },
-    reset: { subject: "Tatry – kod do zmiany hasła", title: "Nowe hasło", lead: "Aby ustawić nowe hasło, wpisz w aplikacji Tatry ten kod:" },
+    verify: { subject: "Taternik – kod weryfikacyjny", title: "Potwierdź swój e-mail", lead: "Aby dokończyć rejestrację, wpisz w aplikacji Taternik ten kod:", preheader: "Dokończ rejestrację w aplikacji Taternik. Kod znajdziesz w wiadomości." },
+    reset: { subject: "Taternik – kod do zmiany hasła", title: "Nowe hasło", lead: "Aby ustawić nowe hasło, wpisz w aplikacji Taternik ten kod:", preheader: "Ustaw nowe hasło w aplikacji Taternik. Kod znajdziesz w wiadomości." },
     valid: "Kod jest ważny 15 minut.",
     ignore: "Nie spodziewasz się tej wiadomości? Zignoruj ją – bez kodu nikt nie uzyska dostępu do konta.",
-    tagline: "Tatry · mapa, trasy i bezpieczeństwo w górach",
-    preheader: "Twój kod to {code}. Jest ważny 15 minut.",
+    tagline: "Taternik · mapa, szlaki i bezpieczeństwo w Tatrach",
+    yourCode: "Twój kod",
   },
 };
 
-/** `assets` = where the Worker serves public/ (icon + skyline), e.g. https://tatry-api.example.workers.dev */
+/** after the preview text: invisible characters that fill the phone's preview, so nothing after it shows */
+const previewStop = "&#847;&zwnj;&nbsp;".repeat(90);
+
+/** `assets` = where the Worker serves public/ (icon + skyline), e.g. https://api.taternik.app – Resend fetches them from there */
 export function codeMail(to: string, kind: CodeKind, code: string, lang: Lang, assets: string): Mail {
   const t = copy[lang];
   const k = t[kind];
@@ -90,16 +98,16 @@ export function codeMail(to: string, kind: CodeKind, code: string, lang: Lang, a
 </style>
 </head>
 <body class="bg" style="margin:0;padding:0;background:#ECEFEC;-webkit-text-size-adjust:100%;">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(t.preheader.replace("{code}", spaced))}</div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(k.preheader)}${previewStop}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg" style="background:#ECEFEC;">
   <tr><td align="center" style="padding:32px 12px;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;">
       <tr><td style="background:#1F5E4A;border-radius:18px 18px 0 0;padding:0;">
         <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-          <td class="pad" style="padding:26px 0 0 32px;vertical-align:middle;"><img src="${assets}/mail/icon.png" width="44" height="44" alt="" style="display:block;border:0;border-radius:10px;"></td>
-          <td style="padding:26px 0 0 12px;vertical-align:middle;font-family:${font};font-size:22px;line-height:28px;font-weight:700;color:#FFFFFF;">Tatry</td>
+          <td class="pad" style="padding:26px 0 0 32px;vertical-align:middle;"><img src="cid:taternik-icon" width="44" height="44" alt="Taternik" style="display:block;border:0;border-radius:10px;"></td>
+          <td style="padding:26px 0 0 12px;vertical-align:middle;font-family:${font};font-size:22px;line-height:28px;font-weight:700;color:#FFFFFF;">Taternik</td>
         </tr></table>
-        <img src="${assets}/mail/skyline.png" width="520" alt="" style="display:block;width:100%;height:auto;border:0;margin-top:12px;">
+        <img src="cid:taternik-skyline" width="520" alt="" style="display:block;width:100%;height:auto;border:0;margin-top:12px;">
       </td></tr>
       <tr><td class="card pad" style="background:#FFFFFF;border-radius:0 0 18px 18px;padding:30px 32px 28px;">
         <h1 class="text" style="margin:0 0 10px;font-family:${font};font-size:24px;line-height:30px;font-weight:700;color:#1B2420;">${esc(k.title)}</h1>
@@ -119,8 +127,13 @@ export function codeMail(to: string, kind: CodeKind, code: string, lang: Lang, a
 </table>
 </body>
 </html>`;
-  const text = `${k.title}\n\n${k.lead}\n\n    ${spaced}\n\n${t.valid}\n\n${t.ignore}\n\n— ${t.tagline}\n`;
-  return { to, subject: `${k.subject} ${spaced}`, html, text };
+  // plain text: the code only after the explanation, never in the first lines a preview shows
+  const text = `${k.title}\n\n${k.lead.replace(/:$/, ".")} ${t.valid}\n\n${t.ignore}\n\n${t.yourCode}:\n\n    ${spaced}\n\n— ${t.tagline}\n`;
+  const attachments = [
+    { path: `${assets}/mail/icon.png`, filename: "taternik.png", content_id: "taternik-icon", content_type: "image/png" },
+    { path: `${assets}/mail/skyline.png`, filename: "tatry.png", content_id: "taternik-skyline", content_type: "image/png" },
+  ];
+  return { to, subject: k.subject, html, text, attachments };
 }
 
 function esc(s: string): string {
