@@ -1,0 +1,988 @@
+# Tatry dataset – report
+
+Generated: 2026-11-12T15:01:17
+
+## Segments
+
+| kind | count | km |
+|---|---:|---:|
+| marked | 3200 | 856.8 |
+| via_ferrata | 3 | 0.3 |
+| unmarked | 6985 | 1437.8 |
+| restricted | 2737 | 631.8 |
+| abandoned | 674 | 209.2 |
+| track | 5957 | 1220.7 |
+| road | 1 | 0.1 |
+| street | 3134 | 340.5 |
+| **total** | 22691 | 4697.1 |
+
+Hiking route relations: 290
+
+## POIs
+
+| type | count |
+|---|---:|
+| peak | 1090 |
+| saddle | 817 |
+| lake | 239 |
+| hut | 86 |
+| viewpoint | 48 |
+| waterfall | 73 |
+| cave | 352 |
+| cablecar | 18 |
+| station | 23 |
+| guidepost | 473 |
+| spring | 1067 |
+| rescue | 6 |
+| valley | 322 |
+| gully | 254 |
+| ridge | 145 |
+| meadow | 301 |
+| rock | 266 |
+| stream | 189 |
+| slope | 335 |
+
+POIs by source: osm=3993, prng=1996, wikidata=1103, zbgis=944
+
+## Control peaks
+
+- ✅ Gerlachovský štít — 2655.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Lomnický štít — 2633.0 m, trail dist 2 m, src osm+zbgis+wikidata
+- ✅ Ľadový štít — 2628.0 m, trail dist 1 m, src osm+zbgis+wikidata
+- ✅ Rysy — 2503.0 m, trail dist 0 m, src osm
+- ✅ Kriváň — 2494.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Slavkovský štít — 2452.0 m, trail dist 12 m, src osm+zbgis+wikidata
+- ✅ Świnica — 2302.0 m, trail dist 0 m, src osm+zbgis+prng+wikidata
+- ❌ Mięguszowiecki Szczyt Wielki — NOT FOUND
+- ✅ Havran — 2152.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Kežmarský štít — 2556.0 m, trail dist 2 m, src osm+zbgis+wikidata
+- ✅ Kozi Wierch — 2291.0 m, trail dist 0 m, src osm+prng+wikidata
+- ✅ Kôprovský štít — 2367.0 m, trail dist 0 m, src osm+wikidata
+- ✅ Východná Vysoká — 2429.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Jahňací štít — 2229.0 m, trail dist 1 m, src osm+zbgis+wikidata
+- ✅ Bradavica — 2489.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Vysoká — 2559.0 m, trail dist 23 m, src osm+zbgis
+- ✅ Javorový štít — 2418.0 m, trail dist 5 m, src osm+zbgis+wikidata
+- ✅ Žabí kôň — 2291.0 m, trail dist None m, src osm+prng+wikidata
+- ✅ Satan — 2421.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ❌ Batizovský štít — NOT FOUND
+- ✅ Bystrá — 2248.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Baníkov — 2178.0 m, trail dist 1 m, src osm+zbgis+wikidata
+- ✅ Baranec — 2182.0 m, trail dist 1 m, src osm+zbgis+wikidata
+- ✅ Salatín — 2048.0 m, trail dist 4 m, src osm+zbgis+wikidata
+- ✅ Sivý vrch — 1805.0 m, trail dist 2 m, src osm+zbgis+wikidata
+- ✅ Osobitá — 1687.0 m, trail dist 1 m, src osm+zbgis+wikidata
+- ✅ Ostrý Roháč — 2088.0 m, trail dist 2 m, src osm+zbgis+wikidata
+- ✅ Plačlivé — 2125.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Giewont — 1894.5 m, trail dist 5 m, src osm+prng+wikidata
+- ✅ Kondracka Kopa — 2005.0 m, trail dist 2 m, src osm+zbgis+prng+wikidata
+- ✅ Krzesanica — 2122.0 m, trail dist 4 m, src osm+zbgis+prng+wikidata
+- ✅ Starorobociański Wierch — 2176.0 m, trail dist 0 m, src osm+zbgis+prng+wikidata
+- ✅ Jakubina — 2194.0 m, trail dist 0 m, src osm+zbgis+wikidata
+- ✅ Klin — 2183.0 m, trail dist 208 m, src osm+wikidata
+- ✅ Tri kopy — 2136.0 m, trail dist 5 m, src osm+zbgis
+
+## Added from zbgis (759)
+
+- Končistá (ridge) 2461 m
+- hrebeň Vidiel (ridge) 2423 m
+- Suché rameno (ridge) 2394 m
+- Bašta (ridge) 2360 m
+- Krčmárov žľab (gully) 2353 m
+- Capie veže (peak) 2345 m
+- Štrbina za Žltou stenou (gully) 2340 m
+- Čertov chrbát (ridge) 2329 m
+- Baranie veže (ridge) 2307 m
+- Slavkovská galéria (slope) 2290 m
+- Veverkov žľab (gully) 2282 m
+- Vareškový hrebeň (ridge) 2280 m
+- Granátová lávka (ridge) 2271 m
+- Solisko (ridge) 2265 m
+- Suchý hrebeň (ridge) 2259 m
+- Granátové veže (ridge) 2251 m
+- Mengusovské štíty (ridge) 2234 m
+- Hrebeň Javorových veží (ridge) 2218 m
+- Lávka Končistej (slope) 2190 m
+- Dromedárov chrbát (ridge) 2183 m
+- Hrubé (slope) 2143 m
+- Prostredný hrebeň (ridge) 2139 m
+- Javorový hrebeň (ridge) 2138 m
+- Satanov žľab (gully) 2138 m
+- Strelecké polia (slope) 2134 m
+- Popradský hrebeň (ridge) 2120 m
+- Magurská lávka (peak) 2107 m
+- Lomnický hrebeň (ridge) 2104 m
+- Žeruchová veža (peak) 2089 m
+- Gerlachovské spády (slope) 2088 m
+- Dračí chrbát (ridge) 2073 m
+- Granátová stena (rock) 2063 m
+- Grúň (ridge) 2025 m
+- Hrebeň Ľadových veží (ridge) 2024 m
+- Hrbáč (slope) 2023 m
+- Zbojnícka pláň (slope) 2019 m
+- Liptovské múry (ridge) 2018 m
+- Zadný handel (slope) 2007 m
+- Prostredný chrbát (ridge) 2006 m
+- Červený žľab (gully) 2003 m
+- Nad Širokým žľabom (gully) 1999 m
+- Slavkovský Nos (slope) 1996 m
+- Lomnické pole (slope) 1992 m
+- Priehyba (ridge) 1983 m
+- Kobyla (ridge) 1966 m
+- Zadná poľana (slope) 1958 m
+- Nemecký rebrík (gully) 1955 m
+- Červené vrchy (ridge) 1952 m
+- Kriváň (meadow) 1948 m
+- Čierna lávka (peak) 1948 m
+- Ľadové hrby (ridge) 1943 m
+- Zbojnícky chrbát (ridge) 1939 m
+- Baranec (ridge) 1938 m
+- Vrchhoľa (meadow) 1936 m
+- Stredné Jatky (ridge) 1936 m
+- Malý svah (slope) 1935 m
+- Liptovské kopy (ridge) 1928 m
+- Hrebeň Svišťových veží (ridge) 1926 m
+- Magura (ridge) 1921 m
+- hrebeň Kolových veží (ridge) 1889 m
+- Skriniarky (ridge) 1888 m
+- Rozpadlý grúň (ridge) 1877 m
+- Banistá (meadow) 1872 m
+- Jahnence (peak) 1855 m
+- Vyšné rady (ridge) 1853 m
+- Grešovo (ridge) 1848 m
+- Veľký svah (slope) 1846 m
+- Kaktusova hora (slope) 1845 m
+- Kostolíky (ridge) 1832 m
+- Pastviny (meadow) 1822 m
+- Prostredný grúň (peak) 1817 m
+- Vrece (rock) 1814 m
+- Pod Deravou (saddle) 1806 m
+- Dlhý úplaz (ridge) 1784 m
+- Zadná Zábrať (ridge) 1781 m
+- Priechod (slope) 1772 m
+- Zadný Salatín (peak) 1766 m
+- Holý vrch (meadow) 1764 m
+- Ohnisko (slope) 1754 m
+- Hladké (slope) 1749 m
+- Komíny (rock) 1748 m
+- Pálenica (peak) 1746 m
+- Veľký Košiar (rock) 1744 m
+- Sedem Granátov (ridge) 1714 m
+- Polianka pod Košiarom (meadow) 1688 m
+- Kotlová (meadow) 1684 m
+- Kolový Úplaz (slope) 1684 m
+- Pri vodopádoch (meadow) 1676 m
+- Široký úplaz (slope) 1674 m
+- Kanlova lúka (meadow) 1673 m
+- Všiváky (slope) 1671 m
+- Tumova strž (gully) 1669 m
+- Skoruší úplaz (slope) 1650 m
+- Pod Barancom (meadow) 1622 m
+- Predné Zelené (rock) 1621 m
+- Spálenisko (slope) 1606 m
+- Radové skaly (ridge) 1604 m
+- Úšust (slope) 1567 m
+- Generál (slope) 1550 m
+- Hlásna skala (ridge) 1547 m
+- Nová zjazdovka (slope) 1542 m
+- Hrebienok (slope) 1536 m
+- Pri napájadlách (meadow) 1535 m
+- Šindľovec (meadow) 1524 m
+- Lúčna (meadow) 1522 m
+- Jeruzalem (meadow) 1515 m
+- Hlinský hrebeň (ridge) 1499 m
+- Sokolský oblúk (slope) 1496 m
+- Lúka pod Ostrvou (meadow) 1486 m
+- Pod Hoľou (meadow) 1481 m
+- Rígeľ (meadow) 1478 m
+- Skoruší diel (slope) 1478 m
+- Deviatka (slope) 1476 m
+- Lochy (meadow) 1451 m
+- Slnečná zákruta (slope) 1438 m
+- Rukáv (slope) 1428 m
+- Červený úplaz (ridge) 1417 m
+- Predná poľana (meadow) 1415 m
+- Žľaby (meadow) 1413 m
+- Záprašivé (meadow) 1402 m
+- Opálené (ridge) 1393 m
+- Lučivník (slope) 1382 m
+- Rovienky (ridge) 1380 m
+- Srdce (slope) 1377 m
+- Starý salaš (meadow) 1361 m
+- Javorová poľana (meadow) 1360 m
+- Nad Kamenistou (meadow) 1347 m
+- Lastovica (rock) 1342 m
+- Dunajec (meadow) 1340 m
+- Čelo (ridge) 1331 m
+- Osmička (slope) 1331 m
+- Rúbanisko (meadow) 1311 m
+- Čierna zem (meadow) 1297 m
+- Okolík (ridge) 1264 m
+- Padáky (slope) 1255 m
+- Veľká Pálenica (ridge) 1227 m
+- Poľana pod Sikou (meadow) 1206 m
+- Teplý žľab (ridge) 1171 m
+- Holé Žiare (meadow) 1170 m
+- Radové skaly (ridge) 1169 m
+- Bukovina (meadow) 1132 m
+- Grešová (ridge) 1130 m
+- Skala (peak) 1129 m
+- Výrobiská (meadow) 1124 m
+- Veľký grúň (ridge) 1121 m
+- Kacvínka (meadow) 1119 m
+- Starý háj (meadow) 1103 m
+- Skalka (gully) 1102 m
+- Brezový vrch (ridge) 1100 m
+- Nad Ramžovou (meadow) 1089 m
+- Skorusov (meadow) 1086 m
+- Vyšné diely (meadow) 1083 m
+- Za Hrádkom (meadow) 1080 m
+- Polianky (meadow) 1076 m
+- Funtová skala (rock) 1055 m
+- Pálenica (meadow) 1054 m
+- Poľany (meadow) 1050 m
+- Nižný vrch (meadow) 1046 m
+- Krahulčie (meadow) 1037 m
+- Mackova poľana (meadow) 1028 m
+- Farská poľana (meadow) 1019 m
+- Turecké lúky (meadow) 1008 m
+- Zálom (meadow) 1008 m
+- Antošovský vrch (meadow) 989 m
+- Ortáky (meadow) 987 m
+- Vyšné Kobylie (meadow) 987 m
+- Za potokom (meadow) 986 m
+- Stredný hrebeň (ridge) 985 m
+- Prípor (ridge) 983 m
+- Poľana (ridge) 980 m
+- Črchľa (meadow) 969 m
+- Studienky (meadow) 967 m
+- Skorušiniak (meadow) 964 m
+- Gabarová (meadow) 962 m
+- Lieskovec (meadow) 960 m
+- Danková (meadow) 959 m
+- Prostredný (meadow) 958 m
+- Na Petrovskú (meadow) 954 m
+- Jelšiny (meadow) 952 m
+- Hrubý grúň (meadow) 951 m
+- Pod Hrádkami (meadow) 951 m
+- Pod Hrádkom (meadow) 949 m
+- Za Vyšnou (meadow) 947 m
+- Penkalovka (meadow) 946 m
+- Nižné Kobylie (meadow) 942 m
+- Slabejka (slope) 941 m
+- Vyšná Chovancová (meadow) 940 m
+- Galajdova poľana (meadow) 940 m
+- Nad žľabmi (meadow) 938 m
+- Na Opálenom (meadow) 936 m
+- Brezinky (meadow) 936 m
+- Stredný vrch (meadow) 933 m
+- Kraviarska lúka (meadow) 932 m
+- Kotolnica (meadow) 929 m
+- Suché (meadow) 927 m
+- Plešný vrch (meadow) 927 m
+- Grúniky (meadow) 924 m
+- Hybica (meadow) 920 m
+- Vanička (meadow) 919 m
+- Žiakova dolina (meadow) 917 m
+- Bôr (meadow) 915 m
+- Poľana (meadow) 915 m
+- Stredný vrch (meadow) 913 m
+- Skalka (meadow) 912 m
+- Čaplovka (meadow) 905 m
+- Solisko (meadow) 903 m
+- Za grúňom (meadow) 902 m
+- Za Širokou (meadow) 901 m
+- Čierna (meadow) 899 m
+- Vyšné Belianske (meadow) 897 m
+- Háj (meadow) 896 m
+- Romanová (meadow) 894 m
+- Zalazy (meadow) 893 m
+- Priehalina (meadow) 893 m
+- Proti mlynu (meadow) 893 m
+- Skalka (meadow) 892 m
+- Kliník (meadow) 891 m
+- Poľany (meadow) 890 m
+- Ráztoky (meadow) 890 m
+- Pod Kopami (meadow) 887 m
+- Filipský vrch (meadow) 885 m
+- Rakovo (meadow) 882 m
+- Diely (meadow) 880 m
+- Turecké (meadow) 879 m
+- Roveň (meadow) 874 m
+- Mlynárska (meadow) 871 m
+- Slop (meadow) 870 m
+- Sekanisko (meadow) 869 m
+- Pod lesom (meadow) 868 m
+- Jamy (meadow) 867 m
+- Kovaľová (meadow) 866 m
+- Prostredné diely (meadow) 865 m
+- Úbočie (meadow) 863 m
+- Črchľa (meadow) 862 m
+- Lánište (meadow) 861 m
+- Suchý vrch (meadow) 859 m
+- Mláky (meadow) 856 m
+- Sihoť (meadow) 851 m
+- Furmanec (meadow) 849 m
+- Do Furmanca (meadow) 846 m
+- Kútnik (meadow) 845 m
+- Studená (meadow) 843 m
+- Danišovec (meadow) 841 m
+- Brehy (meadow) 839 m
+- Škripie (meadow) 839 m
+- Jezerský vrch (meadow) 839 m
+- Kapustnice (meadow) 838 m
+- Do Magurky (meadow) 837 m
+- Nižná Binková (meadow) 836 m
+- Kundrátovo (meadow) 834 m
+- Medvedia lúka (meadow) 834 m
+- Plavy (meadow) 833 m
+- Lehotník (meadow) 832 m
+- Vrch (meadow) 832 m
+- Pod Kýčerou (meadow) 832 m
+- Diel (meadow) 831 m
+- Za Šuchtarcami (meadow) 830 m
+- Pod Holicou (meadow) 829 m
+- Vyše dediny (meadow) 826 m
+- Vyšné kopanice (meadow) 824 m
+- Na Kút (meadow) 824 m
+- Drahy (meadow) 823 m
+- Potôčky (meadow) 822 m
+- Vrchy (meadow) 821 m
+- Salášky (meadow) 820 m
+- Lány (meadow) 819 m
+- Priehonisko (meadow) 819 m
+- Korbele (meadow) 819 m
+- Chrasť (meadow) 818 m
+- Rúbaniská (meadow) 816 m
+- Piesčiny (meadow) 815 m
+- Buchlovo (meadow) 814 m
+- Nižné vrchy (meadow) 813 m
+- Magurky (meadow) 812 m
+- Kratiny (meadow) 810 m
+- Močiariky (meadow) 808 m
+- Lôniky (meadow) 803 m
+- Do doliny (meadow) 803 m
+- Záhradisko (meadow) 801 m
+- Sekanice (meadow) 801 m
+- Dlhá lúka (meadow) 801 m
+- Za močidlami (meadow) 800 m
+- Pod Tatranskou Lomnicou (meadow) 800 m
+- Úboč (meadow) 798 m
+- Úboč (meadow) 794 m
+- Jamy (meadow) 794 m
+- Háj (meadow) 793 m
+- Za humnami (meadow) 793 m
+- Chraste (meadow) 792 m
+- Lazy (meadow) 791 m
+- Predné Lósy (meadow) 791 m
+- Nad tŕpkou (meadow) 790 m
+- Šuchtarce (meadow) 789 m
+- Pred Lazmi (meadow) 789 m
+- Košariská (meadow) 787 m
+- Hrby (meadow) 786 m
+- Hliniská (meadow) 784 m
+- Podlazy (meadow) 784 m
+- Nižné Zákostolie (meadow) 784 m
+- Kliníky (meadow) 784 m
+
+## Added from prng (1550)
+
+- Ślimakowe Turnie (rock) 2413 m
+- Filar Zaremby (ridge) 2387 m
+- Mięguszowiecka Turniczka (rock) 2379 m
+- Klimkowe Baszty (ridge) 2367 m
+- Rynna Wawryki (gully) 2367 m
+- Szczerbina miedzy Mięguszowieckimi Igłami (saddle) 2363 m
+- Rynny Szulakiewicza (gully) 2357 m
+- Hińczowe Czuby (ridge) 2356 m
+- Wyżnie Hińczowe Wrótka (saddle) 2355 m
+- Rogata Grań (ridge) 2353 m
+- Rogata Turniczka (rock) 2352 m
+- Mięguszowieckie Szczyty (ridge) 2345 m
+- Wschodni Wołowy Róg (peak) 2344 m
+- Wołowe Rogi (ridge) 2344 m
+- Wołowy Przechód (saddle) 2344 m
+- Zachód Marusarza (slope) 2341 m
+- Hińczowy Zwornik (peak) 2339 m
+- Piknik pod Wiszącą Skałą (rock) 2336 m
+- Grzęda Rysów (ridge) 2331 m
+- Igła Milówki (rock) 2328 m
+- Rysa (gully) 2307 m
+- Wyrwa Worwy (rock) 2301 m
+- Trawers Westfalewicza (slope) 2301 m
+- Żleb Chmielowskiego (gully) 2289 m
+- Górny Zachód Świerza (slope) 2262 m
+- Spadowe Siodło (saddle) 2259 m
+- Prawa Ściana (slope) 2256 m
+- Filar Grońskiego (ridge) 2255 m
+- Dolny Koń (ridge) 2249 m
+- Świnicka Grań (ridge) 2243 m
+- Spadowa Kopa (rock) 2242 m
+- Wołowa Kazalnica (rock) 2237 m
+- Galeryjka (rock) 2237 m
+- Kozi Mur (ridge) 2236 m
+- Lewy Zachód Abgarowicza (rock) 2236 m
+- Filar Orłowskiego (rock) 2235 m
+- Mięguszowiecka Turnia (rock) 2219 m
+- Spadowa Turniczka (peak) 2218 m
+- Czarne Ściany (rock) 2217 m
+- Prawa Depresja (slope) 2216 m
+- Środkowa Ściana (rock) 2215 m
+- Zachodnia Turnia nad Żabią Przełęczą (rock) 2214 m
+- Filar Leporowskiego (ridge) 2201 m
+- Prawy Zachód Abgarowicza (slope) 2195 m
+- Białe Siodełko (saddle) 2193 m
+- Zmarzłe Czuby (ridge) 2179 m
+- Żelazko (rock) 2179 m
+- Wielki Wołowy Żleb (gully) 2171 m
+- Kozie Wierchy (ridge) 2170 m
+- Skrajna Piarżysta Przełęcz (saddle) 2165 m
+- Liptowskie Mury (ridge) 2162 m
+- Żleb Kulczyńskiego (gully) 2161 m
+- Czerwony Żlebek (gully) 2159 m
+- Lewa Ściekwa (rock) 2158 m
+- Rysa Zaruskiego (gully) 2155 m
+- Szpiglasowa Grań (ridge) 2148 m
+- Półki Ratowników (rock) 2144 m
+- Filar Wołowego Grzbietu (ridge) 2143 m
+- Wielka Orla Turniczka (rock) 2134 m
+- Miedziany Upłaz (slope) 2129 m
+- Pościel Jasińskiego (saddle) 2128 m
+- Rysa Kordysa (gully) 2128 m
+- Zachód Janczewskiego (slope) 2128 m
+- Czerwone Siodełko (saddle) 2128 m
+- Zachód Grońskiego (slope) 2127 m
+- Kirowy Upłaz (slope) 2120 m
+- Żabia Szczerba (saddle) 2119 m
+- Filarek Orłowskiego (rock) 2117 m
+- Filar Orłowskiego (ridge) 2115 m
+- Grzybek (rock) 2114 m
+- Pańszczyckie Czuby (ridge) 2112 m
+- Buczynowe Czuby (ridge) 2111 m
+- Żabie Zęby (ridge) 2111 m
+- Płaśń za Kazalnicą (slope) 2110 m
+- Żabi Ząb Skrajny (rock) 2108 m
+- Miedziany Taras (slope) 2107 m
+- Walentkowa Grań (ridge) 2104 m
+- Rynna Komarnickich (gully) 2104 m
+- Lalkowa Szczerbina (saddle) 2103 m
+- Koszysta (ridge) 2097 m
+- Mylna Strażnica (ridge) 2094 m
+- Kluczowe Zacięcie (slope) 2094 m
+- Zadnia Tomkowa Igła (rock) 2092 m
+- Zacięcie Szczuki (rock) 2088 m
+- Białowodzka Turniczka (rock) 2086 m
+- Zachód Ratowników (slope) 2085 m
+- Orzeł (rock) 2085 m
+- Pośrednia Białczańska Przełęcz (saddle) 2085.0 m
+- Przełączka pod Żabią Lalką (saddle) 2083 m
+- Kant Zadniego Mnicha (rock) 2083 m
+- Omszała Pochylnia (slope) 2080 m
+- Białczańska Czubka (peak) 2080 m
+- Nowy Zawrat (gully) 2077 m
+- Płyty Pilcha (rock) 2075 m
+- Zadnia Białczańska Baszta (peak) 2075.0 m
+- Kopa pod Ptakiem (rock) 2074 m
+- Wyżnia Spadowa Ławka (slope) 2072 m
+- Lalkowy Zachód (slope) 2065 m
+- Wyżnia Wołoszyńska Przełęcz (saddle) 2063 m
+- Romb (rock) 2062 m
+- Żabia Lalka (rock) 2060 m
+- Miedziany Bastion (rock) 2059 m
+- Miedziany Kostur (ridge) 2058 m
+- Kieszonki (slope) 2056 m
+- Rysa Rzepeckich (gully) 2054 m
+- Walentkowy Grzebień (ridge) 2054 m
+- Bańdziochowa Strażnica (peak) 2054 m
+- Wołowa Płaśń (slope) 2052 m
+- Czarnostawiańska Strażnica (peak) 2052 m
+- Żydowski Żleb (gully) 2050 m
+- Bańdziochowa Szpara (saddle) 2046 m
+- Obelisk (rock) 2046 m
+- Żabia Grań (ridge) 2043 m
+- Żleb Drége’a (gully) 2043 m
+- Białczańskie Baszty (ridge) 2042 m
+- Buczynowy Przechód (saddle) 2039 m
+- Rysa Strzeleckiego (gully) 2037 m
+- Kieszonkowe Turnie (rock) 2036 m
+- Żabie Kopki (peak) 2036 m
+- Białczańska Kopka (peak) 2034 m
+- Wrótka nad Oknem (saddle) 2034 m
+- Opalone Zęby (rock) 2034 m
+- Pośrednia Lalkowa Turniczka (rock) 2033 m
+- Filar Głazków (rock) 2033 m
+- Miedziany Przechód (saddle) 2032 m
+- Miedziana Turniczka (peak) 2029 m
+- Owcze Turniczki (rock) 2028 m
+- Filar Mięguszowiecki (ridge) 2027 m
+- Ku Organistowi (gully) 2026 m
+- Rynna Kunickiego (gully) 2026 m
+- Wołoszyn (ridge) 2022 m
+- Niżnia Wołoszyńska Przełęcz (saddle) 2022 m
+- Wyżnie Rzędy (slope) 2017 m
+- Pańszczyckie Koryto (gully) 2016 m
+- Koło (slope) 2015 m
+- Mnichowe Półki Dolne (rock) 2014 m
+- Wyżni Apostolski Karb (saddle) 2012 m
+- Cesarka (gully) 2011 m
+- Miedziana Turnia (peak) 2011 m
+- Wyżnia Kieszonkowa Ławka (slope) 2011 m
+- Żebro Czecha (ridge) 2009 m
+- Cubryńska Szczerbinka (saddle) 2009 m
+- Łopata (slope) 2005 m
+- Apostoł Piąty (rock) 2004 m
+- Mała Cubryńska Galeria (slope) 2001 m
+- Czołówka Kopy Spadowej (slope) 2001 m
+- Środkowe Trawniki (rock) 1999 m
+- Grań Apostołów (ridge) 1996 m
+- Szeroki Żleb (gully) 1992 m
+- Buczynowe Ramię (ridge) 1991 m
+- Taras Sokołowskiego (slope) 1989 m
+- Bańdziochowy Grzebyk (ridge) 1989 m
+- Walentkowa Kopka (rock) 1988 m
+- Klimkowa Ławka (slope) 1987 m
+- Żleb Staniszewskiego (gully) 1983 m
+- Wanta (rock) 1982 m
+- Murzańska Bula (rock) 1982 m
+- Francuski Żleb (gully) 1982 m
+- Czerwony Upłaz (slope) 1980 m
+- Waksmundzka Strażnica (rock) 1980 m
+- Płyta Lerskiego (rock) 1978 m
+- Skrajny Kirowy Żleb (gully) 1978 m
+- Wyżni Diabli Przechód (saddle) 1978 m
+- Mała Kotelnica (ridge) 1976 m
+- Czerwony Grzbiet (ridge) 1976 m
+- Marchwiczne (slope) 1976 m
+- Bańdziochowe Siodełko (saddle) 1970 m
+- Czerwony Piarg (slope) 1969 m
+- Żabi Przechód Białczański (saddle) 1966 m
+- Pośrednia Kotelnica (rock) 1963 m
+- Nad Lodowiec (slope) 1963 m
+- Mnichowe Plecy (rock) 1962 m
+- Lodowy Żleb (gully) 1962 m
+- Lalkowe Turnie (ridge) 1961 m
+- Litworowy Upłaz (slope) 1959 m
+- Wyżnia Turnia nad Maszynką (peak) 1958 m
+- Niżnia Kotelnicowa Ławka (saddle) 1957 m
+- Filar Wigilijny (rock) 1957 m
+- Buczynowy Grzebyk (ridge) 1955 m
+- Zadnie Koło (slope) 1954 m
+- Okap Skłodowskiego (rock) 1951 m
+- Filar Stanisławskiego (rock) 1951 m
+- Długi Okap (rock) 1950 m
+- Usypisty Żleb (gully) 1943 m
+- Liliowe Turnie (ridge) 1942 m
+- Skrajny Żleb (gully) 1941 m
+- Białczański Żleb (gully) 1940 m
+- Półturnie (rock) 1939 m
+- Wyżnie Szerokie Upłaziańskie (slope) 1939 m
+- Kozi Grzbiet (ridge) 1935 m
+- Kozie Upłazki (slope) 1935 m
+- Stoły (rock) 1935 m
+- Wielki Cubryński Ogród (slope) 1935 m
+- Czerwona Turniczka (rock) 1934 m
+- Owczy Upłaz (slope) 1933 m
+- Wyżnia Mnichowa Przełączka (saddle) 1930 m
+- Zadni Piarg (slope) 1928 m
+- Płytowa Turnia (peak) 1928 m
+- Lalkowy Mur (rock) 1927 m
+- Palec (rock) 1926 m
+- Żleb Orłowskiego (gully) 1924 m
+- Gładka Czubka (peak) 1923 m
+- Grzęda Heiricha (ridge) 1921 m
+- Wielka Mnichowa Baba (peak) 1920 m
+- Turniczka na Dagu (peak) 1916 m
+- Gładka Ubocz (slope) 1913 m
+- Marusarzowy Żleb (gully) 1911 m
+- Trawnik Babińskich (slope) 1910 m
+- Twardy Grzbiet (ridge) 1909 m
+- Siodełko nad Czołówką (saddle) 1909 m
+- Dziewiczy Żleb (gully) 1905 m
+- Grań Diabłów (ridge) 1902 m
+- Filar Sokołowskiego (rock) 1901 m
+- Na Kopki (slope) 1899 m
+- Kościelcowa Grzęda (ridge) 1898 m
+- Dolny Taras (slope) 1898 m
+- Barani Żleb (gully) 1897 m
+- Nietoperz (rock) 1892 m
+- Gładkie (slope) 1890 m
+- Brzuchaty Piarg (slope) 1889 m
+- Długi Piarg (slope) 1889 m
+- Zawieszony Żleb (gully) 1889 m
+- Lody Prawe (gully) 1889 m
+- Gładkie Kopki (peak) 1879 m
+- Kirowe Kopki (rock) 1878 m
+- Mnichowy Piarg (slope) 1877 m
+- Szpiglasowe Kopki (rock) 1877 m
+- Białczański Upłaz (slope) 1877 m
+- Siwe Turnie (ridge) 1875 m
+- Maszynka do Mięsa (gully) 1873 m
+- Mały Upłaz (slope) 1872 m
+- Diabeł Pierwszy (peak) 1870 m
+- Strzałby (rock) 1869 m
+- Niżnie Szerokie Upłaziańskie (meadow) 1867 m
+- Machajówka (meadow) 1865 m
+- Wielkie Jamy (rock) 1865 m
+- Stoły (slope) 1864 m
+- Twardy Upłaz (slope) 1863 m
+- Miedziany Słup (rock) 1863 m
+- Płyta Paszczaka (rock) 1863 m
+- Tablice (rock) 1863 m
+- Upłaz (meadow) 1862 m
+- Czarna Skała (rock) 1861 m
+- Żleb Szecówki (gully) 1861 m
+- Grzędy (slope) 1860 m
+- Szczyt (peak) 1860 m
+- Machajowa Czuba (peak) 1860.0 m
+- Kotliny (slope) 1856 m
+- Zadni Upłaz (peak) 1855 m
+- Czarnostawiańskie Siodełko (saddle) 1855 m
+- Hruby Piarg (slope) 1854 m
+- Zadnie Usypy (slope) 1853 m
+- Apostoł Drugi (rock) 1852 m
+- Żleb Babińskich (gully) 1851 m
+- Żleb pod Palcem (gully) 1847 m
+- Wyżnia Mnichowa Płaśń (slope) 1846 m
+- Karby (slope) 1845 m
+- Kozie Percie (ridge) 1845 m
+- Szeroki Upłaz (slope) 1844 m
+- Pośredni Białczański Żleb (gully) 1844 m
+- Wielkie Szerokie (slope) 1837 m
+- U Stawku (slope) 1836 m
+- Kotliny (slope) 1834 m
+- Żleb Zaruskiego (gully) 1834 m
+- Obłazki (slope) 1832 m
+- Niżnie Rzędy (slope) 1832 m
+- Zachód Wallischa (slope) 1832 m
+- Żleb Pietscha (gully) 1831 m
+- Żleb Szulakiewicza (gully) 1830 m
+- Apostołowe Korycisko (gully) 1829 m
+- Kazalnica (rock) 1828 m
+- Hala za Mnichem (meadow) 1827 m
+- Długi Giewont (ridge) 1826 m
+- Usypisty Żleb (gully) 1824 m
+- Suche Czuby (ridge) 1823 m
+- Grządki (rock) 1822 m
+- Kotły (slope) 1820 m
+- Nalepki (peak) 1819 m
+- Szeroki Piarg (slope) 1819 m
+- Pusta Rówień (slope) 1818 m
+- Zadni Upłaz (slope) 1815 m
+- Niskie Turnie (rock) 1814 m
+- Mułowy Grzbiet (ridge) 1810 m
+- Zdrapy (slope) 1809 m
+- Półka Staszla (rock) 1809 m
+- Dziurawe (rock) 1806 m
+- Żleb pod Krzyżnem (gully) 1805 m
+- Koryciska (slope) 1804 m
+- Ku Kolebie (slope) 1804 m
+- Liliowa Turniczka (peak) 1803 m
+- Płetwa (rock) 1803 m
+- Małołąckie Siodło (saddle) 1801 m
+- Wyżnia Maszynka (gully) 1801 m
+- Wysoki Przechód (saddle) 1800 m
+- Żleb pod Mnichem (gully) 1798 m
+- Kotłowy Upłaz (slope) 1796 m
+- Grzbiet nad Schodki (ridge) 1796 m
+- Trawnik z Blokami (slope) 1796 m
+- Żółta Igła (rock) 1792 m
+- Lalkowy Żleb (gully) 1792 m
+
+## Added from wikidata (171)
+
+- Łomnicka Szczerbinka (saddle) 2614 m
+- Durna Szczerbinka (saddle) 2599 m
+- Niżnie Gerlachowskie Wrótka (saddle) 2574 m
+- Niżnia Jurgowska Szczerbina (saddle) 2552 m
+- Supia veža (peak) 2540.0 m
+- Przełączka za Durnym Mnichem (saddle) 2538 m
+- Pośredni Sobkowy Przechód (saddle) 2535 m
+- Veterný štít (peak) 2515.0 m
+- Przełączka pod Czubatą Turnią (saddle) 2508 m
+- Pośredni Łomnicki Karb (saddle) 2490 m
+- Niżnia Gerlachowska Przełączka (saddle) 2485 m
+- Veľká ľadová kopa (peak) 2481 m
+- Wyżnia Durna Szczerba (saddle) 2474 m
+- Pięciostawiańska Przełączka (saddle) 2462 m
+- Juhaska Przełączka (saddle) 2448 m
+- Wyżni Śnieżny Karb (saddle) 2441 m
+- Wyżnia Batyżowiecka Szczerbina (saddle) 2438 m
+- Dziurawa Przełęcz (Tatry Wysokie) (saddle) 2435 m
+- Wyżnia Żłobista Przełączka (saddle) 2420 m
+- Wyżni Kieżmarski Przechód (saddle) 2411 m
+- Urbanowa Przełęcz (saddle) 2405 m
+- Pośrednia Spiska Przełączka (saddle) 2393 m
+- Przełączka nad Kotłem (saddle) 2392 m
+- Podufała Przełączka (saddle) 2391 m
+- Siwa Przełęcz (Tatry Wysokie) (saddle) 2381 m
+- Sucha Ławka (saddle) 2378 m
+- Przełączka pod Małą Kończystą (saddle) 2375 m
+- Kacze Wrótka (saddle) 2366 m
+- Lodowy Karb (saddle) 2365 m
+- Usypista Szczerbina (saddle) 2360 m
+- Warzęchowa Przełączka (saddle) 2355 m
+- Urbanowa Szczerbina (saddle) 2351 m
+- Staroleśna Szczerbina (saddle) 2348 m
+- Obłazowa Przełęcz (saddle) 2345 m
+- Rozdziele (Tatry) (saddle) 2342 m
+- Pośrednia Kapałkowa Ławka (saddle) 2336 m
+- Zvodná lávka (saddle) 2330 m
+- Przełączka za Spiskim Mnichem (saddle) 2329 m
+- Zwalista Przełęcz (saddle) 2324 m
+- Ciemna Ławka (saddle) 2319 m
+- Vyšná Solisková štrbina (peak) 2317 m
+- Wyżnia Dzika Przełęcz (saddle) 2311 m
+- Kwietnikowa Przełączka (saddle) 2309 m
+- Szarpana Przełączka (saddle) 2308 m
+- Koprowa Przehyba (saddle) 2304 m
+- Pośrednia Sobkowa Szczerbina (saddle) 2302 m
+- Cubryńska Przełączka (saddle) 2298 m
+- Skryta Ławka (saddle) 2294 m
+- Pośrednia Dzika Przełęcz (saddle) 2293 m
+- Niżnia Granacka Szczerbina (saddle) 2287 m
+- Złota Przełączka (saddle) 2286 m
+- Wielicka Przełęcz (saddle) 2279 m
+- Sokola Przełączka (saddle) 2278 m
+- Pośredni Barani Karbik (saddle) 2277 m
+- Wrótka za Dziobem (saddle) 2277 m
+- Dzika Przełęcz (saddle) 2274 m
+- Podufały Przechód (saddle) 2268 m
+- Ponad Staw Przełączka (saddle) 2267 m
+- Kozi Mur (peak) 2266.0 m
+- Zwalisty Przechód (saddle) 2257 m
+- Przełęcz pod Świstowym Rogiem (saddle) 2255 m
+- Liptowska Przełączka (saddle) 2252 m
+- Złotnikowa Ławka (saddle) 2249 m
+- Przełęcz w Ostrym (saddle) 2239 m
+- Wyżni Łomnicki Przechód (saddle) 2233 m
+- Ľadový hrebeň (peak) 2229 m
+- Wschodnia Rumanowa Przełęcz (saddle) 2227 m
+- Wyżni Granacki Przechód (saddle) 2225 m
+- Sieczkowe Turnie (peak) 2220.0 m
+- Niżnia Kieżmarska Przełęcz (saddle) 2220 m
+- Szczyrbska Przełęcz (saddle) 2219 m
+- Rówienkowa Szczerbina (saddle) 2208 m
+- Śtyrbna Przełęcz (saddle) 2205 m
+- Niżni Sobkowy Przechód (saddle) 2204 m
+- Przełączka nad Małym Ogrodem (saddle) 2199 m
+- Zasłonista Przełączka (saddle) 2191 m
+- Złotnikowe Wrótka (saddle) 2191 m
+- Warzęchowy Przechód (saddle) 2186 m
+- Świstowa Przełęcz (saddle) 2184 m
+- Skrajny Lodowy Przechód (saddle) 2183 m
+- Liptowskie Mury (peak) 2172.0 m
+- Wrótka za Basztą (saddle) 2162 m
+- Dwoisty Przechód (saddle) 2161 m
+- Przełączka pod Żółtą Ścianą (saddle) 2153 m
+- Ścienki (saddle) 2139 m
+- Żabi Przechód (saddle) 2136 m
+- Pośrednia Rogowa Przełęcz (saddle) 2132 m
+- Wyżni Myśliwski Przechód (saddle) 2130 m
+- Niżnia Spadowa Przełączka (saddle) 2128 m
+- Złote Wrótka (saddle) 2127 m
+- Buczynowe Czuby (peak) 2125.0 m
+- Wrótka przed Kaplicami (saddle) 2124 m
+- Hlińska Przełęcz (Tatry Wysokie) (saddle) 2120.0 m
+- Strelecké polia (peak) 2117 m
+- Ostra Przełączka (saddle) 2107 m
+- Skrajna Jaworowa Przełęcz (saddle) 2104 m
+- Jamiński Przechód (saddle) 2097 m
+- Sucha Przehyba Wielicka (saddle) 2096 m
+- Ryglowa Przełęcz (saddle) 2077 m
+- Jakubińska Przełęcz (saddle) 2075 m
+- Strzelecki Przechód (saddle) 2074 m
+- Niżnia Świstowa Przełęcz (saddle) 2073 m
+- Myśliwska Przełęcz (saddle) 2054 m
+- Jalovecké sedlo (Západné Tatry) (saddle) 2051 m
+- Litworowa Przehyba (saddle) 2051 m
+- Przełęcz między Kościołami (saddle) 2028 m
+- Wyżnia Litworowa Przehyba (saddle) 2021 m
+- Niedźwiedzia Przełęcz (saddle) 2017 m
+- Pośrednia Kapałkowa Przełączka (saddle) 2016 m
+- Dziadowska Szczerbina (saddle) 2016 m
+- Hruba Przełęcz (saddle) 2012 m
+- Rysia Przełęcz (saddle) 1997 m
+- Dwoista Przełęcz (saddle) 1977 m
+- Gáleria Ganku (peak) 1974 m
+- Troista Przełączka (saddle) 1972 m
+- Przełęcz nad Puste (saddle) 1968 m
+- Świstowy Przechód (saddle) 1961 m
+- Rohacka Przełęcz (saddle) 1960 m
+- Liliowy Karb (saddle) 1952 m
+- Siedem Granatów (peak) 1915.0 m
+- Spismichałowa Przełęcz (saddle) 1909 m
+- Średnia Przełęcz (saddle) 1863 m
+- Rywocińska Przełęcz (saddle) 1856 m
+- Skrajna Świstowa Ławka (saddle) 1850 m
+- Garajowa Przełęcz Niżnia (saddle) 1831 m
+- Szczerba (Tatry) (saddle) 1823.0 m
+- Pośrednia Rywocińska Przełęcz (saddle) 1815 m
+- Przełęcz nad Polaną (saddle) 1791 m
+- Pośrednia Przełęcz pod Kopą (saddle) 1770 m
+- Niżni Myśliwski Przechód (saddle) 1748 m
+- Wyżnia Skoruszowa Przełęcz (saddle) 1703 m
+- Jalovecká hora (peak) 1697.0 m
+- Garajowa Przełęcz Wyżnia (saddle) 1673 m
+- Kondracki Przechód (saddle) 1672 m
+- Sienna Przehyba (saddle) 1660 m
+- Przełęcz nad Kotłowym Żlebem (saddle) 1650 m
+- Skrajna Zimna Ławka (saddle) 1624 m
+- Orla Ściana (peak) 1620.0 m
+- Pośrednia Świstowa Ławka (saddle) 1620 m
+- Przełęcz nad Kolebą (saddle) 1591 m
+- Przełęcz pod Zadnią Kopą (saddle) 1580 m
+- Mnichowy Przechód (saddle) 1568 m
+- Trybska Przełęcz (saddle) 1561 m
+- Siwy Przechód (saddle) 1547 m
+- Smrekovec (peak) 1521 m
+- Przełączka pod Grzesiem (saddle) 1511 m
+- Trigan (peak) 1481.0 m
+- Tyrałowa Czuba (peak) 1400.0 m
+- Babosia Przełęcz (saddle) 1395 m
+- Przełęcz nad Czerwoną Glinką (saddle) 1393 m
+- Sucha Przełęcz Jaworowa (saddle) 1384 m
+- Goły Brzeżek (saddle) 1358 m
+- Przednia Przełęcz Sołtysia (saddle) 1304 m
+- Stary Szałas (saddle) 1303 m
+- Cisowa Przełęcz (saddle) 1302 m
+- Kościeliskie Kopki (peak) 1250 m
+- Kobyła - 1232 m npm Tatry (peak) 1235.0 m
+- Mihulcze Siodło (saddle) 1228 m
+- Varta (peak) 1216 m
+- Gombosia Przełęcz (saddle) 1166 m
+- Stare Siodło (saddle) 1154 m
+- Veža (peak) 1145 m
+- Brezový vrch (peak) 1135.9 m
+- Wierchporoniec (peak) 1105.0 m
+- Jamskie Siodło (saddle) 1084 m
+- Kwaczańska Przełęcz (saddle) 1065 m
+- Niżni Tomkowy Przechód (saddle) 1059 m
+- Średnica (Zdziar) (saddle) 1020 m
+- Umarła Przełęcz (saddle) 981 m
+- Maniowa Przehyba (saddle) 936 m
+- Ujście (saddle) 908 m
+
+## Trail colours added from official TANAP / TPN data (72)
+
+- [way 243702630](https://www.openstreetmap.org/way/243702630) +green — TPN  (Polana Chochołowska (2)-Most przed schroniskiem na Polanie Chochołowskiej), 123 m
+- [way 245014396](https://www.openstreetmap.org/way/245014396) +red — TANAP 0862b (Horáreň pod Bielou skalou - Biele sedlo), 449 m
+- [way 361190695](https://www.openstreetmap.org/way/361190695) +blue — TANAP 2714 (Rázc. pod Holým vrchom - Holý vrch), 141 m
+- [way 361237786](https://www.openstreetmap.org/way/361237786) +blue — TANAP 2711 (Úzka dolina, ústie - Rázc. pod Smrekom), 34 m
+- [way 508236547](https://www.openstreetmap.org/way/508236547) +green — TANAP 5610 (Hrubý vrch - Žiarske sedlo), 18 m
+- [way 824054371](https://www.openstreetmap.org/way/824054371) +red — TANAP 0862b (Horáreň pod Bielou skalou - Biele sedlo), 35 m
+- [way 956366540](https://www.openstreetmap.org/way/956366540) +green — TANAP 5608 (Sedlo Predúvratie - Sivý vrch), 22 m
+- [way 1079088225](https://www.openstreetmap.org/way/1079088225) +blue — TANAP 2711 (Rázc. pod Smrekom - Jamnícke sedlo), 34 m
+- [way 1205633391](https://www.openstreetmap.org/way/1205633391) +green — TANAP 5613 (Chata Orešnica - Baranec), 11 m
+- [way 1284130975](https://www.openstreetmap.org/way/1284130975) +blue — TANAP 2710 (Rázc. pod Lyscom - Baníkovské sedlo), 66 m
+- [way 1306229933](https://www.openstreetmap.org/way/1306229933) +yellow — TANAP 8621 (Rázcestie Jamníckej a Račkovej doliny - Prostredné), 32 m
+- [way 1308397404](https://www.openstreetmap.org/way/1308397404) +blue — TANAP 2711 (Úzka dolina, ústie - Rázc. pod Smrekom), 21 m
+- [way 1310363920](https://www.openstreetmap.org/way/1310363920) +blue — TANAP 2707 (Žiarska dolina - Žiarska chata), 10 m
+- [way 1384797490](https://www.openstreetmap.org/way/1384797490) +green — TANAP 5608 (Rázcestie pod Babkami - Sedlo Predúvratie), 243 m
+- [way 1491880085](https://www.openstreetmap.org/way/1491880085) +yellow — TANAP 8565 (Ústie Juráňovej doliny - Rázcestie pod Suchou dolinou), 244 m
+- [way 1574007621](https://www.openstreetmap.org/way/1574007621) +green — TANAP 5610 (Žiarska chata - Žiarske sedlo), 32 m
+- [way 123638593](https://www.openstreetmap.org/way/123638593) +blue — TANAP 2836a (Chata pod Soliskom - Škutnastá poľana), 28 m
+- [way 291464784](https://www.openstreetmap.org/way/291464784) +yellow — TPN  (Smocza Jama (wejście)-Smocza Jama (wyjście)), 30 m
+- [way 365949065](https://www.openstreetmap.org/way/365949065) +blue — TANAP 2836a (T.Štrba - Štrbské pleso), 18 m
+- [way 442910323](https://www.openstreetmap.org/way/442910323) +blue — TANAP 2903 (Jamské pleso - Kriváň), 42 m
+- [way 594840484](https://www.openstreetmap.org/way/594840484) +green — TPN  (Tama pod Nosalem-Nosal), 32 m
+- [way 607632851](https://www.openstreetmap.org/way/607632851) +yellow — TANAP 8853 (Štrbské Pleso - Hotel FIS), 34 m
+- [way 611544277](https://www.openstreetmap.org/way/611544277) +blue — TANAP 2901 (Podbanské - Salašisko), 70 m
+- [way 621475573](https://www.openstreetmap.org/way/621475573) +red+green — TPN  (Toporowa Cyrhla-Rozstaj nad Cyrhlą), 49 m
+- [way 685507150](https://www.openstreetmap.org/way/685507150) +yellow — TANAP 8622 (Hrdovo - Rázcestie pod Bystrou), 19 m
+- [way 742344834](https://www.openstreetmap.org/way/742344834) +yellow — TANAP 8853 (Štrbské Pleso - Hotel FIS), 22 m
+- [way 837551086](https://www.openstreetmap.org/way/837551086) +blue — TANAP 2902 (Kmeťov vodopád - ústie Hlinskej doliny), 13 m
+- [way 837629668](https://www.openstreetmap.org/way/837629668) +red — TANAP 0931 (Liptovský košiar - Hladké sedlo), 12 m
+- [way 963137461](https://www.openstreetmap.org/way/963137461) +blue — TANAP 2836a (Štrbké pleso, čerpačka - Chata pod Soliskom), 311 m
+- [way 1000632527](https://www.openstreetmap.org/way/1000632527) +green — TPN  (Wodogrzmoty Mickiewicza-Rzeżuchy), 39 m
+- [way 1070845086](https://www.openstreetmap.org/way/1070845086) +black — TPN  (Dudowa Dolina (wylot)-Niżnia Kominiarska Polana), 139 m
+- [way 1117612398](https://www.openstreetmap.org/way/1117612398) +red — TPN  (Pyszniańska Przełęcz-Błyszcz), 160 m
+- [way 1200819243](https://www.openstreetmap.org/way/1200819243) +green — TPN  (Tama pod Nosalem-Nosal), 28 m
+- [way 1549902193](https://www.openstreetmap.org/way/1549902193) +yellow — TANAP 8622 (Rázcestie pod Bystrou - Bystrá), 31 m
+- [way 28050658](https://www.openstreetmap.org/way/28050658) +yellow — TANAP 8858 (Starý Smokovec - Rázcestie nad Zrubami), 27 m
+- [way 242971918](https://www.openstreetmap.org/way/242971918) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 15 m
+- [way 366002059](https://www.openstreetmap.org/way/366002059) +red — TPN  (Wodogrzmoty Mickiewicza-Żabie Oko), 12 m
+- [way 527457572](https://www.openstreetmap.org/way/527457572) +yellow — TANAP 8862 (Tatranská kotlina - Belianska jaskyňa), 30 m
+- [way 527457588](https://www.openstreetmap.org/way/527457588) +yellow — TANAP 8862 (Tatranská kotlina - Belianska jaskyňa), 706 m
+- [way 739673735](https://www.openstreetmap.org/way/739673735) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 173 m
+- [way 818492973](https://www.openstreetmap.org/way/818492973) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 11 m
+- [way 884059478](https://www.openstreetmap.org/way/884059478) +blue — TPN  (Sanktuarium na Wiktorówkach-Rusinowa Polana), 24 m
+- [way 942663320](https://www.openstreetmap.org/way/942663320) +green — TANAP 5806 (Štôla - Tatranská Polianka), 18 m
+- [way 970741938](https://www.openstreetmap.org/way/970741938) +yellow — TANAP 8855 (Štôla - Vyšné Hágy), 56 m
+- [way 975292374](https://www.openstreetmap.org/way/975292374) +red — TANAP 0930 (Chata pri Zelenom plese - Veľké Biele pleso), 42 m
+- [way 982300084](https://www.openstreetmap.org/way/982300084) +blue — TANAP 2909 (Kežmarské žlaby - Tatranská Kotlina), 12 m
+- [way 1039970216](https://www.openstreetmap.org/way/1039970216) +green — TANAP 5807 (Hrebienok - Téryho chata), 47 m
+- [way 1084567088](https://www.openstreetmap.org/way/1084567088) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 14 m
+- [way 1102935356](https://www.openstreetmap.org/way/1102935356) +blue — TANAP 2911 (Tatranské Matliare - Šalviový prameň), 40 m
+- [way 1155417623](https://www.openstreetmap.org/way/1155417623) +yellow — TANAP 8860 (Rázcestie pri Sesterskom plese - Téryho chata), 34 m
+- [way 1182354094](https://www.openstreetmap.org/way/1182354094) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 42 m
+- [way 1293300117](https://www.openstreetmap.org/way/1293300117) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 15 m
+- [way 1305839376](https://www.openstreetmap.org/way/1305839376) +blue — TANAP 2907 (Horáreň v Bielovodskej doline - sedlo Prielom), 19 m
+- [way 1312331513](https://www.openstreetmap.org/way/1312331513) +yellow — TANAP 8858 (Starý Smokovec - Rázcestie nad Zrubami), 42 m
+- [way 1426236046](https://www.openstreetmap.org/way/1426236046) +green — TANAP 5808 (Tatranská Lomnica - Skalnaté pleso), 55 m
+- [way 22787867](https://www.openstreetmap.org/way/22787867) +red — TANAP 0849 (Zuberec - Ťatliakové pliesko), 158 m
+- [way 27892623](https://www.openstreetmap.org/way/27892623) +yellow — TANAP 8853 (Štrbské Pleso - Hotel FIS), 350 m
+- [way 117710752](https://www.openstreetmap.org/way/117710752) +blue — TPN  (Małe Ciche-Zazadnia), 46 m
+- [way 158733405](https://www.openstreetmap.org/way/158733405) +yellow — TANAP 8712 (Ždiar - Malá Poľana), 14 m
+- [way 181322352](https://www.openstreetmap.org/way/181322352) +red — TANAP 0849 (Zuberec - Ťatliakové pliesko), 40 m
+- [way 276288474](https://www.openstreetmap.org/way/276288474) +blue — TANAP 2836a (T.Štrba - Štrbské pleso), 665 m
+- [way 301722825](https://www.openstreetmap.org/way/301722825) +green — TANAP 5803 (Štrbské pleso - horáreň Tri Studničky), 14 m
+- [way 309636523](https://www.openstreetmap.org/way/309636523) +blue — TPN  (Sanktuarium na Wiktorówkach-Rusinowa Polana), 12 m
+- [way 643130263](https://www.openstreetmap.org/way/643130263) +red — TANAP 0849 (Zuberec - Ťatliakové pliesko), 24 m
+- [way 737770732](https://www.openstreetmap.org/way/737770732) +blue — TANAP 2907 (Tatranská Lomnica - Hrebienok), 16 m
+- [way 837629642](https://www.openstreetmap.org/way/837629642) +red — TANAP 0931 (Liptovský košiar - Hladké sedlo), 34 m
+- [way 1040138580](https://www.openstreetmap.org/way/1040138580) +green — TANAP 5706 (Ždiar, kaplnka - Slodičovský vrch), 113 m
+- [way 1272107597](https://www.openstreetmap.org/way/1272107597) +red — TANAP 0860 (Na Tokarinách - Podbanské), 11 m
+- [way 1323256092](https://www.openstreetmap.org/way/1323256092) +yellow — TANAP 8855 (Štôla - Vyšné Hágy), 14 m
+- [way 1323284761](https://www.openstreetmap.org/way/1323284761) +green — TANAP 5806 (Štôla - Tatranská Polianka), 807 m
+- [way 1412486856](https://www.openstreetmap.org/way/1412486856) +green — TANAP 5811 (Ždiar, Tatra - Rázcestie pri Tablici), 22 m
+- [way 1549140787](https://www.openstreetmap.org/way/1549140787) +yellow — TANAP 8617 (Ústie Jaloveckej doliny - Rázcestie pod Lyscom), 411 m
+
+## Paths added from ZBGIS (656 pieces, 224.9 km)
+
+
+## Unverified gap candidates – NOT applied (35)
+
+- [way 812751725](https://www.openstreetmap.org/way/812751725) red, 3441 m, Chodnik Liptovske Mury @ 49.20107,20.02293
+- [way 87214356](https://www.openstreetmap.org/way/87214356) green/red, 3041 m, - @ 49.21304,20.00048
+- [way 185569859](https://www.openstreetmap.org/way/185569859) blue, 2387 m, Cesta boľavých nožičiek @ 49.18753,20.26790
+- [way 175292304](https://www.openstreetmap.org/way/175292304) blue, 793 m, - @ 49.18113,19.63893
+- [way 233537023](https://www.openstreetmap.org/way/233537023) green, 697 m, - @ 49.20054,19.63940
+- [way 968167889](https://www.openstreetmap.org/way/968167889) green, 667 m, - @ 49.22320,20.16171
+- [way 299132169](https://www.openstreetmap.org/way/299132169) blue/green, 657 m, - @ 49.21851,20.31361
+- [way 114146287](https://www.openstreetmap.org/way/114146287) red, 578 m, Droga Oswalda Balzera @ 49.21823,20.08987
+- [way 366002060](https://www.openstreetmap.org/way/366002060) red, 515 m, Droga Oswalda Balzera @ 49.22119,20.09430
+- [way 942663323](https://www.openstreetmap.org/way/942663323) green, 495 m, - @ 49.12918,20.18233
+- [way 824054373](https://www.openstreetmap.org/way/824054373) red, 480 m, - @ 49.22337,19.60327
+- [way 524908233](https://www.openstreetmap.org/way/524908233) green, 448 m, - @ 49.14742,20.22361
+- [way 1017110107](https://www.openstreetmap.org/way/1017110107) green, 356 m, - @ 49.17102,20.27866
+- [way 840028018](https://www.openstreetmap.org/way/840028018) red, 318 m, - @ 49.23366,19.94043
+- [way 329428767](https://www.openstreetmap.org/way/329428767) black, 317 m, - @ 49.32036,20.07806
+- [way 508166159](https://www.openstreetmap.org/way/508166159) blue, 267 m, - @ 49.21628,19.75956
+- [way 983588371](https://www.openstreetmap.org/way/983588371) yellow, 259 m, - @ 49.24305,19.64644
+- [way 298649824](https://www.openstreetmap.org/way/298649824) green, 249 m, - @ 49.23318,20.08711
+- [way 114146282](https://www.openstreetmap.org/way/114146282) red, 245 m, Droga Oswalda Balzera @ 49.21892,20.08873
+- [way 220133249](https://www.openstreetmap.org/way/220133249) blue, 240 m, - @ 49.26012,19.96756
+- [way 349768786](https://www.openstreetmap.org/way/349768786) green, 221 m, - @ 49.31618,19.95801
+- [way 299132177](https://www.openstreetmap.org/way/299132177) blue/green, 219 m, - @ 49.22347,20.31962
+- [way 437360323](https://www.openstreetmap.org/way/437360323) red, 197 m, - @ 49.21755,19.79146
+- [way 884054545](https://www.openstreetmap.org/way/884054545) blue, 192 m, - @ 49.26525,20.08514
+- [way 298649830](https://www.openstreetmap.org/way/298649830) green, 146 m, - @ 49.22100,20.06368
+- [way 508219214](https://www.openstreetmap.org/way/508219214) red, 130 m, - @ 49.20738,19.70684
+- [way 1039991689](https://www.openstreetmap.org/way/1039991689) green, 128 m, - @ 49.21421,19.83468
+- [way 1536748090](https://www.openstreetmap.org/way/1536748090) green, 94 m, Statré pastierske lávky @ 49.17778,19.59766
+- [way 875789576](https://www.openstreetmap.org/way/875789576) green, 86 m, - @ 49.24797,19.70748
+- [way 884054963](https://www.openstreetmap.org/way/884054963) blue, 69 m, - @ 49.26510,20.08651
+- [way 1039991691](https://www.openstreetmap.org/way/1039991691) green, 60 m, - @ 49.20297,19.83130
+- [way 1039991707](https://www.openstreetmap.org/way/1039991707) green, 60 m, - @ 49.27868,20.01992
+- [way 1308397362](https://www.openstreetmap.org/way/1308397362) green, 40 m, - @ 49.17347,19.74054
+- [way 626406368](https://www.openstreetmap.org/way/626406368) yellow, 17 m, - @ 49.23805,19.86727
+- [way 674088021](https://www.openstreetmap.org/way/674088021) red, 7 m, - @ 49.25996,19.65926
+
+## Verified fixes applied (1)
+
+- way 1418842497 +red (Orla Perć (Zawrat – Kozi Wierch – Krzyżne)) — Potvrzeno uživatelem (trasu prošel, celá je značená červeně); cesta v OSM nese name=Orla Perć, ale chybí v relaci červené trasy.
+
+## Warnings
+
+- control peak missing: Mięguszowiecki Szczyt Wielki
+- control peak missing: Batizovský štít

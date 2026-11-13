@@ -1,0 +1,468 @@
+{
+ "_doc": "Normální výstupové cesty na vrcholy bez značené trasy – texty v češtině, slovenštině a polštině. Fakta podle Wikipedie (CC BY-SA, odkaz v 'src') a vyhlášky OÚ Prešov 26/2023 (návštevný poriadok TANAP). '?' = nejisté, rozporné zdroje.",
+ "access": {
+  "C": {
+   "cs": "Jen horolezci (registrovaný člen horolezeckého svazu, u I–II s certifikátem základního výcviku) nebo s licencovaným horským vůdcem. Sezóna lezení 1. 6. – 31. 10. a 15. 12. – 15. 4.",
+   "sk": "Len horolezci (registrovaný člen horolezeckého zväzu, pri I–II s certifikátom základného výcviku) alebo s licencovaným horským vodcom. Sezóna lezenia 1. 6. – 31. 10. a 15. 12. – 15. 4.",
+   "pl": "Tylko taternicy (zarejestrowany członek związku wspinaczkowego, przy I–II z certyfikatem szkolenia podstawowego) lub z licencjonowanym przewodnikiem. Sezon wspinaczkowy 1.06–31.10 i 15.12–15.04."
+  },
+  "C+": {
+   "cs": "Jen horolezci nebo s horským vůdcem; lezení zde povoleno 1. 6. – 15. 4.",
+   "sk": "Len horolezci alebo s horským vodcom; lezenie tu povolené 1. 6. – 15. 4.",
+   "pl": "Tylko taternicy lub z przewodnikiem; wspinaczka dozwolona 1.06–15.04."
+  },
+  "W": {
+   "cs": "Chodecký terén mimo značení – v TANAPu prakticky jen s horským vůdcem.",
+   "sk": "Chodecký terén mimo značenia – v TANAP-e prakticky len s horským vodcom.",
+   "pl": "Teren chodzony poza szlakami – w TANAP praktycznie tylko z przewodnikiem."
+  },
+  "X": {
+   "cs": "Bez legálního přístupu: zóna zákazu, chodník zrušen.",
+   "sk": "Bez legálneho prístupu: zóna zákazu, chodník zrušený.",
+   "pl": "Brak legalnego dostępu: strefa zakazu, ścieżka zlikwidowana."
+  },
+  "P": {
+   "cs": "Polsko (TPN): jen horolezci na povolených cestách se zápisem do knihy výstupů; mimo značení se chodit nesmí.",
+   "sk": "Poľsko (TPN): len horolezci na povolených cestách so zápisom do knihy výstupov; mimo značenia sa chodiť nesmie.",
+   "pl": "Polska (TPN): tylko taternicy na dozwolonych drogach z wpisem do książki wyjść; poza szlakami chodzić nie wolno."
+  }
+ },
+ "routes": [
+  {
+   "peak": "Gerlachovský štít",
+   "route": {
+    "cs": "Sliezsky dom → Velická dolina → Velická próba (řetězy) → Velický žľab → vrchol; sestup Batizovským žľabem a Batizovskou próbou",
+    "sk": "Sliezsky dom → Velická dolina → Velická próba (reťaze) → Velický žľab → vrchol; zostup Batizovským žľabom a Batizovskou próbou",
+    "pl": "Śląski Dom → Dolina Wielicka → Wielicka Próba (łańcuchy) → Wielicki Żleb → szczyt; zejście Batyżowieckim Żlebem i Batyżowiecką Próbą"
+   },
+   "grade": {
+    "cs": "I–II (většinou II)",
+    "sk": "I–II (väčšinou II)",
+    "pl": "I–II (przeważnie II)"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Gerlachovský_štít"
+  },
+  {
+   "peak": "Ľadový štít",
+   "route": {
+    "cs": "Téryho chata → Sedielko (značeno) → Malý Ľadový štít → Ľadová štrbina → vrchol; alternativně Suchým žľabem do Ľadové štrbiny",
+    "sk": "Téryho chata → Sedielko (značené) → Malý Ľadový štít → Ľadová štrbina → vrchol; alternatívne Suchým žľabom do Ľadovej štrbiny",
+    "pl": "Schronisko Téryego → Przełączka pod Lodową Kopą (szlak) → Mały Lodowy → Lodowa Szczerbina → szczyt; wariant Suchym Żlebem do Lodowej Szczerbiny"
+   },
+   "grade": {
+    "cs": "I (hřeben I–II?)",
+    "sk": "I (hrebeň I–II?)",
+    "pl": "I (grań I–II?)"
+   },
+   "access": "C+",
+   "src": "https://sk.wikipedia.org/wiki/Ľadový_štít"
+  },
+  {
+   "peak": "Pyšný štít",
+   "route": {
+    "cs": "Téryho chata → žlab → Lastovičia štrbina → SZ hřeben",
+    "sk": "Téryho chata → žľab → Lastovičia štrbina → SZ hrebeň",
+    "pl": "Schronisko Téryego → żleb → Jaskółcza Szczerbina → grań NW"
+   },
+   "grade": {
+    "cs": "II",
+    "sk": "II",
+    "pl": "II"
+   },
+   "access": "C",
+   "src": "https://cs.wikipedia.org/wiki/Pyšný_štít"
+  },
+  {
+   "peak": "Lomnický štít",
+   "route": {
+    "cs": "Skalnaté pleso → Lomnické sedlo → JZ hřeben → zajištěný „Emericyho nárek“ → vrchol",
+    "sk": "Skalnaté pleso → Lomnické sedlo → JZ hrebeň → zaistený „Emericyho nárek“ → vrchol",
+    "pl": "Łomnicki Staw → Łomnicka Przełęcz → grań SW → ubezpieczony „Żleb Emeryka“ → szczyt"
+   },
+   "grade": {
+    "cs": "I–II?",
+    "sk": "I–II?",
+    "pl": "I–II?"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Lomnický_štít"
+  },
+  {
+   "peak": "Kežmarský štít",
+   "route": {
+    "cs": "Skalnaté pleso → Huncovský žľab → Huncovské sedlo → VJV hřeben (Huncovská kotlinka je zóna zákazu – legální jsou jen hřebenové cesty)",
+    "sk": "Skalnaté pleso → Huncovský žľab → Huncovské sedlo → VJV hrebeň (Huncovská kotlinka je zóna zákazu – legálne sú len hrebeňové cesty)",
+    "pl": "Łomnicki Staw → Huncowski Żleb → Huncowska Przełęcz → grań ESE (Huncowski Kocioł to strefa zakazu – legalne są tylko drogi granią)"
+   },
+   "grade": {
+    "cs": "I",
+    "sk": "I",
+    "pl": "I"
+   },
+   "access": "C",
+   "src": "https://cs.wikipedia.org/wiki/Kežmarský_štít"
+  },
+  {
+   "peak": "Vysoká",
+   "route": {
+    "cs": "Popradské pleso → Zlomisková dolina → Dračie sedlo → centrální žlab → vrchol; alternativně z Váhy přes Pazúry (skoby)",
+    "sk": "Popradské pleso → Zlomisková dolina → Dračie sedlo → centrálny žľab → vrchol; alternatívne z Váhy cez Pazúry (skoby)",
+    "pl": "Popradzki Staw → Dolina Złomisk → Smocza Przełęcz → centralny żleb → szczyt; wariant z Wagi przez Pazury (klamry)"
+   },
+   "grade": {
+    "cs": "I (I–II)",
+    "sk": "I (I–II)",
+    "pl": "I (I–II)"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Vysoká_(vrch_v_Tatrách)"
+  },
+  {
+   "peak": "Malý Kežmarský štít",
+   "route": {
+    "cs": "Přes Huncovský štít (I), nebo Veľká Svišťovka → Sedlo pod Svišťovkou → SV hřeben (II)",
+    "sk": "Cez Huncovský štít (I), alebo Veľká Svišťovka → Sedlo pod Svišťovkou → SV hrebeň (II)",
+    "pl": "Przez Huncowski Szczyt (I) lub Świstowa Czuba → przełęcz pod Świstową → grań NE (II)"
+   },
+   "grade": {
+    "cs": "I–II",
+    "sk": "I–II",
+    "pl": "I–II"
+   },
+   "access": "C+",
+   "src": "https://cs.wikipedia.org/wiki/Malý_Kežmarský_štít"
+  },
+  {
+   "peak": "Baranie rohy",
+   "route": {
+    "cs": "Téryho chata → Päť Spišských plies → Baranie sedlo → vrchol; alternativně od Zeleného plesa Veľkou Zmrzlou dolinou (řetězy)",
+    "sk": "Téryho chata → Päť Spišských plies → Baranie sedlo → vrchol; alternatívne od Zeleného plesa Veľkou Zmrzlou dolinou (reťaze)",
+    "pl": "Schronisko Téryego → Pięć Stawów Spiskich → Barania Przełęcz → szczyt; wariant znad Zielonego Stawu Doliną Czerwonej Ławki (łańcuchy)"
+   },
+   "grade": {
+    "cs": "0/0+ ?",
+    "sk": "0/0+ ?",
+    "pl": "0/0+ ?"
+   },
+   "access": "C+",
+   "src": "https://cs.wikipedia.org/wiki/Baranie_rohy"
+  },
+  {
+   "peak": "Ťažký štít",
+   "route": {
+    "cs": "Popradské pleso → Zlomisková dolina → Dračia dolinka → jižní úbočí",
+    "sk": "Popradské pleso → Zlomisková dolina → Dračia dolinka → južné úbočie",
+    "pl": "Popradzki Staw → Dolina Złomisk → Smocza Dolinka → stok południowy"
+   },
+   "grade": {
+    "cs": "II",
+    "sk": "II",
+    "pl": "II"
+   },
+   "access": "C",
+   "src": "https://cs.wikipedia.org/wiki/Ťažký_štít"
+  },
+  {
+   "peak": "Bradavica",
+   "route": {
+    "cs": "Sliezsky dom → Velická dolina → sedélko mezi oběma vrcholy → vrchol (strana Slavkovské dolinky je zóna zákazu)",
+    "sk": "Sliezsky dom → Velická dolina → sedielko medzi oboma vrcholmi → vrchol (strana Slavkovskej dolinky je zóna zákazu)",
+    "pl": "Śląski Dom → Dolina Wielicka → przełączka między wierzchołkami → szczyt (strona Sławkowskiej Dolinki to strefa zakazu)"
+   },
+   "grade": {
+    "cs": "I–II?",
+    "sk": "I–II?",
+    "pl": "I–II?"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Bradavica_(vrch_vo_Vysokých_Tatrách)"
+  },
+  {
+   "peak": "Javorový štít",
+   "route": {
+    "cs": "Zbojnícka chata → Sivý žľab → vrchol",
+    "sk": "Zbojnícka chata → Sivý žľab → vrchol",
+    "pl": "Schronisko Zbójnickie → Siwy Żleb → szczyt"
+   },
+   "grade": {
+    "cs": "I–II",
+    "sk": "I–II",
+    "pl": "I–II"
+   },
+   "access": "C",
+   "src": "https://cs.wikipedia.org/wiki/Javorový_štít"
+  },
+  {
+   "peak": "Žabí kôň",
+   "route": {
+    "cs": "Od trasy na Rysy u Žabích ples → Žabie sedlo → východní hřeben",
+    "sk": "Od trasy na Rysy pri Žabích plesách → Žabie sedlo → východný hrebeň",
+    "pl": "Od szlaku na Rysy przy Żabich Stawach → Żabia Przełęcz → grań wschodnia"
+   },
+   "grade": {
+    "cs": "II (SK uvádí III?)",
+    "sk": "II (SK uvádza III?)",
+    "pl": "II (źródła SK podają III?)"
+   },
+   "access": "C+",
+   "src": "https://pl.wikipedia.org/wiki/Żabi_Koń"
+  },
+  {
+   "peak": "Ostrý štít",
+   "route": {
+    "cs": "Od Zbojnícke chaty? (přesná linie nedohledána)",
+    "sk": "Od Zbojníckej chaty? (presná línia nedohľadaná)",
+    "pl": "Od Schroniska Zbójnickiego? (dokładnej drogi nie ustalono)"
+   },
+   "grade": {
+    "cs": "II",
+    "sk": "II",
+    "pl": "II"
+   },
+   "access": "C+",
+   "src": "https://sk.wikipedia.org/wiki/Ostrý_štít"
+  },
+  {
+   "peak": "Satan",
+   "route": {
+    "cs": "Štrbské Pleso → Mlynická dolina (trasa) u Capieho plesa → Satanovo sedlo → SZ hřeben",
+    "sk": "Štrbské Pleso → Mlynická dolina (trasa) pri Capom plese → Satanovo sedlo → SZ hrebeň",
+    "pl": "Szczyrbskie Jezioro → Dolina Młynicka (szlak) przy Koziem Stawie → przełęcz pod Szatanem → grań NW"
+   },
+   "grade": {
+    "cs": "0+ (průvodce uvádějí I–II?)",
+    "sk": "0+ (sprievodcovia uvádzajú I–II?)",
+    "pl": "0+ (przewodniki podają I–II?)"
+   },
+   "access": "W",
+   "src": "https://pl.wikipedia.org/wiki/Szatan_(Tatry)"
+  },
+  {
+   "peak": "Kolový štít",
+   "route": {
+    "cs": "Zelené pleso → trasa na Jahňací štít → Kolové sedlo → hřeben přes Belasú vežu → vrchol",
+    "sk": "Zelené pleso → trasa na Jahňací štít → Kolové sedlo → hrebeň cez Belasú vežu → vrchol",
+    "pl": "Zielony Staw Kieżmarski → szlak na Jagnięcy → Kołowa Przełęcz → grań przez Modrą Turnię → szczyt"
+   },
+   "grade": {
+    "cs": "I",
+    "sk": "I",
+    "pl": "I"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Kolový_štít"
+  },
+  {
+   "peak": "Veľká Litvorová veža",
+   "route": {
+    "cs": "Poľský hrebeň (značeno) → hřeben Martinky",
+    "sk": "Poľský hrebeň (značené) → hrebeň Martinky",
+    "pl": "Polski Grzebień (szlak) → grań Martina"
+   },
+   "grade": {
+    "cs": "II–III",
+    "sk": "II–III",
+    "pl": "II–III"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Veľká_Litvorová_veža"
+  },
+  {
+   "peak": "Zadný Gerlach",
+   "route": {
+    "cs": "Sliezsky dom → Darmstädterov žľab → Tetmajerovo sedlo → vrchol",
+    "sk": "Sliezsky dom → Darmstädterov žľab → Tetmajerovo sedlo → vrchol",
+    "pl": "Śląski Dom → Żleb Darmstädtera → Przełęcz Tetmajera → szczyt"
+   },
+   "grade": {
+    "cs": "II",
+    "sk": "II",
+    "pl": "II"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Zadný_Gerlach"
+  },
+  {
+   "peak": "Končistá",
+   "route": {
+    "cs": "Batizovské pleso → JV hřeben; nebo Sedlo pod Ostrvou → Tupá → Lúčne sedlo",
+    "sk": "Batizovské pleso → JV hrebeň; alebo Sedlo pod Ostrvou → Tupá → Lúčne sedlo",
+    "pl": "Batyżowiecki Staw → grań SE; lub przełęcz pod Osterwą → Tępa → Łąkowa Przełęcz"
+   },
+   "grade": {
+    "cs": "chodecký terén (<I)",
+    "sk": "chodecký terén (<I)",
+    "pl": "teren chodzony (<I)"
+   },
+   "access": "W",
+   "src": "https://sk.wikipedia.org/wiki/Končistá_(vrch_vo_Vysokých_Tatrách)"
+  },
+  {
+   "peak": "Batizovský štít",
+   "route": {
+    "cs": "Batizovská dolina → Západné Batizovské sedlo?",
+    "sk": "Batizovská dolina → Západné Batizovské sedlo?",
+    "pl": "Dolina Batyżowiecka → Zachodnia Batyżowiecka Przełęcz?"
+   },
+   "grade": {
+    "cs": "III (snazší cesta neexistuje)",
+    "sk": "III (ľahšia cesta neexistuje)",
+    "pl": "III (łatwiejszej drogi brak)"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Batizovský_štít"
+  },
+  {
+   "peak": "Dračí štít",
+   "route": {
+    "cs": "Zlomisková dolina → Dračie sedlo → Vyšné Dračie sedlo?",
+    "sk": "Zlomisková dolina → Dračie sedlo → Vyšné Dračie sedlo?",
+    "pl": "Dolina Złomisk → Smocza Przełęcz → Wyżnia Smocza Przełęcz?"
+   },
+   "grade": {
+    "cs": "II (JV hřebenem II–III)",
+    "sk": "II (JV hrebeňom II–III)",
+    "pl": "II (granią SE II–III)"
+   },
+   "access": "C",
+   "src": "https://sk.wikipedia.org/wiki/Dračí_štít"
+  },
+  {
+   "peak": "Volia veža",
+   "route": {
+    "cs": "Žabia dolina? → Východná Volia štrbina → obejít V hřeben po severní straně",
+    "sk": "Žabia dolina? → Východná Volia štrbina → obísť V hrebeň po severnej strane",
+    "pl": "Dolina Żabia? → Wschodnia Wołowa Szczerbina → obejść grań E stroną północną"
+   },
+   "grade": {
+    "cs": "I",
+    "sk": "I",
+    "pl": "I"
+   },
+   "access": "C+",
+   "src": "https://pl.wikipedia.org/wiki/Wołowa_Turnia"
+  },
+  {
+   "peak": "Mięguszowiecki Szczyt Wielki",
+   "route": {
+    "cs": "Popradské pleso → Hincova dolina → Hincovo sedlo (2323) → traverz na Balkón → vrchol (3–4 h); z polské strany od Morského oka přes Galerii Cubryńskou",
+    "sk": "Popradské pleso → Hincova dolina → Hincovo sedlo (2323) → traverz na Balkón → vrchol (3–4 h); z poľskej strany od Morského oka cez Galériu Cubrynskú",
+    "pl": "Popradzki Staw → Dolina Hińczowa → Hińczowa Przełęcz (2323) → trawers na Balkon → szczyt (3–4 h); od polskiej strony znad Morskiego Oka przez Galerię Cubryńską"
+   },
+   "grade": {
+    "cs": "0+/I ?",
+    "sk": "0+/I ?",
+    "pl": "0+/I ?"
+   },
+   "access": "C",
+   "src": "https://pl.wikipedia.org/wiki/Mięguszowiecki_Szczyt_Wielki"
+  },
+  {
+   "peak": "Mnich",
+   "route": {
+    "cs": "Morskie Oko → Dolina za Mnichem → Mnichowe Plecy → západní stěna „Przez Płytę“",
+    "sk": "Morské oko → Dolina za Mníchom → Mníchove plecia → západná stena „Przez Płytę“",
+    "pl": "Morskie Oko → Dolina za Mnichem → Mnichowe Plecy → ściana zachodnia „Przez Płytę”"
+   },
+   "grade": {
+    "cs": "II–III (tatranská stupnice)",
+    "sk": "II–III (tatranská stupnica)",
+    "pl": "II–III (skala tatrzańska)"
+   },
+   "access": "P",
+   "src": "https://pl.wikipedia.org/wiki/Mnich_(Tatry)"
+  },
+  {
+   "peak": "Hrubý vrch",
+   "minEle": 2300,
+   "route": {
+    "cs": "Od Bystré lávky jižním hřebenem z Furkotu (0+), nebo ze Štrbského sedla východním hřebenem (I); strana Nefcerky je zóna zákazu",
+    "sk": "Od Bystrej lávky južným hrebeňom z Furkotu (0+), alebo zo Štrbského sedla východným hrebeňom (I); strana Nefcerky je zóna zákazu",
+    "pl": "Od Bystrej Ławki granią południową z Furkotu (0+) lub ze Szczyrbskiej Przełęczy granią wschodnią (I); strona Niewcyrki to strefa zakazu"
+   },
+   "grade": {
+    "cs": "0+–I",
+    "sk": "0+–I",
+    "pl": "0+–I"
+   },
+   "access": "C",
+   "src": "https://pl.wikipedia.org/wiki/Hruby_Wierch"
+  },
+  {
+   "peak": "Široká",
+   "route": {
+    "cs": "Bez legální cesty (Javorinská Široká)",
+    "sk": "Bez legálnej cesty (Javorinská Široká)",
+    "pl": "Brak legalnej drogi (Szeroka Jaworzyńska)"
+   },
+   "grade": {
+    "cs": "—",
+    "sk": "—",
+    "pl": "—"
+   },
+   "access": "X",
+   "src": "https://pl.wikipedia.org/wiki/Szeroka_Jaworzyńska"
+  },
+  {
+   "peak": "Ždiarska vidla",
+   "route": {
+    "cs": "Původní chodník zrušen 1978 (Belianske Tatry)",
+    "sk": "Pôvodný chodník zrušený 1978 (Belianske Tatry)",
+    "pl": "Dawny szlak zlikwidowany w 1978 (Tatry Bielskie)"
+   },
+   "grade": {
+    "cs": "—",
+    "sk": "—",
+    "pl": "—"
+   },
+   "access": "X",
+   "src": "https://sk.wikipedia.org/wiki/Ždiarska_vidla"
+  },
+  {
+   "peak": "Havran",
+   "route": {
+    "cs": "Původní chodník zrušen 1978 (Belianske Tatry)",
+    "sk": "Pôvodný chodník zrušený 1978 (Belianske Tatry)",
+    "pl": "Dawny szlak zlikwidowany w 1978 (Tatry Bielskie)"
+   },
+   "grade": {
+    "cs": "—",
+    "sk": "—",
+    "pl": "—"
+   },
+   "access": "X",
+   "src": "https://pl.wikipedia.org/wiki/Hawrań"
+  },
+  {
+   "peak": "Osobitá",
+   "route": {
+    "cs": "V NPR Osobitá, bez chodníku (Západné Tatry jsou celé zónou zákazu lezení)",
+    "sk": "V NPR Osobitá, bez chodníka (Západné Tatry sú celé zónou zákazu lezenia)",
+    "pl": "W rezerwacie Osobitá, bez ścieżki (Tatry Zachodnie to w całości strefa zakazu wspinaczki)"
+   },
+   "grade": {
+    "cs": "—",
+    "sk": "—",
+    "pl": "—"
+   },
+   "access": "X",
+   "src": "https://sk.wikipedia.org/wiki/Osobitá_(vrch)"
+  },
+  {
+   "peak": "Kominiarski Wierch",
+   "route": {
+    "cs": "Chodník uzavřen od roku 1987",
+    "sk": "Chodník uzavretý od roku 1987",
+    "pl": "Szlak zamknięty od 1987 roku"
+   },
+   "grade": {
+    "cs": "—",
+    "sk": "—",
+    "pl": "—"
+   },
+   "access": "X",
+   "src": "https://pl.wikipedia.org/wiki/Kominiarski_Wierch"
+  }
+ ]
+}
