@@ -778,18 +778,18 @@
         }
       }
     },
-    "Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Tatry → Jazyk. Názvy míst jsou vždy slovenské a polské.": {
+    "Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Taternik → Jazyk. Názvy míst jsou vždy slovenské a polské.": {
       "localizations": {
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja jest po czesku, słowacku i polsku. Język pochodzi z ustawień iPhone’a; tylko dla tej aplikacji zmienisz go w Ustawienia → Tatry → Język. Nazwy miejsc są zawsze słowackie i polskie."
+            "value": "Aplikacja jest po czesku, słowacku i polsku. Język pochodzi z ustawień iPhone’a; tylko dla tej aplikacji zmienisz go w Ustawienia → Taternik → Język. Nazwy miejsc są zawsze słowackie i polskie."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikácia je po česky, slovensky a poľsky. Jazyk sa berie z jazykov iPhonu; len pre túto aplikáciu ho zmeníš v Nastaveniach → Tatry → Jazyk. Názvy miest sú vždy slovenské a poľské."
+            "value": "Aplikácia je po česky, slovensky a poľsky. Jazyk sa berie z jazykov iPhonu; len pre túto aplikáciu ho zmeníš v Nastaveniach → Taternik → Jazyk. Názvy miest sú vždy slovenské a poľské."
           }
         }
       }
@@ -3667,18 +3667,18 @@
         }
       }
     },
-    "Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Tatry.": {
+    "Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Taternik.": {
       "localizations": {
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lokalizacja jest wyłączona. Włącz ją w Ustawienia → Prywatność → Usługi lokalizacji → Tatry."
+            "value": "Lokalizacja jest wyłączona. Włącz ją w Ustawienia → Prywatność → Usługi lokalizacji → Taternik."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poloha nie je povolená. Zapni ju v Nastaveniach → Súkromie → Polohové služby → Tatry."
+            "value": "Poloha nie je povolená. Zapni ju v Nastaveniach → Súkromie → Polohové služby → Taternik."
           }
         }
       }
@@ -5078,9 +5078,6 @@
         }
       }
     },
-    "Tatry": {
-      "shouldTranslate": false
-    },
     "Telefony ověřeny na webech chat (%@). Otevírací doba se mění – před cestou si ji ověř.": {
       "localizations": {
         "pl": {
@@ -5513,18 +5510,18 @@
         }
       }
     },
-    "Upozornění jsou pro Tatry vypnutá v Nastavení iPhonu.": {
+    "Upozornění jsou pro Taternik vypnutá v Nastavení iPhonu.": {
       "localizations": {
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Powiadomienia dla Tatr są wyłączone w Ustawieniach iPhone’a."
+            "value": "Powiadomienia dla aplikacji Taternik są wyłączone w Ustawieniach iPhone’a."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upozornenia sú pre Tatry vypnuté v Nastaveniach iPhonu."
+            "value": "Upozornenia sú pre Taternik vypnuté v Nastaveniach iPhonu."
           }
         }
       }

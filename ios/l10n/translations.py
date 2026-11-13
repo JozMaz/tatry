@@ -142,9 +142,9 @@ T = {
     "Podklad": ("Podklad", "Podkład"),
     "Podkladová mapa": ("Podkladová mapa", "Mapa podkładowa"),
     "Podrž prst na mapě nebo ťukni na vrchol, sedlo či chatu.": ("Podrž prst na mape alebo ťukni na vrchol, sedlo či chatu.", "Przytrzymaj palec na mapie albo stuknij szczyt, przełęcz lub schronisko."),
-    "Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Tatry.":
-        ("Poloha nie je povolená. Zapni ju v Nastaveniach → Súkromie → Polohové služby → Tatry.",
-         "Lokalizacja jest wyłączona. Włącz ją w Ustawienia → Prywatność → Usługi lokalizacji → Tatry."),
+    "Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Taternik.":
+        ("Poloha nie je povolená. Zapni ju v Nastaveniach → Súkromie → Polohové služby → Taternik.",
+         "Lokalizacja jest wyłączona. Włącz ją w Ustawienia → Prywatność → Usługi lokalizacji → Taternik."),
     "Pomoc": ("Pomoc", "Pomoc"),
     "Poslat": ("Poslať", "Wyślij"),
     "Potok": ("Potok", "Potok"),
@@ -311,9 +311,9 @@ T = {
     "řetězy": ("reťaze", "łańcuchy"),
     "Jazyk aplikace": ("Jazyk aplikácie", "Język aplikacji"),
     "Změnit v Nastavení iPhonu": ("Zmeniť v Nastaveniach iPhonu", "Zmień w Ustawieniach iPhone’a"),
-    "Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Tatry → Jazyk. Názvy míst jsou vždy slovenské a polské.":
-        ("Aplikácia je po česky, slovensky a poľsky. Jazyk sa berie z jazykov iPhonu; len pre túto aplikáciu ho zmeníš v Nastaveniach → Tatry → Jazyk. Názvy miest sú vždy slovenské a poľské.",
-         "Aplikacja jest po czesku, słowacku i polsku. Język pochodzi z ustawień iPhone’a; tylko dla tej aplikacji zmienisz go w Ustawienia → Tatry → Język. Nazwy miejsc są zawsze słowackie i polskie."),
+    "Appka je česky, slovensky a polsky. Jazyk se bere z jazyků iPhonu; jen pro tuto appku ho změníš v Nastavení → Taternik → Jazyk. Názvy míst jsou vždy slovenské a polské.":
+        ("Aplikácia je po česky, slovensky a poľsky. Jazyk sa berie z jazykov iPhonu; len pre túto aplikáciu ho zmeníš v Nastaveniach → Taternik → Jazyk. Názvy miest sú vždy slovenské a poľské.",
+         "Aplikacja jest po czesku, słowacku i polsku. Język pochodzi z ustawień iPhone’a; tylko dla tej aplikacji zmienisz go w Ustawienia → Taternik → Język. Nazwy miejsc są zawsze słowackie i polskie."),
     "kramle": ("kramle", "klamry"),
     "žebřík": ("rebrík", "drabinka"),
     "Uzavřeno (TPN) bez udání důvodu": ("Uzavreté (TPN) bez udania dôvodu", "Zamknięte (TPN) bez podania przyczyny"),
@@ -505,7 +505,7 @@ T = {
     'Poslat zkušební upozornění': ('Poslať skúšobné upozornenie', 'Wyślij powiadomienie testowe'),
     'Server zatím upozornění neposílá.': ('Server zatiaľ upozornenia neposiela.', 'Serwer jeszcze nie wysyła powiadomień.'),
     'Upozornění chodí jen přes den, od 7 do 22 hodin. Účet k nim nepotřebuješ – server zná jen adresu tohoto iPhonu pro upozornění a to, co máš zapnuté.': ('Upozornenia chodia len cez deň, od 7 do 22 hodín. Účet na ne nepotrebuješ – server pozná len adresu tohto iPhonu pre upozornenia a to, čo máš zapnuté.', 'Powiadomienia przychodzą tylko w dzień, od 7 do 22. Nie potrzebujesz do nich konta – serwer zna tylko adres tego iPhone’a do powiadomień i to, co masz włączone.'),
-    'Upozornění jsou pro Tatry vypnutá v Nastavení iPhonu.': ('Upozornenia sú pre Tatry vypnuté v Nastaveniach iPhonu.', 'Powiadomienia dla Tatr są wyłączone w Ustawieniach iPhone’a.'),
+    'Upozornění jsou pro Taternik vypnutá v Nastavení iPhonu.': ('Upozornenia sú pre Taternik vypnuté v Nastaveniach iPhonu.', 'Powiadomienia dla aplikacji Taternik są wyłączone w Ustawieniach iPhone’a.'),
     'Upozornění se nepodařilo doručit. Zkus to za chvíli znovu.': ('Upozornenie sa nepodarilo doručiť. Skús to o chvíľu znova.', 'Nie udało się dostarczyć powiadomienia. Spróbuj za chwilę ponownie.'),
     'Večer předtím, než uzávěra začne, a ráno, když skončí.': ('Večer predtým, ako uzávera začne, a ráno, keď skončí.', 'Wieczorem przed rozpoczęciem zamknięcia i rano, gdy się skończy.'),
     'Vypnuto': ('Vypnuté', 'Wyłączone'),

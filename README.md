@@ -1,4 +1,6 @@
-# Tatry
+# Taternik
+
+Appka se jmenuje **Taternik** (od 13. 11. 2026). Interní označení projektu zůstávají `tatry` (bundle id `app.tatry.Tatry`, složka `ios/Tatry`, repozitář) – jejich změna by rozbila podepisování a přihlášení přes Apple a Google.
 
 iOS appka (SwiftUI + MapLibre) pro Vysoké a Belianske Tatry (SK i PL). Ukazuje všechny cestičky a vrcholy, které se podařilo dohledat, a vede si deník prošlých vrcholů, cestiček a výletů.
 

@@ -315,7 +315,7 @@ struct PositionView: View {
             }
             .padding(.vertical, 6)
         } else if location.denied {
-            Label("Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Tatry.", systemImage: "location.slash")
+            Label("Poloha není povolená. Zapni ji v Nastavení → Soukromí → Polohové služby → Taternik.", systemImage: "location.slash")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
         } else {

@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>cs</string>
 	<key>CFBundleDisplayName</key>
-	<string>Tatry</string>
+	<string>Taternik</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -53,7 +53,7 @@
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Jen při vývoji – appka se spojí se serverem na tvém počítači.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Poloha se zobrazí na mapě, abys viděl, kde v Tatrách jsi.</string>
+	<string>Poloha se ukáže na mapě, ať víš, kde v Tatrách jsi.</string>
 	<key>TatryAPIURL</key>
 	<string>$(TATRY_API_URL)</string>
 	<key>TatryGoogleClientID</key>
