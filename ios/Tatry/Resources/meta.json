@@ -1,0 +1,122 @@
+{
+ "version": "2026-11-12",
+ "bbox": [
+  49.09,
+  19.55,
+  49.32,
+  20.35
+ ],
+ "segments": 22691,
+ "km": 4697.1,
+ "kindKm": {
+  "marked": 856.8,
+  "track": 1220.7,
+  "unmarked": 1437.8,
+  "restricted": 631.8,
+  "road": 0.1,
+  "via_ferrata": 0.3,
+  "street": 340.5,
+  "abandoned": 209.2
+ },
+ "pois": {
+  "peak": 1090,
+  "saddle": 817,
+  "lake": 239,
+  "hut": 86,
+  "viewpoint": 48,
+  "waterfall": 73,
+  "cave": 352,
+  "cablecar": 18,
+  "station": 23,
+  "guidepost": 473,
+  "spring": 1067,
+  "rescue": 6,
+  "valley": 322,
+  "gully": 254,
+  "ridge": 145,
+  "meadow": 301,
+  "rock": 266,
+  "stream": 189,
+  "slope": 335
+ },
+ "sources": [
+  {
+   "name": "OpenStreetMap",
+   "license": "ODbL 1.0",
+   "attribution": "© OpenStreetMap contributors"
+  },
+  {
+   "name": "ZBGIS – Geografické názvy (GKÚ Bratislava)",
+   "license": "CC BY 4.0",
+   "attribution": "© GKÚ Bratislava, ZBGIS"
+  },
+  {
+   "name": "PRNG – Państwowy Rejestr Nazw Geograficznych (GUGiK)",
+   "license": {
+    "cs": "otevřená data",
+    "sk": "otvorené dáta",
+    "pl": "dane otwarte"
+   },
+   "attribution": "© GUGiK"
+  },
+  {
+   "name": "Wikidata",
+   "license": "CC0",
+   "attribution": "Wikidata"
+  },
+  {
+   "name": {
+    "cs": "ZBGIS – chodníky (GKÚ Bratislava)",
+    "sk": "ZBGIS – chodníky (GKÚ Bratislava)",
+    "pl": "ZBGIS – ścieżki (GKÚ Bratysława)"
+   },
+   "license": "CC BY 4.0",
+   "attribution": "© GKÚ Bratislava, ZBGIS"
+  },
+  {
+   "name": "BDOT10k – ścieżki (GUGiK)",
+   "license": {
+    "cs": "otevřená data, bez omezení",
+    "sk": "otvorené dáta, bez obmedzení",
+    "pl": "dane otwarte, bez ograniczeń"
+   },
+   "attribution": "© GUGiK"
+  },
+  {
+   "name": "TPN – taternickie dojścia do jaskiń, drogi hawiarskie",
+   "license": {
+    "cs": "Zarządzenie TPN 37/2022 – se zdrojem",
+    "sk": "Zarządzenie TPN 37/2022 – so zdrojom",
+    "pl": "Zarządzenie TPN 37/2022 – z podaniem źródła"
+   },
+   "attribution": "Źródło: Tatrzański Park Narodowy"
+  },
+  {
+   "name": {
+    "cs": "Správa TANAP – značené chodníky (ověření barev a uzávěr)",
+    "sk": "Správa TANAP – značené chodníky (overenie farieb a uzáver)",
+    "pl": "Zarząd TANAP – szlaki znakowane (weryfikacja kolorów i zamknięć)"
+   },
+   "license": {
+    "cs": "veřejná mapová služba",
+    "sk": "verejná mapová služba",
+    "pl": "publiczny serwis mapowy"
+   },
+   "attribution": "© Správa TANAP / ŠOP SR"
+  },
+  {
+   "name": "Tatrzański Park Narodowy – szlaki, ułatwienia, zamknięcia (stav 2026-11-12)",
+   "license": {
+    "cs": "Zarządzenie TPN 37/2022 – se zdrojem",
+    "sk": "Zarządzenie TPN 37/2022 – so zdrojom",
+    "pl": "Zarządzenie TPN 37/2022 – z podaniem źródła"
+   },
+   "attribution": "Źródło: Tatrzański Park Narodowy"
+  },
+  {
+   "name": "Terrain Tiles (AWS Open Data, Mapzen)",
+   "license": "open",
+   "attribution": "Mapzen, SRTM, EU-DEM, …"
+  }
+ ]
+}

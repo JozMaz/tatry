@@ -1,0 +1,108 @@
+name: Tatry
+options:
+  bundleIdPrefix: app.tatry
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: cs
+packages:
+  MapLibre:
+    url: https://github.com/maplibre/maplibre-gl-native-distribution
+    from: 6.31.0
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    DEVELOPMENT_TEAM: N55SYW5XMC
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Tatry:
+    type: application
+    platform: iOS
+    sources:
+      - path: Tatry
+        excludes:
+          - "Resources/relief/**"
+          - "Resources/terrain/**"
+          - "Resources/glyphs/**"
+      - path: Tatry/Resources/relief
+        type: folder
+        buildPhase: resources
+      - path: Tatry/Resources/terrain
+        type: folder
+        buildPhase: resources
+      - path: Tatry/Resources/glyphs
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: MapLibre
+    configFiles:
+      Debug: Config/Tatry.xcconfig
+      Release: Config/Tatry.xcconfig
+    entitlements:
+      path: Tatry/Tatry.entitlements
+      properties:
+        com.apple.developer.applesignin: [Default]
+    info:
+      path: Tatry/Info.plist
+      properties:
+        CFBundleDisplayName: Tatry
+        CFBundleDevelopmentRegion: cs
+        CFBundleLocalizations: [cs, sk, pl]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad:
+          [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSLocationWhenInUseUsageDescription: Poloha se zobrazí na mapě, abys viděl, kde v Tatrách jsi.
+        ITSAppUsesNonExemptEncryption: false
+        # server for accounts and route sync (Config/Tatry.xcconfig, locally Config/Local.xcconfig)
+        TatryAPIURL: $(TATRY_API_URL)
+        TatryGoogleClientID: $(TATRY_GOOGLE_CLIENT_ID)
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSLocalNetworkUsageDescription: Jen při vývoji – appka se spojí se serverem na tvém počítači.
+        LSSupportsOpeningDocumentsInPlace: false
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: GPX
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.topografix.gpx]
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: com.topografix.gpx
+            UTTypeDescription: GPS Exchange Format
+            UTTypeConformsTo: [public.xml]
+            UTTypeTagSpecification:
+              public.filename-extension: [gpx]
+              public.mime-type: [application/gpx+xml]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tatry.Tatry
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+  TatryTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: TatryTests
+    dependencies:
+      - target: Tatry
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.tatry.TatryTests
+schemes:
+  Tatry:
+    build:
+      targets:
+        Tatry: all
+        TatryTests: [test]
+    test:
+      targets:
+        - TatryTests

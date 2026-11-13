@@ -1,0 +1,711 @@
+{
+ "checked": "2026-11-12",
+ "emergency": [
+  {
+   "id": "hzs",
+   "title": {
+    "cs": "Horská záchranná služba",
+    "sk": "Horská záchranná služba",
+    "pl": "Słowackie Pogotowie Górskie (HZS)"
+   },
+   "subtitle": {
+    "cs": "Slovensko",
+    "sk": "Slovensko",
+    "pl": "Słowacja"
+   },
+   "numbers": [
+    {
+     "dial": "18300",
+     "label": "18 300"
+    }
+   ],
+   "note": {
+    "cs": "Pokud se nedovoláš, volej 112. Přes aplikaci HZS jde na 18 300 poslat i SMS chat.",
+    "sk": "Ak sa nedovoláš, volaj 112. Cez aplikáciu HZS sa dá na 18 300 poslať aj SMS chat.",
+    "pl": "Jeśli się nie dodzwonisz, dzwoń na 112. Przez aplikację HZS można na 18 300 wysłać też czat SMS."
+   },
+   "source": "https://hzs.sk/kontakty/"
+  },
+  {
+   "id": "topr",
+   "title": {
+    "cs": "TOPR – horská služba",
+    "sk": "TOPR – horská záchranná služba",
+    "pl": "TOPR – Tatrzańskie Ochotnicze Pogotowie Ratunkowe"
+   },
+   "subtitle": {
+    "cs": "Polsko",
+    "sk": "Poľsko",
+    "pl": "Polska"
+   },
+   "numbers": [
+    {
+     "dial": "985",
+     "label": "985"
+    },
+    {
+     "dial": "+48601100300",
+     "label": "+48 601 100 300"
+    }
+   ],
+   "note": {
+    "cs": "Při slabém signálu volej 112. Číslo +48 601 100 300 jde vytočit z jakéhokoli telefonu.",
+    "sk": "Pri slabom signáli volaj 112. Číslo +48 601 100 300 sa dá vytočiť z akéhokoľvek telefónu.",
+    "pl": "Przy słabym zasięgu dzwoń na 112. Numer +48 601 100 300 można wybrać z każdego telefonu."
+   },
+   "source": "https://topr.pl/"
+  },
+  {
+   "id": "112",
+   "title": {
+    "cs": "Tísňová linka 112",
+    "sk": "Tiesňová linka 112",
+    "pl": "Numer alarmowy 112"
+   },
+   "subtitle": {
+    "cs": "Slovensko i Polsko",
+    "sk": "Slovensko aj Poľsko",
+    "pl": "Słowacja i Polska"
+   },
+   "numbers": [
+    {
+     "dial": "112",
+     "label": "112"
+    }
+   ],
+   "note": {
+    "cs": "Z mobilu funguje i bez SIM karty a při slabém signálu.",
+    "sk": "Z mobilu funguje aj bez SIM karty a pri slabom signáli.",
+    "pl": "Z komórki działa także bez karty SIM i przy słabym zasięgu."
+   },
+   "source": "https://tpn.gov.pl/numery-alarmowe"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Horská záchranná služba (HZS)",
+   "country": "SK",
+   "url": "https://app.hzs.sk",
+   "ios": "https://apps.apple.com/cz/app/horská-záchranná-služba/id1519456092?l=sk",
+   "note": {
+    "cs": "Jedním tlačítkem zavolá HZS (mimo její území 112) a pošle tvou polohu; když hovor nejde, umí SMS chat.",
+    "sk": "Jedným tlačidlom zavolá HZS (mimo jej územia 112) a pošle tvoju polohu; keď hovor nejde, vie SMS chat.",
+    "pl": "Jednym przyciskiem dzwoni do HZS (poza jej terenem na 112) i wysyła twoją pozycję; gdy połączenie nie działa, ma czat SMS."
+   },
+   "source": "https://www.hzs.sk"
+  },
+  {
+   "name": "Ratunek",
+   "country": "PL",
+   "url": "https://www.ratunek.eu",
+   "ios": "https://apps.apple.com/pl/app/ratunek/id1147162181?l=pl",
+   "note": {
+    "cs": "Zavolá TOPR a zároveň pošle tvou GPS polohu. Doporučuje ji TPN.",
+    "sk": "Zavolá TOPR a zároveň pošle tvoju GPS polohu. Odporúča ju TPN.",
+    "pl": "Wzywa TOPR i jednocześnie wysyła twoją pozycję GPS. Polecana przez TPN."
+   },
+   "source": "https://tpn.gov.pl/numery-alarmowe"
+  }
+ ],
+ "huts": [
+  {
+   "name": "Chata pod Rysmi",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421911765069",
+     "label": "+421 911 765 069 (8–18 h)"
+    }
+   ],
+   "website": "https://chatapodrysmi.kst.sk/",
+   "source": "https://chatapodrysmi.kst.sk/contact/",
+   "note": {
+    "cs": "Otevřeno jen 1. 6. – 31. 10. Telefon 8–18 h, rezervace e-mailem.",
+    "sk": "Otvorené len 1. 6. – 31. 10. Telefón 8–18 h, rezervácie e-mailom.",
+    "pl": "Czynne tylko 1.06–31.10. Telefon 8–18, rezerwacje e-mailem."
+   },
+   "lat": 49.17458,
+   "lon": 20.08719
+  },
+  {
+   "name": "Téryho chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421948536729",
+     "label": "+421 948 536 729 – provoz chaty"
+    },
+    {
+     "dial": "+421911678600",
+     "label": "+421 911 678 600 – rezervace"
+    }
+   ],
+   "website": "https://www.teryhochata.sk/",
+   "source": "https://www.teryhochata.sk/kontakt",
+   "note": {
+    "cs": "Celoročně. Rezervace raději e-mailem; první číslo je provoz chaty, ne rezervace.",
+    "sk": "Celoročne. Rezervácie radšej e-mailom; prvé číslo je prevádzka chaty, nie rezervácie.",
+    "pl": "Całoroczne. Rezerwacje najlepiej e-mailem; pierwszy numer to obsługa schroniska, nie rezerwacje."
+   },
+   "lat": 49.19022,
+   "lon": 20.19897
+  },
+  {
+   "name": "Zbojnícka chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421903638000",
+     "label": "0903 638 000 – jen v nezbytných případech"
+    }
+   ],
+   "website": "https://zbojnickachata.sk/",
+   "source": "https://zbojnickachata.sk/kontakt/",
+   "note": {
+    "cs": "Celoročně. Telefon jen v nezbytných případech, rezervace e-mailem.",
+    "sk": "Celoročne. Telefón len v nevyhnutných prípadoch, rezervácie e-mailom.",
+    "pl": "Całoroczne. Telefon tylko w koniecznych sprawach, rezerwacje e-mailem."
+   },
+   "lat": 49.17663,
+   "lon": 20.1676
+  },
+  {
+   "name": "Chata pod Soliskom",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421917655446",
+     "label": "+421 917 655 446 – recepce"
+    },
+    {
+     "dial": "+421910719193",
+     "label": "+421 910 719 193 – rezervace (Pekyho)"
+    }
+   ],
+   "website": "https://chatasolisko.pekyho.sk/",
+   "source": "https://chatasolisko.pekyho.sk/",
+   "note": {
+    "cs": "Recepce 6–22 h. Druhé číslo je společná rezervace skupiny Pekyho.",
+    "sk": "Recepcia 6–22 h. Druhé číslo je spoločná rezervácia skupiny Pekyho.",
+    "pl": "Recepcja 6–22. Drugi numer to wspólne rezerwacje grupy Pekyho."
+   },
+   "lat": 49.14414,
+   "lon": 20.04098
+  },
+  {
+   "name": "Skalnatá chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421910739172",
+     "label": "+421 910 739 172 – SMS"
+    }
+   ],
+   "website": "https://www.skalnatachata.sk/",
+   "source": "https://www.skalnatachata.sk/sk/kontakt",
+   "note": {
+    "cs": "Na webu chaty je číslo uvedené pro SMS.",
+    "sk": "Na webe chaty je číslo uvedené pre SMS.",
+    "pl": "Na stronie schroniska numer podano do SMS."
+   },
+   "lat": 49.18624,
+   "lon": 20.23355
+  },
+  {
+   "name": "Chata pri Zelenom plese",
+   "aliases": [
+    "Brnčalova chata"
+   ],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421901767420",
+     "label": "+421 901 767 420"
+    }
+   ],
+   "website": "https://chataprizelenomplese.sk/",
+   "source": "https://chataprizelenomplese.sk/",
+   "note": {
+    "cs": "Celoročně. Rezervace e-mailem.",
+    "sk": "Celoročne. Rezervácie e-mailom.",
+    "pl": "Całoroczne. Rezerwacje e-mailem."
+   },
+   "lat": 49.21021,
+   "lon": 20.22142
+  },
+  {
+   "name": "Horský hotel Popradské pleso",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421908761403",
+     "label": "+421 908 761 403 – recepce"
+    },
+    {
+     "dial": "+421910719193",
+     "label": "+421 910 719 193 – rezervace"
+    }
+   ],
+   "website": "https://popradskepleso.pekyho.sk/",
+   "source": "https://popradskepleso.pekyho.sk/",
+   "note": {
+    "cs": "Recepce 6–22 h.",
+    "sk": "Recepcia 6–22 h.",
+    "pl": "Recepcja 6–22."
+   },
+   "lat": 49.15501,
+   "lon": 20.07991
+  },
+  {
+   "name": "Majláthova chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421910948160",
+     "label": "+421 910 948 160 – podle provozovatele"
+    },
+    {
+     "dial": "+421908761403",
+     "label": "+421 908 761 403 – podle webu chaty"
+    },
+    {
+     "dial": "+421910719193",
+     "label": "+421 910 719 193 – rezervace"
+    }
+   ],
+   "website": "https://majlathovachata.pekyho.sk/",
+   "source": "https://majlathovachata.pekyho.sk/kontakt/",
+   "note": {
+    "cs": "Provozovatel (Pekyho) uvádí první číslo, web chaty druhé (recepce hotelu Popradské pleso). Stojí u Popradského plesa vedle hotelu.",
+    "sk": "Prevádzkovateľ (Pekyho) uvádza prvé číslo, web chaty druhé (recepcia hotela Popradské pleso). Stojí pri Popradskom plese vedľa hotela.",
+    "pl": "Operator (Pekyho) podaje pierwszy numer, strona schroniska drugi (recepcja hotelu Popradské pleso). Stoi nad Popradzkim Stawem obok hotelu."
+   },
+   "lat": 49.15501,
+   "lon": 20.07991
+  },
+  {
+   "name": "Zamkovského chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421902266115",
+     "label": "+421 902 266 115 – chata"
+    },
+    {
+     "dial": "+421902230888",
+     "label": "+421 902 230 888 – chatárka (mobil)"
+    },
+    {
+     "dial": "+421905554471",
+     "label": "+421 905 554 471 – rezervace ubytování"
+    }
+   ],
+   "website": "https://zamka.sk/",
+   "source": "https://zamka.sk/kontakt/",
+   "note": {
+    "cs": "",
+    "sk": "",
+    "pl": ""
+   },
+   "lat": 49.17399,
+   "lon": 20.21972
+  },
+  {
+   "name": "Bilíkova chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421949579777",
+     "label": "+421 949 579 777"
+    }
+   ],
+   "website": "https://www.bilikovachata.sk/",
+   "source": "https://bilikovachata.sk/kontakt",
+   "note": {
+    "cs": "",
+    "sk": "",
+    "pl": ""
+   },
+   "lat": 49.16005,
+   "lon": 20.22436
+  },
+  {
+   "name": "Plesnivec",
+   "aliases": [
+    "Chata Plesnivec"
+   ],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421905256722",
+     "label": "+421 905 256 722"
+    }
+   ],
+   "website": "https://www.chataplesnivec.sk/",
+   "source": "https://www.chataplesnivec.sk/",
+   "note": {
+    "cs": "V zimní sezóně otevřeno jen o víkendech a svátcích. Rezervace e-mailem.",
+    "sk": "V zimnej sezóne otvorené len cez víkendy a sviatky. Rezervácie e-mailom.",
+    "pl": "W sezonie zimowym czynne tylko w weekendy i święta. Rezerwacje e-mailem."
+   },
+   "lat": 49.1375,
+   "lon": 19.89642
+  },
+  {
+   "name": "Sliezsky dom",
+   "aliases": [
+    "Horský hotel Sliezsky dom"
+   ],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421911882879",
+     "label": "+421 911 882 879 – recepce"
+    },
+    {
+     "dial": "+421918988309",
+     "label": "+421 918 988 309"
+    },
+    {
+     "dial": "+421917161941",
+     "label": "+421 917 161 941 – restaurace"
+    }
+   ],
+   "website": "https://www.sliezskydom.sk/",
+   "source": "https://www.sliezskydom.sk/sk/kontakt",
+   "note": {
+    "cs": "Celoročně (horský hotel u Velického plesa).",
+    "sk": "Celoročne (horský hotel pri Velickom plese).",
+    "pl": "Całoroczny (hotel górski nad Wielickim Stawem)."
+   },
+   "lat": 49.15609,
+   "lon": 20.1572
+  },
+  {
+   "name": "Horská ubytovňa Hrebienok",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421904416205",
+     "label": "+421 904 416 205 – recepce"
+    },
+    {
+     "dial": "+421442000920",
+     "label": "+421 44 2000 920 – rezervace (TMR)"
+    }
+   ],
+   "website": "https://www.tmrhotels.com/Horska-ubytovna-Hrebienok/en/hotel-info/",
+   "source": "https://www.tmrhotels.com/Horska-ubytovna-Hrebienok/en/hotel-info/",
+   "note": {
+    "cs": "U horní stanice lanovky na Hrebienok (TMR).",
+    "sk": "Pri hornej stanici lanovky na Hrebienok (TMR).",
+    "pl": "Przy górnej stacji kolejki na Hrebienok (TMR)."
+   },
+   "lat": 49.15896,
+   "lon": 20.22414
+  },
+  {
+   "name": "Ťatliakova chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421905973201",
+     "label": "+421 905 973 201"
+    }
+   ],
+   "website": "https://www.tatliacka.sk/",
+   "source": "https://www.tatliacka.sk/",
+   "note": {
+    "cs": "V zimě zavřeno. Stejné číslo jako Chata Zverovka.",
+    "sk": "V zime zatvorené. Rovnaké číslo ako Chata Zverovka.",
+    "pl": "Zimą zamknięte. Ten sam numer co Chata Zverovka."
+   },
+   "lat": 49.21371,
+   "lon": 19.74743
+  },
+  {
+   "name": "Chata Pod Náružím - Červenec",
+   "aliases": [
+    "Chata Červenec"
+   ],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421910125756",
+     "label": "+421 910 125 756 – rezervace (14–20 h)"
+    }
+   ],
+   "website": "https://www.chatacervenec.sk/",
+   "source": "https://www.chatacervenec.sk/",
+   "note": {
+    "cs": "Otevřeno jen o víkendech. Telefon 14–20 h.",
+    "sk": "Otvorené len cez víkendy. Telefón 14–20 h.",
+    "pl": "Czynne tylko w weekendy. Telefon 14–20."
+   },
+   "lat": 49.18347,
+   "lon": 19.64035
+  },
+  {
+   "name": "Žiarska chata",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421445591525",
+     "label": "+421 44 559 1525"
+    }
+   ],
+   "website": "https://ziarskachata.eu/",
+   "source": "https://ziarskachata.eu/kontakt/",
+   "note": {
+    "cs": "Celoročně. Při velkém lavinovém nebezpečí bývá dočasně zavřeno.",
+    "sk": "Celoročne. Pri veľkom lavínovom nebezpečenstve býva dočasne zatvorené.",
+    "pl": "Całoroczne. Przy dużym zagrożeniu lawinowym bywa czasowo zamknięte."
+   },
+   "lat": 49.1816,
+   "lon": 19.72006
+  },
+  {
+   "name": "Chata Zverovka",
+   "aliases": [],
+   "country": "SK",
+   "phones": [
+    {
+     "dial": "+421905973201",
+     "label": "+421 905 973 201"
+    }
+   ],
+   "website": "https://www.chatazverovka.sk/",
+   "source": "https://www.chatazverovka.sk/sk/kontakt/",
+   "note": {
+    "cs": "Celoročně, restaurace 7–22 h.",
+    "sk": "Celoročne, reštaurácia 7–22 h.",
+    "pl": "Całoroczne, restauracja 7–22."
+   },
+   "lat": 49.24847,
+   "lon": 19.71067
+  },
+  {
+   "name": "Schronisko PTTK Morskie Oko",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182077609",
+     "label": "+48 18 20 77 609"
+    },
+    {
+     "dial": "+48602260757",
+     "label": "+48 602 260 757"
+    }
+   ],
+   "website": "https://schroniskomorskieoko.pl/pl",
+   "source": "https://schroniskomorskieoko.pl/pl/kontakt",
+   "note": {
+    "cs": "Celoročně, telefon 9–21 h.",
+    "sk": "Celoročne, telefón 9–21 h.",
+    "pl": "Całoroczne, telefon 9–21."
+   },
+   "lat": 49.20143,
+   "lon": 20.07126
+  },
+  {
+   "name": "Stare Schronisko PTTK Morskie Oko",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182077609",
+     "label": "+48 18 20 77 609"
+    },
+    {
+     "dial": "+48602260757",
+     "label": "+48 602 260 757"
+    }
+   ],
+   "website": "https://schroniskomorskieoko.pl/pl",
+   "source": "https://schroniskomorskieoko.pl/pl/oferta",
+   "note": {
+    "cs": "Součást areálu Morskie Oko – stejná čísla.",
+    "sk": "Súčasť areálu Morské oko – rovnaké čísla.",
+    "pl": "Część kompleksu Morskie Oko – te same numery."
+   },
+   "lat": 49.20205,
+   "lon": 20.0708
+  },
+  {
+   "name": "Schronisko PTTK w Dolinie Pięciu Stawów Polskich",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48781055555",
+     "label": "+48 781 055 555 (11–17 h)"
+    }
+   ],
+   "website": "https://piecstawow.pl/",
+   "source": "https://piecstawow.pl/kontakt/",
+   "note": {
+    "cs": "Telefon jen 11–17 h, rezervace online.",
+    "sk": "Telefón len 11–17 h, rezervácie online.",
+    "pl": "Telefon tylko 11–17, rezerwacje online."
+   },
+   "lat": 49.21364,
+   "lon": 20.04874
+  },
+  {
+   "name": "Murowaniec",
+   "aliases": [
+    "Murowaniec (Schronisko PTTK Murowaniec na Hali Gąsienicowej)"
+   ],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48539537910",
+     "label": "+48 539 537 910 – ubytování (11–17 h)"
+    }
+   ],
+   "website": "https://murowaniec.com/",
+   "source": "https://murowaniec.com/kontakt/",
+   "note": {
+    "cs": "Ubytování, telefon 11–17 h.",
+    "sk": "Ubytovanie, telefón 11–17 h.",
+    "pl": "Noclegi, telefon 11–17."
+   },
+   "lat": 49.24342,
+   "lon": 20.00716
+  },
+  {
+   "name": "Schronisko PTTK Hala Kondratowa",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182019114",
+     "label": "+48 18 20 19 114"
+    }
+   ],
+   "website": "http://www.halakondratowa.pl/",
+   "source": "https://archiwum.tpn.pl/pl/pdf/1561",
+   "note": {
+    "cs": "Po přestavbě znovu otevřeno v červnu 2025. Číslo z oficiálního seznamu TPN – ověřte.",
+    "sk": "Po prestavbe znovu otvorené v júni 2025. Číslo z oficiálneho zoznamu TPN – overte.",
+    "pl": "Po przebudowie ponownie otwarte w czerwcu 2025. Numer z oficjalnego wykazu TPN – sprawdź."
+   },
+   "lat": 49.24988,
+   "lon": 19.95168
+  },
+  {
+   "name": "Schronisko PTTK na Hali Ornak",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182070520",
+     "label": "+48 18 20 705 20 – pevná linka"
+    },
+    {
+     "dial": "+48695530813",
+     "label": "+48 695 530 813 – mobil"
+    }
+   ],
+   "website": "https://schronisko-ornak.pl/",
+   "source": "https://schronisko-ornak.pl/kontakt/",
+   "note": {
+    "cs": "",
+    "sk": "",
+    "pl": ""
+   },
+   "lat": 49.22918,
+   "lon": 19.85871
+  },
+  {
+   "name": "Schronisko PTTK na Polanie Chochołowskiej",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182070510",
+     "label": "+48 18 20 705 10 (8–20 h)"
+    },
+    {
+     "dial": "+48660144510",
+     "label": "+48 660 144 510 (8–20 h)"
+    }
+   ],
+   "website": "http://chocholowska.com/",
+   "source": "http://chocholowska.com/#kontakt",
+   "note": {
+    "cs": "Telefon 8–20 h.",
+    "sk": "Telefón 8–20 h.",
+    "pl": "Telefon 8–20."
+   },
+   "lat": 49.23635,
+   "lon": 19.78776
+  },
+  {
+   "name": "Schronisko PTTK w Dolinie Roztoki",
+   "aliases": [],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48609001760",
+     "label": "+48 609 001 760"
+    },
+    {
+     "dial": "+48600443733",
+     "label": "+48 600 443 733"
+    }
+   ],
+   "website": "https://schroniskoroztoka.pl/",
+   "source": "https://schroniskoroztoka.pl/",
+   "note": {
+    "cs": "",
+    "sk": "",
+    "pl": ""
+   },
+   "lat": 49.23372,
+   "lon": 20.09568
+  },
+  {
+   "name": "Hotel Górski PTTK Kalatówki",
+   "aliases": [
+    "Schronisko na Hali Kalatówki",
+    "Hotel Górski Kalatówki",
+    "Schronisko PTTK na Hali Kalatówki",
+    "Kalatówki"
+   ],
+   "country": "PL",
+   "phones": [
+    {
+     "dial": "+48182063644",
+     "label": "+48 18 206 36 44 – recepce"
+    },
+    {
+     "dial": "+48608326030",
+     "label": "+48 608 326 030 – recepce (mobil)"
+    }
+   ],
+   "website": "https://www.kalatowki.pl/",
+   "source": "https://kalatowki.pl/kontakt.html",
+   "note": {
+    "cs": "",
+    "sk": "",
+    "pl": ""
+   },
+   "lat": 49.25969,
+   "lon": 19.96685
+  }
+ ]
+}

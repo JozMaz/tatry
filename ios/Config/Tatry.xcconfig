@@ -1,0 +1,11 @@
+// Server of the app (accounts, backup and sync of routes) – backend/ in this repository.
+// The URL of the deployed Worker; empty = accounts are off in the app.
+// ("/$()/" because "//" starts a comment in .xcconfig files)
+TATRY_API_URL =
+
+// Google Cloud → APIs & Services → Credentials → OAuth client ID (type iOS, bundle id app.tatry.Tatry),
+// e.g. 1234567890-abcdefg.apps.googleusercontent.com
+TATRY_GOOGLE_CLIENT_ID =
+
+// Local overrides (not committed), e.g. the dev server on your Mac – see Local.xcconfig.example
+#include? "Local.xcconfig"
