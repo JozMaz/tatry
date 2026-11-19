@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* All colours of the site, by name. Components use only the names (bg-page, text-muted, bg-brand …),
+   never hex values. Same palette as the app's e-mails (backend/src/mail.ts). */
+:root {
+  --page: #ecefec;
+  --card: #ffffff;
+  --ink: #1c2420;
+  --muted: #5d6964;
+  --line: #e1e6e3;
+  --brand: #1f5e4a;
+  --on-brand: #ffffff;
+  --link: #1f5e4a;
+  --sos: #fbefec;
+  --sos-line: #c4472f;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #0f1412;
+    --card: #181f1c;
+    --ink: #e6ebe8;
+    --muted: #9fa9a4;
+    --line: #2a3430;
+    --link: #86cdb1;
+    --sos: #2b1a16;
+    --sos-line: #e0735c;
+  }
+}
+
+:root[data-theme="dark"] {
+  --page: #0f1412;
+  --card: #181f1c;
+  --ink: #e6ebe8;
+  --muted: #9fa9a4;
+  --line: #2a3430;
+  --link: #86cdb1;
+  --sos: #2b1a16;
+  --sos-line: #e0735c;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-link: var(--link);
+  --color-sos: var(--sos);
+  --color-sos-line: var(--sos-line);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --radius-card: 18px;
+  --radius-icon: 10px;
+  --radius-callout: 8px;
+
+  /* max-w-page: width of the text column */
+  --container-page: 720px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-page font-sans text-ink antialiased;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  a {
+    @apply text-link underline underline-offset-2;
+  }
+}

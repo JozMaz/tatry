@@ -1,10 +1,10 @@
 {
   "$schema": "../backend/node_modules/wrangler/config-schema.json",
-  // the website taternik.app: static pages only (about, privacy policy, terms, support), no code
+  // the website taternik.app: the static export of the Next.js site (out/), no server code
   "name": "taternik-web",
   "compatibility_date": "2026-11-13",
   "assets": {
-    "directory": "./public",
+    "directory": "./out",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
