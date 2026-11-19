@@ -10,6 +10,7 @@ iOS appka (SwiftUI + MapLibre) pro Vysoké a Belianske Tatry (SK i PL). Ukazuje 
 data-pipeline/   Python: stažení a zpracování dat → ios/Tatry/Resources/*.geojson
 ios/             Xcode projekt (generuje se z project.yml přes XcodeGen)
 backend/         server: účty a záloha tras (Cloudflare Workers + D1, e-maily přes Resend) – viz backend/README.md
+web/             web taternik.app: o appce, ochrana osobních údajů, podmínky, podpora (cs/sk/pl) – viz web/README.md
 ```
 
 ## Data

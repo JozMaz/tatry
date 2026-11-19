@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taternik</title>
+<meta name="description" content="Mapa, trasy a bezpečnosť v Tatrách">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="alternate" hreflang="cs" href="https://taternik.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://taternik.app/sk/">
+<link rel="alternate" hreflang="pl" href="https://taternik.app/pl/">
+<style>
+:root{--bg:#ECEFEC;--card:#FFFFFF;--text:#1C2420;--muted:#5D6964;--line:#E1E6E3;--green:#1F5E4A;--link:#1F5E4A;--warn-bg:#FBEFEC;--warn-line:#C4472F;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1412;--card:#181F1C;--text:#E6EBE8;--muted:#9FA9A4;--line:#2A3430;--green:#1F5E4A;--link:#86CDB1;--warn-bg:#2B1A16;--warn-line:#E0735C}}
+:root[data-theme="dark"]{--bg:#0F1412;--card:#181F1C;--text:#E6EBE8;--muted:#9FA9A4;--line:#2A3430;--green:#1F5E4A;--link:#86CDB1;--warn-bg:#2B1A16;--warn-line:#E0735C}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+header{background:var(--green);border-radius:18px 18px 0 0;color:#fff;overflow:hidden}
+.brand{display:flex;align-items:center;gap:12px;padding:22px 24px 0}
+.brand img{width:44px;height:44px;border-radius:10px;display:block}
+.brand a{color:#fff;text-decoration:none}
+.brand .name{font-size:22px;font-weight:700;line-height:1.2}
+.brand .tag{font-size:14px;opacity:.85}
+.langs{margin-left:auto;font-size:14px;display:flex;gap:10px}
+.langs a{color:#fff;opacity:.75;text-decoration:none}
+.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.skyline{display:block;width:100%;height:auto;margin-top:12px}
+main{background:var(--card);border-radius:0 0 18px 18px;padding:8px 24px 28px}
+h1{font-size:28px;line-height:1.25;margin:20px 0 8px}
+h2{font-size:20px;margin:28px 0 6px}
+h3{font-size:17px;margin:20px 0 4px}
+p,ul{margin:8px 0}
+ul{padding-left:22px}
+li{margin:4px 0}
+a{color:var(--link)}
+a[href^="tel:"]{white-space:nowrap}
+.lead{font-size:18px}
+.meta{color:var(--muted);font-size:14px;margin-top:24px}
+.sos{background:var(--warn-bg);border-left:4px solid var(--warn-line);border-radius:8px;padding:12px 14px;margin:16px 0}
+nav.pages{display:flex;flex-wrap:wrap;gap:8px 18px;margin:24px 0 0;font-size:15px}
+footer{color:var(--muted);font-size:14px;text-align:center;margin-top:20px}
+footer a{color:var(--muted)}
+@media (max-width:520px){.brand{padding:18px 16px 0}.brand .tag{display:none}main{padding:4px 16px 24px}h1{font-size:24px}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <a href="/sk/"><img src="/icon.png" alt=""></a>
+    <div><a href="/sk/"><div class="name">Taternik</div></a><div class="tag">Mapa, trasy a bezpečnosť v Tatrách</div></div>
+    <nav class="langs" aria-label="Language"><a href="/cs/" hreflang="cs" lang="cs" onclick="try{sessionStorage.setItem('lang','cs')}catch(e){}">CS</a> <a href="/sk/" hreflang="sk" lang="sk" aria-current="true" onclick="try{sessionStorage.setItem('lang','sk')}catch(e){}">SK</a> <a href="/pl/" hreflang="pl" lang="pl" onclick="try{sessionStorage.setItem('lang','pl')}catch(e){}">PL</a></nav>
+  </div>
+  <img class="skyline" src="/skyline.png" alt="">
+</header>
+<main>
+<h1>Mapa, trasy a bezpečnosť v Tatrách</h1>
+<div class="sos"><strong>V núdzi volaj 112</strong>, na Slovensku Horskú záchrannú službu <a href="tel:18300">18 300</a>, v Poľsku TOPR <a href="tel:985">985</a> alebo <a href="tel:+48601100300">+48 601 100 300</a>. Cez túto stránku ani e-mail sa pomoc privolať nedá.</div>
+
+<p class="lead">Podrobná mapa celých Tatier, slovenskej aj poľskej strany. Pomôcka na plánovanie túr a orientáciu, nie hra.</p>
+<ul>
+<li>Vlastná mapa s reliéfom a vrstevnicami z LIDARu, značené aj neznačené chodníky, vrcholy, sedlá, plesá a chaty.</li>
+<li>Plánovač trás s dĺžkou, prevýšením a časom chôdze.</li>
+<li>Offline mapy pre miesta bez signálu.</li>
+<li>Lavínové predpovede Strediska lavínovej prevencie HZS a TOPR a zimné uzávery chodníkov.</li>
+<li>Telefóny na záchranárov a horské chaty, overené na oficiálnych stránkach.</li>
+</ul>
+<p>Aplikácia je pre iPhone, po slovensky, česky a poľsky. Účet nie je potrebný. <strong>Čoskoro v App Store.</strong></p>
+
+
+<nav class="pages"><a href="/sk/privacy/">Ochrana osobných údajov</a> <a href="/sk/terms/">Podmienky používania</a> <a href="/sk/support/">Podpora</a></nav>
+</main>
+<footer>© 2026 Taternik · <a href="mailto:podpora@taternik.app">podpora@taternik.app</a></footer>
+</div>
+</body>
+</html>
