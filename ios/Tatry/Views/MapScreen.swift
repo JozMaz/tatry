@@ -17,6 +17,7 @@ struct MapScreen: View {
             selection: model.selection,
             filters: model.filters,
             activeClosures: model.activeClosures,
+            avalanche: model.avalancheOverlay,
             route: model.routeOverlay
         )
     }
@@ -81,12 +82,18 @@ struct MapScreen: View {
                 if model.plan != nil {
                     PlannerPanel(onDetail: { showPlanSheet = true })
                         .transition(.move(edge: .bottom).combined(with: .opacity))
+                } else if model.filters.avalanche {
+                    AvalancheLayerLegend()
                 } else if model.filters.slope {
                     SlopeLegend()
                 }
             }
             .padding(.horizontal, 12)
             .padding(.bottom, 6)
+        }
+        // the avalanche layer follows the switch and every new bulletin
+        .task(id: "\(model.filters.avalanche)|\(model.avalanche.updated?.timeIntervalSince1970 ?? 0)|\(model.data == nil)") {
+            await model.updateAvalancheOverlay()
         }
         .animation(.snappy, value: model.plan != nil)
         .animation(.snappy, value: model.toast)
@@ -164,6 +171,7 @@ struct MapScreen: View {
                     }
                     Section("Terén") {
                         Toggle("Sklon svahů", isOn: $model.filters.slope)
+                        Toggle("Lavinové svahy", isOn: $model.filters.avalanche)
                     }
                     Section("Zobrazit cestičky") {
                         Toggle("Neznačené chodníky", isOn: $model.filters.unmarked)
@@ -171,6 +179,7 @@ struct MapScreen: View {
                         Toggle("Lesní a svážné cesty", isOn: $model.filters.tracks)
                         Toggle("Zaniklé / staré chodníky", isOn: $model.filters.abandoned)
                         Toggle("Horolezecké výstupy", isOn: $model.filters.climbing)
+                        Toggle("Obtížnost T1–T6", isOn: $model.filters.difficulty)
                     }
                 } label: {
                     controlIcon("square.3.layers.3d")
@@ -332,5 +341,36 @@ nonisolated struct Triangle: Shape {
         p.addLine(to: CGPoint(x: r.minX, y: r.maxY))
         p.closeSubpath()
         return p
+    }
+}
+
+/// Legend of the avalanche layer: the levels it shows and what it means.
+struct AvalancheLayerLegend: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        let levels = model.avalancheOverlay.levels.compactMap(DangerLevel.init(rawValue:))
+        let noBulletin = AvalancheProvider.allCases.allSatisfy { model.avalanche.current($0).isEmpty }
+        VStack(alignment: .leading, spacing: 5) {
+            HStack(spacing: 10) {
+                Text("Lavinové svahy").font(.caption.weight(.semibold))
+                ForEach(levels, id: \.self) { l in
+                    HStack(spacing: 4) {
+                        RoundedRectangle(cornerRadius: 3).fill(l.color).frame(width: 14, height: 10)
+                        Text(verbatim: l.numberedTitle).font(.caption2)
+                    }
+                }
+            }
+            Text(noBulletin ? String(localized: "Lavinová předpověď teď neplatí."
+                ) : levels.isEmpty ? String(localized: "Podle předpovědi teď žádný strmý svah s lavinovým problémem."
+                ) : String(localized: "Svahy strmější než 30°, kde podle předpovědi platí lavinový problém (výška a orientace). Sytější = strmější. Jen orientačně – terén vždy posuzuj na místě."))
+                .font(.caption2)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 9)
+        .glassEffect(.regular, in: .rect(cornerRadius: 18))
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }

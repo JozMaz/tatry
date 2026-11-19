@@ -1,7 +1,7 @@
 """Run the whole data pipeline in order (fresh data from every source + all checks).
 
 Usage: .venv/bin/python -I -u update_all.py [--from STEP]
-Steps: osm dem names photos official bdot lidar check demgrid build closures idmap places terrain slope glyphs clip satfetch satbal
+Steps: osm dem names photos official bdot lidar check demgrid build closures idmap places terrain slope eaws avalanche labels areas glyphs clip satfetch satbal
 Log goes to stdout; a step marked critical stops the run when it fails.
 """
 import os
@@ -30,6 +30,10 @@ STEPS = [
     ("places", ["check_places.py"], False),
     ("terrain", ["terrain_detail.py"], True),
     ("slope", ["slope.py"], False),
+    ("eaws", ["fetch_eaws_regions.py", "--refresh"], False),   # avalanche warning regions (EAWS, CC0)
+    ("avalanche", ["avalanche_terrain.py"], False),            # steep terrain × aspect × region for the avalanche layer
+    ("labels", ["terrain_label_lines.py"], False),             # direction to write valley / gully / stream names in
+    ("areas", ["terrain_areas.py"], False),                    # area of each gully (shown when tapped)
     ("glyphs", ["glyphs.py"], False),
     ("clip", ["clip_tiles.py"], False),       # only the Tatras: drop tiles outside the outline
     ("satfetch", ["sat_fetch.py", "14", "--refresh"], False),   # orthophotos PL + SK (z14) for the balance

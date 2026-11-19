@@ -1,6 +1,7 @@
 #if DEBUG
 import SwiftUI
 import UIKit
+import CoreLocation
 
 /// Screens of the screenshot tour: `-demoShots all` (or a comma separated list) – the app opens each
 /// screen in light and dark mode and saves a picture of its window to Documents/shots/<name>.png
@@ -77,7 +78,71 @@ enum DebugShots {
             }
         }
         window?.overrideUserInterfaceStyle = .unspecified
+        if list == "all" || list.contains("layers") { await layers(model) }
+        if list == "all" || list.contains("names") { await names(model) }
         print("SHOTS done")
+    }
+
+    /// the map with the difficulty badges and the avalanche layer (made-up bulletin: 3 above 1800 m, wind slab N–E)
+    static func layers(_ model: AppModel) async {
+        model.filters.difficulty = true
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.1795, longitude: 20.0865)], zoom: 14.3)   // Rysy
+        try? await Task.sleep(for: .seconds(3))
+        snapshot("sac")
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.2185, longitude: 20.0350)], zoom: 14.6)   // Orla Perć
+        try? await Task.sleep(for: .seconds(3))
+        snapshot("sac2")
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.158, longitude: 20.085)], zoom: 13.8)    // Popradské pleso – easy trails
+        try? await Task.sleep(for: .seconds(3))
+        snapshot("sac3")
+
+        model.filters.avalanche = true
+        try? await Task.sleep(for: .seconds(2))
+        func b(_ region: String, _ aspects: [String], from: Int) -> AvalancheBulletin {
+            AvalancheBulletin(id: region, provider: region.hasPrefix("PL") ? .topr : .hzs, regions: [.init(id: region, name: nil)], published: .now,
+                              validFrom: .now.addingTimeInterval(-3600), validTo: .now.addingTimeInterval(3600),
+                              ratings: [.init(level: .considerable, band: .init(lower: .metres(from), upper: nil), period: .allDay),
+                                        .init(level: .moderate, band: .init(lower: nil, upper: .metres(from)), period: .allDay)],
+                              problems: [.init(type: "wind_slab", aspects: aspects, band: .init(lower: .metres(from), upper: nil), size: 2, period: .allDay),
+                                         .init(type: "persistent_weak_layers", aspects: ["N", "NE"], band: .init(lower: .metres(1500), upper: nil), size: 2, period: .allDay)],
+                              highlights: nil, activity: nil, snowpack: nil, advice: nil, tendency: nil, tendencyType: nil)
+        }
+        model.debugAvalancheOverlay(["SK-01": b("SK-01", ["NW", "N", "NE", "E"], from: 1800), "SK-02": b("SK-02", ["NW", "N", "NE", "E"], from: 1800),
+                                     "SK-03": b("SK-03", ["NW", "N", "NE", "E"], from: 1800), "PL-12": b("PL-12", ["N", "NE", "E", "SE"], from: 1600)])
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.195, longitude: 20.06)], zoom: 12.2)
+        try? await Task.sleep(for: .seconds(3.5))
+        snapshot("aval")
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.172, longitude: 20.13)], zoom: 14)
+        try? await Task.sleep(for: .seconds(3.5))
+        snapshot("aval2")
+        model.filters.avalanche = false
+        model.filters.difficulty = false   // the tour turned them on – back to the default
+    }
+
+    /// names of valleys and gullies written along them, and a gully's detail (no distance from a trail)
+    static func names(_ model: AppModel) async {
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.205, longitude: 19.86)], zoom: 12.4)    // Western Tatras valleys
+        try? await Task.sleep(for: .seconds(3))
+        snapshot("names-valleys")
+        model.focus = FocusRequest(coordinates: [.init(latitude: 49.193, longitude: 20.075)], zoom: 14.6)   // gullies above Morskie Oko
+        try? await Task.sleep(for: .seconds(3))
+        snapshot("names-gullies")
+        // a gully shows its area; a valley (no known boundary) only moves the map to its name
+        for name in ["Szeroki Żleb Buczynowy", "Dolina Roztoki"] {
+            if let poi = model.data?.pois.first(where: { $0.name == name && [.valley, .gully].contains($0.type) }) {
+                model.focus(on: poi)
+                try? await Task.sleep(for: .seconds(3))
+                snapshot("area-" + name)
+                model.selection = nil
+                try? await Task.sleep(for: .seconds(0.8))
+            }
+        }
+        if let gully = model.data?.pois.first(where: { $0.type == .gully && $0.trailDistance != nil && ($0.trailDistance ?? 999) < 200 }) {
+            model.focus(on: gully)
+            try? await Task.sleep(for: .seconds(2.5))
+            snapshot("names-gully-detail")
+            model.selection = nil
+        }
     }
 
     private static var window: UIWindow? {

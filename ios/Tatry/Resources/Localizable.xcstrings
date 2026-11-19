@@ -1821,6 +1821,22 @@
         }
       }
     },
+    "Horolezecký výstup – lezení, jen pro zkušené": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droga wspinaczkowa – wspinaczka, tylko dla doświadczonych"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horolezecký výstup – lezenie, len pre skúsených"
+          }
+        }
+      }
+    },
     "Horolezecký výstup%@. Vyžaduje lezecké dovednosti, jištění a v TANAPu/TPN horolezecké oprávnění.": {
       "localizations": {
         "pl": {
@@ -2205,6 +2221,22 @@
         }
       }
     },
+    "Lavinová předpověď teď neplatí.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prognoza lawinowa teraz nie obowiązuje."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínová predpoveď teraz neplatí."
+          }
+        }
+      }
+    },
     "Lavinové nebezpečí": {
       "localizations": {
         "pl": {
@@ -2265,6 +2297,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lavínové predpovede"
+          }
+        }
+      }
+    },
+    "Lavinové svahy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stoki lawinowe"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavínové svahy"
           }
         }
       }
@@ -3155,6 +3203,38 @@
         }
       }
     },
+    "Obtížnost T1–T6": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trudność T1–T6"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtiažnosť T1–T6"
+          }
+        }
+      }
+    },
+    "Obtížnost podle stupnice SAC, kde ji data uvádějí. Cesta bez štítku má obtížnost neznámou – nemusí být lehká.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trudność według skali SAC, gdzie podają ją dane. Ścieżka bez oznaczenia ma nieznaną trudność – nie musi być łatwa."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtiažnosť podľa stupnice SAC, kde ju dáta uvádzajú. Chodník bez štítku má obtiažnosť neznámu – nemusí byť ľahký."
+          }
+        }
+      }
+    },
     "Obě hesla jsou stejná": {
       "localizations": {
         "pl": {
@@ -3551,6 +3631,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Podkladová mapa"
+          }
+        }
+      }
+    },
+    "Podle předpovědi teď žádný strmý svah s lavinovým problémem.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Według prognozy teraz żaden stromy stok nie ma problemu lawinowego."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podľa predpovede teraz žiadny strmý svah s lavínovým problémom."
           }
         }
       }
@@ -4838,6 +4934,22 @@
         }
       }
     },
+    "Strmé svahy nad 30°, kde podle předpovědi platí lavinový problém – ve výšce a orientaci, které předpověď uvádí.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strome stoki powyżej 30°, na których według prognozy występuje problem lawinowy – na wysokości i ekspozycji podanej w prognozie."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strmé svahy nad 30°, kde podľa predpovede platí lavínový problém – vo výške a orientácii, ktoré predpoveď uvádza."
+          }
+        }
+      }
+    },
     "Stupeň platí pro celou oblast, ne pro konkrétní svah. Vydávají ho TOPR a Stredisko lavínovej prevencie HZS, appka ho jen přebírá – před túrou si přečti celou předpověď.": {
       "localizations": {
         "pl": {
@@ -4934,6 +5046,22 @@
         }
       }
     },
+    "Svahy strmější než 30°, kde podle předpovědi platí lavinový problém (výška a orientace). Sytější = strmější. Jen orientačně – terén vždy posuzuj na místě.": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stoki bardziej strome niż 30°, gdzie według prognozy występuje problem lawinowy (wysokość i ekspozycja). Ciemniejsze = bardziej strome. Tylko orientacyjnie – teren zawsze oceniaj na miejscu."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svahy strmšie ako 30°, kde podľa predpovede platí lavínový problém (výška a orientácia). Sýtejšie = strmšie. Len orientačne – terén vždy posudzuj na mieste."
+          }
+        }
+      }
+    },
     "T1 – turistika": {
       "localizations": {
         "pl": {
@@ -4946,6 +5074,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "T1 – turistika"
+          }
+        }
+      }
+    },
+    "T1 – turistika, pohodlná cesta": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T1 – turystyka, wygodna ścieżka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T1 – turistika, pohodlný chodník"
           }
         }
       }
@@ -4966,6 +5110,22 @@
         }
       }
     },
+    "T2 – horská turistika, místy strmě a kamenitě": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T2 – turystyka górska, miejscami stromo i kamieniście"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T2 – horská turistika, miestami strmo a kamenisto"
+          }
+        }
+      }
+    },
     "T3 – náročná horská turistika": {
       "localizations": {
         "pl": {
@@ -4978,6 +5138,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "T3 – náročná horská turistika"
+          }
+        }
+      }
+    },
+    "T3 – náročná horská turistika, místy pomoc rukou": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T3 – trudna turystyka górska, miejscami z pomocą rąk"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T3 – náročná horská turistika, miestami pomoc rukami"
           }
         }
       }
@@ -4998,6 +5174,22 @@
         }
       }
     },
+    "T4 – vysokohorská turistika: exponované úseky, řetězy": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T4 – turystyka wysokogórska: odcinki eksponowane, łańcuchy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T4 – vysokohorská turistika: exponované úseky, reťaze"
+          }
+        }
+      }
+    },
     "T5 – náročná vysokohorská": {
       "localizations": {
         "pl": {
@@ -5014,6 +5206,22 @@
         }
       }
     },
+    "T5 – náročný vysokohorský terén, lehké lezení – jen pro zkušené": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T5 – trudny teren wysokogórski, łatwa wspinaczka – tylko dla doświadczonych"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T5 – náročný vysokohorský terén, ľahké lezenie – len pre skúsených"
+          }
+        }
+      }
+    },
     "T6 – obtížná vysokohorská": {
       "localizations": {
         "pl": {
@@ -5026,6 +5234,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "T6 – obtiažna vysokohorská"
+          }
+        }
+      }
+    },
+    "T6 – obtížný vysokohorský terén, exponované lezení": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T6 – bardzo trudny teren wysokogórski, eksponowana wspinaczka"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T6 – obťažný vysokohorský terén, exponované lezenie"
           }
         }
       }
@@ -5414,6 +5638,22 @@
         }
       }
     },
+    "Ukázat ohrožené svahy na mapě": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż zagrożone stoki na mapie"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázať ohrozené svahy na mape"
+          }
+        }
+      }
+    },
     "Uložené trasy se pak zálohují a uvidíš je i na dalším telefonu. Bez přihlášení zůstávají jen v tomto iPhonu.": {
       "localizations": {
         "pl": {
@@ -5666,22 +5906,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Veľké písmeno"
-          }
-        }
-      }
-    },
-    "Velmi náročné (T5–T6, lezení) – jen pro zkušené": {
-      "localizations": {
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bardzo trudne (T5–T6, wspinaczka) – tylko dla doświadczonych"
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veľmi náročné (T5–T6, lezenie) – len pre skúsených"
           }
         }
       }

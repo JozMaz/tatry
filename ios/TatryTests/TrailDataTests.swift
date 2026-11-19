@@ -514,4 +514,10 @@ struct TrailDataTests {
         let opaque = (0..<36).filter { out.pixels[$0 * 4 + 3] == 255 }
         #expect(opaque == [2 * 6 + 2, 2 * 6 + 3, 3 * 6 + 2, 3 * 6 + 3])
     }
+
+    /// only places with a marker and gullies open; valleys, streams, meadows, ridges, rocks and slopes are names only
+    @Test func onlyMarkedPlacesAndGulliesAreSelectable() {
+        #expect(POIType.allCases.filter { !$0.isSelectable } == [.valley, .meadow, .ridge, .rock, .stream, .slope])
+        #expect(POIType.allCases.filter(\.isNamedTerrain).filter(\.isSelectable) == [.gully])
+    }
 }

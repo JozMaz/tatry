@@ -178,6 +178,19 @@ struct AvalancheView: View {
     var body: some View {
         let store = model.avalanche
         List {
+            if providers.contains(where: { !store.current($0).isEmpty }) {
+                Section {
+                    Button {
+                        model.filters.avalanche = true
+                        model.selectedTab = .map
+                        onClose?()
+                    } label: {
+                        Label("Ukázat ohrožené svahy na mapě", systemImage: "map")
+                    }
+                } footer: {
+                    Text("Strmé svahy nad 30°, kde podle předpovědi platí lavinový problém – ve výšce a orientaci, které předpověď uvádí.")
+                }
+            }
             ForEach(providers) { p in
                 let now = store.current(p)
                 Section {

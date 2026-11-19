@@ -147,12 +147,14 @@ struct POIDetailView: View {
     }
 
     private var trailText: String? {
+        // a gully is an area – the distance of its named point from a trail says nothing (valleys, streams,
+        // meadows … have no detail at all, see POIType.isSelectable)
+        if poi.type == .gully { return nil }
         switch poi.trailDistance {
         case 0: return String(localized: "Leží přímo na cestičce")
         case let d? where d < 200: return String(localized: "\(d) m od nejbližší cestičky")
         default:
-            if [.valley, .stream, .slope, .meadow].contains(poi.type) { return nil }
-            return poi.type == .peak || poi.type == .saddle || poi.type == .rock || poi.type == .gully
+            return poi.type == .peak || poi.type == .saddle || poi.type == .rock
                 ? String(localized: "Bez cestičky v okolí – horolezecký terén") : String(localized: "Bez cestičky v okolí")
         }
     }

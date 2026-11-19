@@ -55,6 +55,11 @@ nonisolated enum POIType: String, Sendable, CaseIterable, Identifiable {
     /// Named terrain (valleys, gullies …): no marker on the map, just a label.
     var isNamedTerrain: Bool { [.valley, .gully, .meadow, .ridge, .rock, .stream, .slope].contains(self) }
 
+    /// Can be tapped / opened: the places with a marker and gullies (their area is shown). A valley,
+    /// stream, meadow, ridge, rock or slope is only its name on the map – the registers give a point,
+    /// not its extent, and a dot somewhere inside would mislead; search just moves the map to the name.
+    var isSelectable: Bool { ![.valley, .stream, .meadow, .ridge, .rock, .slope].contains(self) }
+
     var pluralTitle: String {
         switch self {
         case .peak: String(localized: "Vrcholy")
