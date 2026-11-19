@@ -8,6 +8,18 @@ struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var path: [SettingsRoute] = []
 
+    /// a page of the website in the app's language, e.g. https://taternik.app/sk/privacy/
+    static func web(_ page: String) -> URL {
+        URL(string: "https://taternik.app/\(AppLanguage.code)/\(page)/")!
+    }
+
+    static var appVersion: String {
+        let info = Bundle.main.infoDictionary
+        let version = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(version) (\(build))"
+    }
+
     /// what the difficulty badges along the trails mean (SAC scale)
     static func difficultyText(_ n: Int) -> String {
         switch n {
@@ -134,6 +146,14 @@ struct SettingsView: View {
                 Section("Pravidla v parcích") {
                     Text("V TANAPu i TPN se smí chodit jen po značených chodnících. Neznačené a horolezecké cestičky jsou v appce kvůli úplnosti – vstup jen s horským vůdcem nebo jako člen horolezecké organizace. Vysokohorské chodníky jsou v zimě uzavřené (většinou 1. 11. – 31. 5., u každého úseku je přesné období v detailu; na mapě se uzávěra ukazuje ikonkou s vločkou, jen když právě platí).")
                         .font(.footnote)
+                }
+
+                // the pages on taternik.app (web/build.py) – App Store requires the privacy policy in the app
+                Section("O appce") {
+                    Link(destination: Self.web("privacy")) { Label("Ochrana osobních údajů", systemImage: "hand.raised") }
+                    Link(destination: Self.web("terms")) { Label("Podmínky použití", systemImage: "doc.text") }
+                    Link(destination: Self.web("support")) { Label("Podpora", systemImage: "questionmark.circle") }
+                    LabeledContent("Verze appky", value: Self.appVersion)
                 }
             }
             .navigationDestination(for: SettingsRoute.self) { _ in SignInView() }

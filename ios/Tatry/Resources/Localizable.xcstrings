@@ -3155,6 +3155,22 @@
         }
       }
     },
+    "O appce": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O aplikacji"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O aplikácii"
+          }
+        }
+      }
+    },
     "Obrátit směr": {
       "localizations": {
         "pl": {
@@ -3247,6 +3263,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Obe heslá sú rovnaké"
+          }
+        }
+      }
+    },
+    "Ochrana osobních údajů": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polityka prywatności"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ochrana osobných údajov"
           }
         }
       }
@@ -3647,6 +3679,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Podľa predpovede teraz žiadny strmý svah s lavínovým problémom."
+          }
+        }
+      }
+    },
+    "Podmínky použití": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warunki korzystania"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podmienky používania"
+          }
+        }
+      }
+    },
+    "Podpora": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomoc"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podpora"
           }
         }
       }
@@ -5922,6 +5986,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Veľmi náročný terén (%@): exponované lezenie, často bez stopy. Len pre skúsených, v parku len s horským vodcom."
+          }
+        }
+      }
+    },
+    "Verze appky": {
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wersja aplikacji"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzia aplikácie"
           }
         }
       }

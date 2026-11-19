@@ -514,6 +514,12 @@ T = {
     'iPhone se nepodařilo přihlásit k upozorněním. Zkus to později znovu.': ('iPhone sa nepodarilo prihlásiť k upozorneniam. Skús to neskôr znova.', 'Nie udało się zarejestrować iPhone’a do powiadomień. Spróbuj później.'),
     'Horolezecký výstup – lezení, jen pro zkušené': ('Horolezecký výstup – lezenie, len pre skúsených', 'Droga wspinaczkowa – wspinaczka, tylko dla doświadczonych'),
     'Lavinová předpověď teď neplatí.': ('Lavínová predpoveď teraz neplatí.', 'Prognoza lawinowa teraz nie obowiązuje.'),
+    # --- Settings → about the app (links to taternik.app) ---
+    'O appce': ('O aplikácii', 'O aplikacji'),
+    'Ochrana osobních údajů': ('Ochrana osobných údajov', 'Polityka prywatności'),
+    'Podmínky použití': ('Podmienky používania', 'Warunki korzystania'),
+    'Podpora': ('Podpora', 'Pomoc'),
+    'Verze appky': ('Verzia aplikácie', 'Wersja aplikacji'),
     'Lavinové svahy': ('Lavínové svahy', 'Stoki lawinowe'),
     'Podle předpovědi teď žádný strmý svah s lavinovým problémem.': ('Podľa predpovede teraz žiadny strmý svah s lavínovým problémom.', 'Według prognozy teraz żaden stromy stok nie ma problemu lawinowego.'),
     'Strmé svahy nad 30°, kde podle předpovědi platí lavinový problém – ve výšce a orientaci, které předpověď uvádí.': ('Strmé svahy nad 30°, kde podľa predpovede platí lavínový problém – vo výške a orientácii, ktoré predpoveď uvádza.', 'Strome stoki powyżej 30°, na których według prognozy występuje problem lawinowy – na wysokości i ekspozycji podanej w prognozie.'),
