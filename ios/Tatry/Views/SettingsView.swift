@@ -148,7 +148,7 @@ struct SettingsView: View {
                         .font(.footnote)
                 }
 
-                // the pages on taternik.app (web/build.py) – App Store requires the privacy policy in the app
+                // the pages on taternik.app (web/, Next.js) – App Store requires the privacy policy in the app
                 Section("O appce") {
                     Link(destination: Self.web("privacy")) { Label("Ochrana osobních údajů", systemImage: "hand.raised") }
                     Link(destination: Self.web("terms")) { Label("Podmínky použití", systemImage: "doc.text") }
