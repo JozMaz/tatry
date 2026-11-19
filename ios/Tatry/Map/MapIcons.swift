@@ -22,6 +22,7 @@ enum MapIcons {
             style.setImage(img, forName: type.rawValue)
         }
         for aid in TrailAid.allCases { style.setImage(aid.image, forName: aid.imageName) }
+        for n in 1...6 { style.setImage(difficultyBadge(n), forName: "sac-\(n)") }
         style.setImage(routePoint(selected: false), forName: "wp")
         style.setImage(routePoint(selected: true), forName: "wp-sel")
         style.setImage(shapePoint(selected: false), forName: "wp-dot")
@@ -89,6 +90,40 @@ enum MapIcons {
     }
 
     static let slate = UIColor(0x3B4252)
+
+    /// colour of the difficulty badge (SAC scale): T1–T2 slate outline on white, T3 slate, T4 charcoal,
+    /// T5 red, T6 dark red
+    static func difficultyColor(_ n: Int) -> UIColor {
+        switch n {
+        case ...2: UIColor(0x6B7380)
+        case 3: UIColor(0x5D6470)
+        case 4: UIColor(0x23272E)
+        case 5: UIColor(0xC0392B)
+        default: UIColor(0x7A1C1C)
+        }
+    }
+
+    /// "T4" in a small rounded badge – the same chip style as the trail icons
+    static func difficultyBadge(_ n: Int) -> UIImage {
+        let size = CGSize(width: 21, height: 14)
+        return UIGraphicsImageRenderer(size: CGSize(width: size.width + 2, height: size.height + 2)).image { ctx in
+            let r = CGRect(origin: CGPoint(x: 1, y: 1), size: size)
+            let p = UIBezierPath(roundedRect: r, cornerRadius: 4.5)
+            ctx.cgContext.setShadow(offset: CGSize(width: 0, height: 0.4), blur: 1, color: UIColor.black.withAlphaComponent(0.25).cgColor)
+            let easy = n <= 2
+            (easy ? UIColor.white : difficultyColor(n)).setFill()
+            p.fill()
+            ctx.cgContext.setShadow(offset: .zero, blur: 0, color: nil)
+            p.lineWidth = 1
+            (easy ? difficultyColor(n) : UIColor.white).setStroke()
+            p.stroke()
+            let text = NSAttributedString(string: "T\(n)", attributes: [
+                .font: UIFont.systemFont(ofSize: 8.5, weight: .heavy), .foregroundColor: easy ? difficultyColor(n) : UIColor.white,
+            ])
+            let t = text.size()
+            text.draw(at: CGPoint(x: r.midX - t.width / 2, y: r.midY - t.height / 2))
+        }
+    }
 
     /// Subtle rock texture: thousands of tiny irregular flecks, only a shade darker than the rock,
     /// mostly slanted like the grain of the granite. A seamless repeating pattern – nothing is stored.
@@ -241,7 +276,7 @@ enum TrailAid: String, CaseIterable {
         case .closed: String(localized: "Zimní uzávěra (jen když platí)")
         case .closedNow: String(localized: "Aktuálně uzavřeno správou parku")
         case .noEntry: String(localized: "Vstup zakázán / jen s vůdcem")
-        case .extreme: String(localized: "Velmi náročné (T5–T6, lezení) – jen pro zkušené")
+        case .extreme: String(localized: "Horolezecký výstup – lezení, jen pro zkušené")
         }
     }
 

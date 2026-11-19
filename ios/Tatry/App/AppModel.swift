@@ -31,6 +31,37 @@ struct MapFilters: Equatable, Codable {
     var slope = false
     var abandoned = true
     var climbing = true
+    /// T1–T6 badges on the trails (off unless switched on in the layers menu)
+    var difficulty = false
+    /// steep slopes where today's avalanche bulletin has a problem (elevation + aspect)
+    var avalanche = false
+
+    init() {}
+
+    /// filters saved by an older version lack the newer switches – they get their defaults
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        let d = MapFilters()
+        unmarked = try c.decodeIfPresent(Bool.self, forKey: .unmarked) ?? d.unmarked
+        restricted = try c.decodeIfPresent(Bool.self, forKey: .restricted) ?? d.restricted
+        tracks = try c.decodeIfPresent(Bool.self, forKey: .tracks) ?? d.tracks
+        slope = try c.decodeIfPresent(Bool.self, forKey: .slope) ?? d.slope
+        abandoned = try c.decodeIfPresent(Bool.self, forKey: .abandoned) ?? d.abandoned
+        climbing = try c.decodeIfPresent(Bool.self, forKey: .climbing) ?? d.climbing
+        difficulty = try c.decodeIfPresent(Bool.self, forKey: .difficulty) ?? d.difficulty
+        avalanche = try c.decodeIfPresent(Bool.self, forKey: .avalanche) ?? d.avalanche
+    }
+}
+
+/// The avalanche layer's picture for the map (compared by version only).
+struct AvalancheOverlay: Equatable {
+    var version = 0
+    var image: UIImage?
+    var bounds: (north: Double, south: Double, west: Double, east: Double) = (0, 0, 0, 0)
+    /// danger levels that appear in it (for the legend)
+    var levels: [Int] = []
+
+    static func == (a: AvalancheOverlay, b: AvalancheOverlay) -> Bool { a.version == b.version }
 }
 
 /// The route being planned on the map: numbered points, the path between them is computed.
@@ -73,6 +104,11 @@ final class AppModel {
     private(set) var data: TrailData?
     private(set) var router: Router?
     private(set) var activeClosures: Set<String> = []
+    /// steep terrain × aspect × avalanche region (aval_terrain.bin)
+    private var avalancheTerrain: AvalancheTerrain?
+    /// extent of gullies (tapping one shows all of it)
+    private var terrainAreas: TerrainAreas?
+    private(set) var avalancheOverlay = AvalancheOverlay()
     /// live avalanche bulletins (TOPR + HZS)
     let avalanche = AvalancheStore()
     /// downloaded map tiles for use without internet
@@ -143,6 +179,13 @@ final class AppModel {
         } else {
             filters = MapFilters()
         }
+        // the badges were on by default during testing – once off for everyone, then the user's choice
+        if !UserDefaults.standard.bool(forKey: "filters.difficultyOff") {
+            filters.difficulty = false
+            // (didSet does not run inside init – save it here)
+            if let d = try? JSONEncoder().encode(filters) { UserDefaults.standard.set(d, forKey: "filters") }
+            UserDefaults.standard.set(true, forKey: "filters.difficultyOff")
+        }
         account.onRoutesChanged = { [weak self] in self?.refresh() }
     }
 
@@ -151,12 +194,14 @@ final class AppModel {
     func load() async {
         guard data == nil else { return }
         do {
-            let (loaded, router) = try await Task.detached(priority: .userInitiated) { () throws -> (TrailData, Router) in
+            let (loaded, router, terrain, areas) = try await Task.detached(priority: .userInitiated) { () throws -> (TrailData, Router, AvalancheTerrain?, TerrainAreas?) in
                 let d = try TrailData.loadFromBundle()
-                return (d, Router(data: d, dem: DEMGrid.loadFromBundle()))
+                return (d, Router(data: d, dem: DEMGrid.loadFromBundle()), AvalancheTerrain.loadFromBundle(), TerrainAreas.loadFromBundle())
             }.value
             data = loaded
             self.router = router
+            avalancheTerrain = terrain
+            terrainAreas = areas
             activeClosures = loaded.activeClosures()
             refresh()
             #if DEBUG
@@ -173,6 +218,39 @@ final class AppModel {
             routeStats = Dictionary(routes.map { ($0.uuid, router.route($0.points, allowUnmarked: $0.allowUnmarked, outAndBack: $0.outAndBack).stats) },
                                     uniquingKeysWith: { a, _ in a })
         }
+    }
+
+    // MARK: Avalanche layer
+
+    #if DEBUG
+    /// screenshot tour: the layer for made-up bulletins (to see it out of season)
+    func debugAvalancheOverlay(_ byRegion: [String: AvalancheBulletin]) {
+        guard let terrain = avalancheTerrain else { return }
+        let lv = terrain.levels(for: byRegion)
+        avalancheOverlay = AvalancheOverlay(version: avalancheOverlay.version + 1, image: terrain.image(for: byRegion), bounds: terrain.bounds,
+                                            levels: Array(Set(lv.filter { $0 > 0 }.map(Int.init))).sorted())
+    }
+    #endif
+
+    /// Recomputes the avalanche layer from the bulletins valid now (off the main thread – ~3 million cells).
+    func updateAvalancheOverlay() async {
+        guard filters.avalanche, let terrain = avalancheTerrain else {
+            if avalancheOverlay.image != nil { avalancheOverlay = AvalancheOverlay(version: avalancheOverlay.version + 1) }
+            return
+        }
+        var byRegion: [String: AvalancheBulletin] = [:]
+        for p in AvalancheProvider.allCases {
+            for b in avalanche.current(p) {
+                for r in b.regions where byRegion[r.id] == nil || (byRegion[r.id]?.published ?? .distantPast) < (b.published ?? .distantPast) {
+                    byRegion[r.id] = b
+                }
+            }
+        }
+        let (image, levels) = await Task.detached(priority: .userInitiated) { () -> (UIImage?, [Int]) in
+            let lv = terrain.levels(for: byRegion)
+            return (terrain.image(for: byRegion), Array(Set(lv.filter { $0 > 0 }.map(Int.init))).sorted())
+        }.value
+        avalancheOverlay = AvalancheOverlay(version: avalancheOverlay.version + 1, image: image, bounds: terrain.bounds, levels: levels)
     }
 
     // MARK: Map interaction
@@ -268,7 +346,18 @@ final class AppModel {
 
     func focus(on poi: POI, select: Bool = true) {
         selectedTab = .map
-        focus = FocusRequest(coordinates: [poi.coordinate], zoom: poi.type == .peak ? 14.2 : 15)
+        guard poi.type.isSelectable else {
+            // only a name (valley, stream, meadow …): the map shows where the name is, nothing gets selected
+            focus = FocusRequest(coordinates: [poi.coordinate], zoom: poi.type == .valley ? 13 : 15)
+            if select && plan == nil { selection = nil }
+            return
+        }
+        if let b = terrainAreas?.bounds[poi.id] {
+            // a gully: the whole of it in view
+            focus = FocusRequest(coordinates: [b.sw, b.ne, poi.coordinate], zoom: nil)
+        } else {
+            focus = FocusRequest(coordinates: [poi.coordinate], zoom: poi.type == .peak ? 14.2 : 15)
+        }
         if select && plan == nil { selection = .poi(poi.id) }
     }
 

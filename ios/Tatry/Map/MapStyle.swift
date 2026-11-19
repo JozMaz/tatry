@@ -8,9 +8,12 @@ enum MapStyle {
                                                "aid-chains", "aid-cairns", "aid-hazard", "aid-closed", "aid-closedNow", "aid-noEntry", "aid-extreme",
                                                "seg-climb", "seg-abandoned", "seg-faint"]
     static let poiLayerIDs: Set<String> = ["poi-peak", "poi-peak-a", "poi-peak-b", "poi-saddle", "poi-lake", "poi-hut", "poi-misc", "poi-guidepost", "poi-spring", "poi-rescue"]
-    /// labels of named terrain (valleys, ridges, gullies …) – tappable, but no icons
-    static let nameLayerIDs: Set<String> = ["poi-names-1", "poi-names-2", "poi-names-3"]
-    static var poiTapLayerIDs: Set<String> { poiLayerIDs.union(nameLayerIDs) }
+    /// gullies that have an area in terrain_areas.geojson (read when the style is built)
+    static var areaIDs: Set<String> = []
+    /// labels of named terrain that can be tapped: the gullies' (poi-names-2 also holds meadows and rocks –
+    /// the tap handler keeps only `POIType.isSelectable`)
+    static let nameTapLayerIDs: Set<String> = ["poi-names-2", "name-line-gully"]
+    static var poiTapLayerIDs: Set<String> { poiLayerIDs.union(nameTapLayerIDs) }
 
     /// The bundled style with its glyph URL pointed at the fonts shipped inside the app
     /// (offline labels + our own typeface for peaks).
@@ -332,7 +335,7 @@ enum MapStyle {
             (TrailAid.closed, noneFilter, "line-center", 0, 12.5),
             (TrailAid.closedNow, NSPredicate(format: "closedNow != nil"), "line-center", 0, 11.5),
             (TrailAid.noEntry, NSPredicate(format: "kind == 'restricted' AND len > 120 AND sac < 5"), "line-center", 0, 14),
-            (TrailAid.extreme, NSPredicate(format: "(sac >= 5 AND kind != 'marked') OR kind == 'climb'"), "line-center", 0, 12.5),
+            (TrailAid.extreme, NSPredicate(format: "kind == 'climb'"), "line-center", 0, 12.5),
         ] {
             let l = MLNSymbolStyleLayer(identifier: aid.imageName, source: segs)
             l.predicate = predicate
@@ -344,6 +347,13 @@ enum MapStyle {
             l.minimumZoomLevel = minZ
             style.addLayer(l)
         }
+
+        // Difficulty (SAC T1–T6) as small badges on the trails: at most one in the middle of a segment, only
+        // on segments long enough, keeping a distance from each other (longer segments first) – a trail
+        // made of many short segments must not be covered with them. No badge = difficulty not known.
+        // T1–T4 here, below the place labels; T5–T6 above them (see the end) – on a crowded ridge like
+        // Orla Perć the warning must not lose its place to the peak names.
+        for band in [DifficultyBand.easy, .hard] { style.addLayer(difficultyLayer(band, segs)) }
 
         // Planned route: a calm violet band; dashed where it leaves marked trails, dotted gaps
         // where two points could not be connected. Numbered points go on top of everything.
@@ -403,6 +413,39 @@ enum MapStyle {
         legHit.lineWidth = NSExpression(forConstantValue: 22)
         style.addLayer(legHit)
 
+        // Valleys, gullies and streams: the name written along the place, like on a printed map – at the
+        // named point, turned in the direction of the fall line (terrain_label_lines.py). Places without a
+        // clear fall line keep the level label below.
+        var lineIDs: [String] = []
+        if let url = Bundle.main.url(forResource: "terrain_labels", withExtension: "geojson") {
+            if let d = try? Data(contentsOf: url), let fc = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+               let feats = fc["features"] as? [[String: Any]] {
+                lineIDs = feats.compactMap { ($0["properties"] as? [String: Any])?["id"] as? String }
+            }
+            let lines = MLNShapeSource(identifier: "terrain-labels", url: url, options: [.maximumZoomLevel: 16])
+            style.addSource(lines)
+            for (id, type, minZ, size, spacing, color) in [
+                ("name-line-valley", "valley", Float(12), [(12, 11.0), (14, 13.0), (16, 15.0)], 0.18, UIColor(0x6B5B45)),
+                ("name-line-gully", "gully", Float(14), [(14, 10.5), (16, 12.0), (17, 13.0)], 0.06, UIColor(0x6B6459)),
+                ("name-line-stream", "stream", Float(13.5), [(13.5, 10.0), (16, 12.0)], 0.05, UIColor(0x2A7F92)),
+            ] {
+                let l = MLNSymbolStyleLayer(identifier: id, source: lines)
+                l.predicate = NSPredicate(format: "type == %@", type)
+                l.minimumZoomLevel = minZ
+                l.text = NSExpression(mglJSONObject: MapStyle.placeName)
+                l.textFontNames = NSExpression(forConstantValue: ["Alegreya-Italic"])
+                l.textFontSize = interp(size)
+                l.textLetterSpacing = NSExpression(forConstantValue: spacing)
+                l.textColor = NSExpression(forConstantValue: color)
+                l.textHaloColor = NSExpression(forConstantValue: UIColor(0xF5F2EA, alpha: 0.85))
+                l.textHaloWidth = NSExpression(forConstantValue: 1.3)
+                l.textRotation = NSExpression(forKeyPath: "angle")          // along the valley / gully, upright
+                l.textRotationAlignment = NSExpression(forConstantValue: "map")
+                l.textPadding = NSExpression(forConstantValue: 4)
+                style.addLayer(l)
+            }
+        }
+
         // Named terrain from the state name registers: text only, in the map's quiet italic.
         // Added before the place markers, so peaks, huts and lakes win label collisions.
         for (id, types, minZ, size, spacing) in [
@@ -411,7 +454,7 @@ enum MapStyle {
             ("poi-names-3", ["stream", "slope"], Float(13.5), [(13.5, 9.5), (15, 10), (17, 11.5)], 0.04),
         ] {
             let l = MLNSymbolStyleLayer(identifier: id, source: pois)
-            l.predicate = NSPredicate(format: "type IN %@", types)
+            l.predicate = NSPredicate(format: "type IN %@ AND NOT (id IN %@)", types, lineIDs)   // those with a line are written along it
             l.minimumZoomLevel = minZ
             l.text = NSExpression(mglJSONObject: MapStyle.placeName)
             l.textFontNames = NSExpression(forConstantValue: ["NotoSans-Italic"])
@@ -424,6 +467,34 @@ enum MapStyle {
             l.textPadding = NSExpression(forConstantValue: 6)
             l.maximumTextWidth = NSExpression(forConstantValue: 8)
             style.addLayer(l)
+        }
+
+        // The selected gully: its area instead of a dot at its named point –
+        // under the trails, so they stay readable across it
+        if let url = Bundle.main.url(forResource: "terrain_areas", withExtension: "geojson") {
+            if let d = try? Data(contentsOf: url), let fc = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+               let feats = fc["features"] as? [[String: Any]] {
+                areaIDs = Set(feats.compactMap { ($0["properties"] as? [String: Any])?["id"] as? String })
+            }
+            let areas = MLNShapeSource(identifier: "terrain-areas", url: url, options: nil)
+            style.addSource(areas)
+            let fill = MLNFillStyleLayer(identifier: "area-selected-fill", source: areas)
+            fill.predicate = noneFilter
+            fill.fillColor = NSExpression(forConstantValue: UIColor(0x00A3FF))
+            fill.fillOpacity = NSExpression(forConstantValue: 0.14)
+            let outline = MLNLineStyleLayer(identifier: "area-selected-line", source: areas)
+            outline.predicate = noneFilter
+            outline.lineColor = NSExpression(forConstantValue: UIColor(0x00A3FF))
+            outline.lineOpacity = NSExpression(forConstantValue: 0.9)
+            outline.lineWidth = NSExpression(forConstantValue: 2.2)
+            round(outline)
+            if let below = style.layer(withIdentifier: "seg-track") {
+                style.insertLayer(fill, below: below)
+                style.insertLayer(outline, below: below)
+            } else {
+                style.addLayer(fill)
+                style.addLayer(outline)
+            }
         }
 
         // POIs (on top, so peaks win label collisions against villages)
@@ -496,6 +567,8 @@ enum MapStyle {
             style.addLayer(peaks)
         }
 
+        style.addLayer(difficultyLayer(.extreme, segs))
+
         let routePoints = MLNShapeSource(identifier: "route-points", shape: MLNShapeCollectionFeature(shapes: []), options: nil)
         style.addSource(routePoints)
         let wp = MLNSymbolStyleLayer(identifier: "route-wp", source: routePoints)
@@ -567,15 +640,74 @@ enum MapStyle {
         case .poi(let id): poi = [id]
         case nil: break
         }
+        // a gully shows its area, not a dot
+        let area = poi.filter { areaIDs.contains($0) }
         setFilter("seg-selected", ids: seg, in: style)
         setFilter("seg-selected-casing", ids: seg, in: style)
-        setFilter("poi-selected", ids: poi, in: style)
+        setFilter("poi-selected", ids: poi.subtracting(area), in: style)
+        setFilter("area-selected-fill", ids: area, in: style)
+        setFilter("area-selected-line", ids: area, in: style)
     }
 
     /// Winter-closure icons only for closures that apply today.
     static func setActiveClosures(_ closures: Set<String>, in style: MLNStyle) {
         (style.layer(withIdentifier: TrailAid.closed.imageName) as? MLNVectorStyleLayer)?.predicate =
             closures.isEmpty ? noneFilter : NSPredicate(format: "closed IN %@", Array(closures))
+    }
+
+    /// the three layers of difficulty badges: which levels, from which zoom, on segments from which
+    /// length, and how much room each badge keeps around itself (fewer, calmer badges for easy trails)
+    enum DifficultyBand: CaseIterable {
+        case easy, hard, extreme
+        var id: String { switch self { case .easy: "seg-sac-easy"; case .hard: "seg-sac"; case .extreme: "seg-sac-high" } }
+        var levels: ClosedRange<Int> { switch self { case .easy: 1...2; case .hard: 3...4; case .extreme: 5...6 } }
+        var minZoom: Float { 12.5 }
+        /// metres – the main thing that keeps a trail of many short segments from being covered with badges
+        var minLength: Double { switch self { case .easy: 400; case .hard: 150; case .extreme: 150 } }
+        /// a large padding would also collide with every label and icon around and hide the badge
+        var padding: Double { switch self { case .easy: 12; case .hard: 8; case .extreme: 14 } }
+    }
+
+    static func difficultyPredicate(hidden: [String], band: DifficultyBand) -> NSPredicate {
+        NSPredicate(format: "sac >= %d AND sac <= %d AND len >= %f AND kind != 'climb' AND NOT (kind IN %@)",
+                    band.levels.lowerBound, band.levels.upperBound, band.minLength, hidden)
+    }
+
+    private static func difficultyLayer(_ band: DifficultyBand, _ segs: MLNSource) -> MLNSymbolStyleLayer {
+        let l = MLNSymbolStyleLayer(identifier: band.id, source: segs)
+        l.predicate = difficultyPredicate(hidden: ["street"], band: band)
+        l.iconImageName = NSExpression(mglJSONObject: ["concat", "sac-", ["to-string", ["get", "sac"]]])
+        l.symbolPlacement = NSExpression(forConstantValue: "line-center")
+        l.symbolSortKey = NSExpression(mglJSONObject: ["-", 0, ["get", "len"]])     // longer segments first
+        l.iconRotationAlignment = NSExpression(forConstantValue: "viewport")
+        l.iconPadding = NSExpression(forConstantValue: band.padding)
+        l.minimumZoomLevel = band.minZoom
+        return l
+    }
+
+    /// The avalanche layer: an image over the terrain, under the trails (hidden when there is nothing to show).
+    static func setAvalancheOverlay(_ o: AvalancheOverlay, in style: MLNStyle) {
+        let id = "aval-terrain"
+        guard let image = o.image else {
+            style.layer(withIdentifier: id)?.isVisible = false
+            return
+        }
+        let quad = MLNCoordinateQuad(
+            topLeft: CLLocationCoordinate2D(latitude: o.bounds.north, longitude: o.bounds.west),
+            bottomLeft: CLLocationCoordinate2D(latitude: o.bounds.south, longitude: o.bounds.west),
+            bottomRight: CLLocationCoordinate2D(latitude: o.bounds.south, longitude: o.bounds.east),
+            topRight: CLLocationCoordinate2D(latitude: o.bounds.north, longitude: o.bounds.east))
+        if let src = style.source(withIdentifier: id) as? MLNImageSource {
+            src.image = image
+        } else {
+            let src = MLNImageSource(identifier: id, coordinateQuad: quad, image: image)
+            style.addSource(src)
+            let l = MLNRasterStyleLayer(identifier: id, source: src)
+            l.rasterFadeDuration = NSExpression(forConstantValue: 0)
+            l.rasterResamplingMode = NSExpression(forConstantValue: "linear")   // 38 m cells – smooth, not blocky
+            if let below = style.layer(withIdentifier: "seg-track") { style.insertLayer(l, below: below) } else { style.addLayer(l) }
+        }
+        style.layer(withIdentifier: id)?.isVisible = true
     }
 
     static func setFilters(_ f: MapFilters, in style: MLNStyle) {
@@ -587,7 +719,7 @@ enum MapStyle {
         style.layer(withIdentifier: "seg-abandoned")?.isVisible = f.abandoned
         style.layer(withIdentifier: "seg-faint")?.isVisible = f.unmarked || f.restricted
         style.layer(withIdentifier: "seg-climb")?.isVisible = f.climbing
-        style.layer(withIdentifier: TrailAid.extreme.imageName)?.isVisible = f.restricted || f.climbing
+        style.layer(withIdentifier: TrailAid.extreme.imageName)?.isVisible = f.climbing
         var hidden: [String] = ["street"]          // roads: routing only, the base map draws them
         if !f.unmarked { hidden.append("unmarked") }
         if !f.restricted { hidden.append("restricted") }
@@ -595,6 +727,12 @@ enum MapStyle {
         if !f.abandoned { hidden.append("abandoned") }
         if !f.climbing { hidden.append("climb") }
         (style.layer(withIdentifier: "seg-hit") as? MLNVectorStyleLayer)?.predicate = NSPredicate(format: "NOT (kind IN %@)", hidden)
+        // difficulty badges only on the trails that are shown
+        for band in DifficultyBand.allCases {
+            let l = style.layer(withIdentifier: band.id) as? MLNVectorStyleLayer
+            l?.predicate = difficultyPredicate(hidden: hidden, band: band)
+            l?.isVisible = f.difficulty
+        }
     }
 
     // MARK: Helpers

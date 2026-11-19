@@ -8,6 +8,18 @@ struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var path: [SettingsRoute] = []
 
+    /// what the difficulty badges along the trails mean (SAC scale)
+    static func difficultyText(_ n: Int) -> String {
+        switch n {
+        case 1: String(localized: "T1 – turistika, pohodlná cesta")
+        case 2: String(localized: "T2 – horská turistika, místy strmě a kamenitě")
+        case 3: String(localized: "T3 – náročná horská turistika, místy pomoc rukou")
+        case 4: String(localized: "T4 – vysokohorská turistika: exponované úseky, řetězy")
+        case 5: String(localized: "T5 – náročný vysokohorský terén, lehké lezení – jen pro zkušené")
+        default: String(localized: "T6 – obtížný vysokohorský terén, exponované lezení")
+        }
+    }
+
     var body: some View {
         @Bindable var model = model
         NavigationStack(path: $path) {
@@ -79,6 +91,15 @@ struct SettingsView: View {
                             Text(aid.title).font(.subheadline)
                         }
                     }
+                    ForEach(1...6, id: \.self) { n in
+                        HStack(spacing: 14) {
+                            Image(uiImage: MapIcons.difficultyBadge(n)).frame(width: 44)
+                            Text(verbatim: Self.difficultyText(n)).font(.subheadline)
+                        }
+                    }
+                    Text("Obtížnost podle stupnice SAC, kde ji data uvádějí. Cesta bez štítku má obtížnost neznámou – nemusí být lehká.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
                     LegendRow(color: Theme.routeFill, dash: nil, title: String(localized: "Naplánovaná trasa"), wide: true)
                     LegendRow(color: Theme.routeFill, dash: [3, 2.2], title: String(localized: "Trasa mimo značené chodníky"), wide: true)
                 }

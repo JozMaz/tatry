@@ -224,7 +224,6 @@ T = {
     "V okolí 300 m není žádná cestička.": ("V okolí 300 m nie je žiadny chodník.", "W promieniu 300 m nie ma żadnej ścieżki."),
     "V zimním období uzavřeno (TPN).": ("V zimnom období uzavreté (TPN).", "Zamknięte w okresie zimowym (TPN)."),
     "Vaše číslo": ("Vaše číslo", "Wasz numer"),
-    "Velmi náročné (T5–T6, lezení) – jen pro zkušené": ("Veľmi náročné (T5–T6, lezenie) – len pre skúsených", "Bardzo trudne (T5–T6, wspinaczka) – tylko dla doświadczonych"),
     "Velmi náročný terén (%@): exponované lezení, často bez stopy. Jen pro zkušené, v parku jen s horským vůdcem.":
         ("Veľmi náročný terén (%@): exponované lezenie, často bez stopy. Len pre skúsených, v parku len s horským vodcom.",
          "Bardzo trudny teren (%@): eksponowana wspinaczka, często bez ścieżki. Tylko dla doświadczonych, w parku tylko z przewodnikiem."),
@@ -513,6 +512,21 @@ T = {
     'Zimní uzávěry chodníků': ('Zimné uzávery chodníkov', 'Zimowe zamknięcia szlaków'),
     'Změna lavinového stupně': ('Zmena lavínového stupňa', 'Zmiana stopnia zagrożenia lawinowego'),
     'iPhone se nepodařilo přihlásit k upozorněním. Zkus to později znovu.': ('iPhone sa nepodarilo prihlásiť k upozorneniam. Skús to neskôr znova.', 'Nie udało się zarejestrować iPhone’a do powiadomień. Spróbuj później.'),
+    'Horolezecký výstup – lezení, jen pro zkušené': ('Horolezecký výstup – lezenie, len pre skúsených', 'Droga wspinaczkowa – wspinaczka, tylko dla doświadczonych'),
+    'Lavinová předpověď teď neplatí.': ('Lavínová predpoveď teraz neplatí.', 'Prognoza lawinowa teraz nie obowiązuje.'),
+    'Lavinové svahy': ('Lavínové svahy', 'Stoki lawinowe'),
+    'Podle předpovědi teď žádný strmý svah s lavinovým problémem.': ('Podľa predpovede teraz žiadny strmý svah s lavínovým problémom.', 'Według prognozy teraz żaden stromy stok nie ma problemu lawinowego.'),
+    'Strmé svahy nad 30°, kde podle předpovědi platí lavinový problém – ve výšce a orientaci, které předpověď uvádí.': ('Strmé svahy nad 30°, kde podľa predpovede platí lavínový problém – vo výške a orientácii, ktoré predpoveď uvádza.', 'Strome stoki powyżej 30°, na których według prognozy występuje problem lawinowy – na wysokości i ekspozycji podanej w prognozie.'),
+    'Svahy strmější než 30°, kde podle předpovědi platí lavinový problém (výška a orientace). Sytější = strmější. Jen orientačně – terén vždy posuzuj na místě.': ('Svahy strmšie ako 30°, kde podľa predpovede platí lavínový problém (výška a orientácia). Sýtejšie = strmšie. Len orientačne – terén vždy posudzuj na mieste.', 'Stoki bardziej strome niż 30°, gdzie według prognozy występuje problem lawinowy (wysokość i ekspozycja). Ciemniejsze = bardziej strome. Tylko orientacyjnie – teren zawsze oceniaj na miejscu.'),
+    'T3 – náročná horská turistika, místy pomoc rukou': ('T3 – náročná horská turistika, miestami pomoc rukami', 'T3 – trudna turystyka górska, miejscami z pomocą rąk'),
+    'T4 – vysokohorská turistika: exponované úseky, řetězy': ('T4 – vysokohorská turistika: exponované úseky, reťaze', 'T4 – turystyka wysokogórska: odcinki eksponowane, łańcuchy'),
+    'T5 – náročný vysokohorský terén, lehké lezení – jen pro zkušené': ('T5 – náročný vysokohorský terén, ľahké lezenie – len pre skúsených', 'T5 – trudny teren wysokogórski, łatwa wspinaczka – tylko dla doświadczonych'),
+    'T6 – obtížný vysokohorský terén, exponované lezení': ('T6 – obťažný vysokohorský terén, exponované lezenie', 'T6 – bardzo trudny teren wysokogórski, eksponowana wspinaczka'),
+    'Ukázat ohrožené svahy na mapě': ('Ukázať ohrozené svahy na mape', 'Pokaż zagrożone stoki na mapie'),
+    'Obtížnost T1–T6': ('Obtiažnosť T1–T6', 'Trudność T1–T6'),
+    'T1 – turistika, pohodlná cesta': ('T1 – turistika, pohodlný chodník', 'T1 – turystyka, wygodna ścieżka'),
+    'T2 – horská turistika, místy strmě a kamenitě': ('T2 – horská turistika, miestami strmo a kamenisto', 'T2 – turystyka górska, miejscami stromo i kamieniście'),
+    'Obtížnost podle stupnice SAC, kde ji data uvádějí. Cesta bez štítku má obtížnost neznámou – nemusí být lehká.': ('Obtiažnosť podľa stupnice SAC, kde ju dáta uvádzajú. Chodník bez štítku má obtiažnosť neznámu – nemusí byť ľahký.', 'Trudność według skali SAC, gdzie podają ją dane. Ścieżka bez oznaczenia ma nieznaną trudność – nie musi być łatwa.'),
 }
 
 # plural forms (key uses the Czech "many" form)

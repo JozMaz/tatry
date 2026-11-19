@@ -6,6 +6,7 @@ struct MapState: Equatable {
     var selection: MapSelection?
     var filters: MapFilters
     var activeClosures: Set<String> = []
+    var avalanche = AvalancheOverlay()
     var route = RouteOverlay()
 }
 
@@ -262,6 +263,9 @@ struct TatryMapView: UIViewRepresentable {
             if old?.route != s.route {
                 MapStyle.setRoute(s.route, in: style)
             }
+            if old?.avalanche != s.avalanche {
+                MapStyle.setAvalancheOverlay(s.avalanche, in: style)
+            }
             if old?.selection != s.selection {
                 MapStyle.setSelection(s.selection, in: style)
             }
@@ -334,7 +338,8 @@ struct TatryMapView: UIViewRepresentable {
             // POIs first – they sit on top of trails
             var bestPOI: (String, CGFloat)?
             for f in map.visibleFeatures(in: rect, styleLayerIdentifiers: parent.planning ? MapStyle.poiLayerIDs : MapStyle.poiTapLayerIDs) {
-                guard let id = f.attribute(forKey: "id") as? String else { continue }
+                guard let id = f.attribute(forKey: "id") as? String,
+                      (f.attribute(forKey: "type") as? String).flatMap(POIType.init(rawValue:))?.isSelectable ?? true else { continue }
                 let q = map.convert(f.coordinate, toPointTo: map)
                 let d = hypot(q.x - p.x, q.y - p.y)
                 // while planning only the marker itself counts (labels are big – a tap next to a
